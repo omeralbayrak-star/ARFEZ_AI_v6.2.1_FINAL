@@ -1,3160 +1,2713 @@
-C:\Users\OMER\OpenUltron>powershell -NoProfile -Command "Get-ChildItem -LiteralPath 'C:\Users\OMER\OpenUltron' -Recurse -File -Include *.bat,*.cmd,*.ps1,*.py | Where-Object { $_.Name -match 'gemini|launcher|patch|install|start' } | Select-Object -ExpandProperty FullName"
-C:\Users\OMER\OpenUltron\Start Ultron.cmd
-C:\Users\OMER\OpenUltron\.github\workflows\installer-integration.yml
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\aiohttp\web_urldispatcher.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\cloudpathlib\patches.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\comtypes\patcher.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\comtypes\test\test_dyndispatch.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\comtypes\test\test_puredispatch.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\comtypes\_post_coinit\_cominterface_meta_patcher.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\comtypes\_post_coinit\__pycache__\_cominterface_meta_patcher.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\comtypes\__pycache__\patcher.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\datasets\utils\patching.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\ddgs\engines\startpage.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\ddgs\engines\__pycache__\startpage.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\greenlet\tests\fail_initialstub_already_started.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\icalendar\tests\alarms\start_date.ics
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\icalendar\tests\calendars\broken_dtstart.ics
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\icalendar\tests\calendars\issue_1081_invalid_start_and_end.ics
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\icalendar\tests\calendars\issue_1081_invalid_start_valid_end.ics
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\icalendar\tests\calendars\timezone_same_start.ics
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\icalendar\tests\calendars\timezone_same_start_and_offset.ics
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\networkx\classes\tests\dispatch_interface.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\numpy\_core\tests\test_cpu_dispatcher.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\numpy\_pyinstaller\tests\pyinstaller-smoke.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\numpy\_pyinstaller\tests\test_pyinstaller.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\beta\beta_apply_patch_tool.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\beta\beta_apply_patch_tool_param.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\beta\beta_response_apply_patch_tool_call.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\beta\beta_response_apply_patch_tool_call_output.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\beta\beta_tool_choice_apply_patch.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\beta\beta_tool_choice_apply_patch_param.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\beta\realtime\input_audio_buffer_speech_started_event.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\beta\realtime\__pycache__\input_audio_buffer_speech_started_event.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\beta\__pycache__\beta_apply_patch_tool.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\beta\__pycache__\beta_apply_patch_tool_param.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\beta\__pycache__\beta_response_apply_patch_tool_call.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\beta\__pycache__\beta_response_apply_patch_tool_call_output.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\beta\__pycache__\beta_tool_choice_apply_patch.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\beta\__pycache__\beta_tool_choice_apply_patch_param.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\realtime\input_audio_buffer_speech_started_event.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\responses\apply_patch_tool.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\responses\apply_patch_tool_param.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\responses\response_apply_patch_tool_call.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\responses\response_apply_patch_tool_call_output.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\responses\tool_choice_apply_patch.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\responses\tool_choice_apply_patch_param.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\responses\__pycache__\apply_patch_tool.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\responses\__pycache__\apply_patch_tool_param.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\responses\__pycache__\response_apply_patch_tool_call.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\responses\__pycache__\response_apply_patch_tool_call_output.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\responses\__pycache__\tool_choice_apply_patch.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\openai\types\responses\__pycache__\tool_choice_apply_patch_param.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\pandas\core\ops\dispatch.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\pandas\_libs\ops_dispatch.cp313-win_amd64.lib
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\pandas\_libs\ops_dispatch.cp313-win_amd64.pyd
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\pandas\_libs\ops_dispatch.pyi
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\install_media_pack.ps1
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\install_webkit_wsl.ps1
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_chrome_beta_linux.sh
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_chrome_beta_mac.sh
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_chrome_beta_win.ps1
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_chrome_stable_linux.sh
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_chrome_stable_mac.sh
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_chrome_stable_win.ps1
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_msedge_beta_linux.sh
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_msedge_beta_mac.sh
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_msedge_beta_win.ps1
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_msedge_dev_linux.sh
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_msedge_dev_mac.sh
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_msedge_dev_win.ps1
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_msedge_stable_linux.sh
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_msedge_stable_mac.sh
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\playwright\driver\package\bin\reinstall_msedge_stable_win.ps1
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\posthog\ai\gemini\gemini.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\posthog\ai\gemini\gemini_async.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\posthog\ai\gemini\gemini_converter.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\pygments\lexers\installers.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\pyreadline3\configuration\startup.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\rdflib\plugins\parsers\patch.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\rdflib\plugins\serializers\patch.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\recurring_ical_events\test\test_end_before_start_event.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\recurring_ical_events\test\test_issue_117_until_before_dtstart.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\recurring_ical_events\test\test_issue_132_swapped_start_and_end.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\recurring_ical_events\test\test_issue_243_recurrence_id_is_not_identical_to_dtstart.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\recurring_ical_events\test\test_issue_7_datetime_and_date_start_stop.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\recurring_ical_events\test\calendars\alarm_at_start_of_event.ics
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\recurring_ical_events\test\calendars\end_before_start_event.ics
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\recurring_ical_events\test\calendars\issue_117_until_before_dtstart.ics
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\recurring_ical_events\test\calendars\issue_132_swapped_start_and_end.ics
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\recurring_ical_events\test\calendars\issue_243_recurrence_id_is_not_identical_to_dtstart.ics
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\recurring_ical_events\test\calendars\issue_97_todo_nodtstart.ics
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\installer.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\command\easy_install.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\command\install.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\command\install_egg_info.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\command\install_lib.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\command\install_scripts.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\command\launcher manifest.xml
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\tests\test_editable_install.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\tests\test_install_scripts.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\tests\integration\test_pip_install_sdist.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\_distutils\command\install.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\_distutils\command\install_data.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\_distutils\command\install_egg_info.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\_distutils\command\install_headers.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\_distutils\command\install_lib.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\_distutils\command\install_scripts.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\_distutils\tests\test_install.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\_distutils\tests\test_install_data.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\_distutils\tests\test_install_headers.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\_distutils\tests\test_install_lib.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\setuptools\_distutils\tests\test_install_scripts.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\sklearn\ensemble\_hist_gradient_boosting\tests\test_warm_start.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\sklearn\metrics\_pairwise_distances_reduction\_dispatcher.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\spacy\cli\templates\quickstart_training.jinja
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\spacy\cli\templates\quickstart_training_recommendations.yml
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\sympy\multipledispatch\dispatcher.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\sympy\multipledispatch\tests\test_dispatcher.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\telegram\_payment\stars\startransactions.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\_python_dispatcher.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\distributed\tensor\_dispatch.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\export\_patches.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\fx\experimental\unification\dispatch.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\fx\experimental\unification\multipledispatch\dispatcher.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\fx\experimental\unification\multipledispatch\__pycache__\dispatcher.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\fx\experimental\unification\__pycache__\dispatch.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\Dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\Dispatch_v2.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\RedispatchFunctions.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\core\LegacyTypeDispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\core\TorchDispatchUtils.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\core\dispatch\Dispatcher.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\core\dispatch\DispatchKeyExtractor.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\native\DispatchStub.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\absolute_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\abs_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\abs_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\abs_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\acosh_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\acosh_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\acosh_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\acosh_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\acos_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\acos_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\acos_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\acos_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_avg_pool1d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_avg_pool1d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_avg_pool2d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_avg_pool2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_avg_pool2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_avg_pool3d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_avg_pool3d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_avg_pool3d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_avg_pool3d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_avg_pool3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool1d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool2d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool2d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool2d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool2d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool2d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool2d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool3d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool3d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool3d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool3d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool3d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool3d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adaptive_max_pool3d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addbmm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addbmm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addbmm_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addcdiv_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addcdiv_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addcdiv_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addcdiv_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addcmul_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addcmul_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addcmul_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addcmul_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addmm_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addmm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addmm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addmm_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addmv_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addmv_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addmv_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addmv_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addr_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addr_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\addr_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\add_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\add_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\add_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\add_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\add_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\adjoint_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\affine_grid_generator_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\affine_grid_generator_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\alias_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\alias_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\alias_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\allclose_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\all_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\all_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\all_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\all_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\all_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\alpha_dropout_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\amax_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\amax_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\amax_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\amax_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\aminmax_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\aminmax_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\aminmax_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\aminmax_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\amin_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\amin_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\amin_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\amin_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\and_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\angle_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\angle_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\any_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\any_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\any_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\any_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\any_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\arange_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\arange_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\arange_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\arange_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\arccosh_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\arccos_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\arcsinh_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\arcsin_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\arctan2_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\arctanh_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\arctan_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\argmax_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\argmax_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\argmax_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\argmax_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\argmin_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\argmin_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\argmin_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\argmin_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\argsort_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\argwhere_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\asinh_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\asinh_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\asinh_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\asinh_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\asin_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\asin_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\asin_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\asin_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\as_strided_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\as_strided_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\as_strided_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\as_strided_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\as_strided_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\as_strided_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\as_strided_scatter_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\as_strided_scatter_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atan2_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atan2_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atan2_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atan2_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atanh_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atanh_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atanh_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atanh_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atan_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atan_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atan_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atan_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atleast_1d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atleast_2d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\atleast_3d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool1d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool1d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool2d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool2d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool2d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool2d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool2d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool2d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool3d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool3d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool3d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool3d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool3d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool3d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\avg_pool3d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\baddbmm_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\baddbmm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\baddbmm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\baddbmm_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bartlett_window_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_backward_elemt_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_backward_elemt_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_backward_reduce_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_backward_reduce_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_elemt_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_gather_stats_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_gather_stats_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_gather_stats_with_counts_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_gather_stats_with_counts_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_stats_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_stats_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_update_stats_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_update_stats_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\batch_norm_update_stats_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bernoulli_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bernoulli_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bernoulli_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bernoulli_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bernoulli_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bilinear_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\binary_cross_entropy_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\binary_cross_entropy_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\binary_cross_entropy_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\binary_cross_entropy_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\binary_cross_entropy_with_logits_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bincount_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bincount_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bincount_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\binomial_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\binomial_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\binomial_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_and_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_and_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_and_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_and_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_and_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_left_shift_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_left_shift_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_left_shift_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_left_shift_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_left_shift_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_not_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_not_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_not_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_not_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_or_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_or_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_or_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_or_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_or_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_right_shift_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_right_shift_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_right_shift_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_right_shift_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_right_shift_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_xor_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_xor_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_xor_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_xor_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bitwise_xor_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\blackman_window_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\block_diag_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bmm_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bmm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bmm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bmm_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\broadcast_tensors_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\broadcast_to_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bucketize_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bucketize_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\bucketize_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\can_cast_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cartesian_prod_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cat_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cat_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cat_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cat_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cauchy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cauchy_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cauchy_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cauchy_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ccol_indices_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ccol_indices_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ccol_indices_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cdist_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ceil_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ceil_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ceil_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ceil_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\celu_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\chain_matmul_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\chalf_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\channel_shuffle_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\channel_shuffle_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\channel_shuffle_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cholesky_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cholesky_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cholesky_inverse_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cholesky_inverse_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cholesky_solve_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\choose_qparams_optimized_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\chunk_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\clamp_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\clamp_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\clamp_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\clamp_max_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\clamp_max_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\clamp_max_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\clamp_max_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\clamp_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\clamp_min_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\clamp_min_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\clamp_min_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\clamp_min_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\clip_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\clone_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\coalesce_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\col2im_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\col2im_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\column_stack_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\col_indices_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\col_indices_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\col_indices_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\combinations_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\complex_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\complex_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\complex_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\concatenate_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\concat_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conj_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conj_physical_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conj_physical_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conj_physical_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conj_physical_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\constant_pad_nd_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\contiguous_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conv1d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conv2d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conv3d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\convolution_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\convolution_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\convolution_backward_overrideable_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\convolution_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\convolution_overrideable_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conv_depthwise3d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conv_depthwise3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conv_tbc_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conv_tbc_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conv_transpose1d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conv_transpose2d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\conv_transpose3d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\copysign_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\copysign_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\copysign_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\copysign_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\copysign_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\copy_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\copy_sparse_to_sparse_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\copy_sparse_to_sparse_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\corrcoef_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cosh_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cosh_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cosh_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cosh_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cosine_embedding_loss_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cosine_similarity_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cos_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cos_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cos_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cos_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\count_nonzero_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\count_nonzero_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\count_nonzero_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cov_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cross_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cross_entropy_loss_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\crow_indices_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\crow_indices_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\crow_indices_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ctc_loss_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_affine_grid_generator_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_affine_grid_generator_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_affine_grid_generator_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_affine_grid_generator_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_batch_norm_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_batch_norm_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_batch_norm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_convolution_add_relu_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_convolution_add_relu_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_convolution_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_convolution_relu_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_convolution_relu_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_convolution_transpose_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_convolution_transpose_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_grid_sampler_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_grid_sampler_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_grid_sampler_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_grid_sampler_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cudnn_is_acceptable_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cummaxmin_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cummax_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cummin_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cumprod_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cumprod_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cumprod_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cumprod_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cumprod_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cumsum_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cumsum_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cumsum_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cumsum_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\cumulative_trapezoid_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\data_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\deg2rad_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\dense_dim_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\dequantize_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\dequantize_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\dequantize_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\detach_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\detach_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\detach_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\det_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\diagflat_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\diagonal_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\diagonal_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\diagonal_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\diagonal_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\diagonal_scatter_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\diagonal_scatter_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\diag_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\diag_embed_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\diag_embed_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\diff_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\digamma_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\digamma_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\digamma_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\digamma_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\dim_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\dist_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\divide_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\div_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\div_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\div_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\div_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\div_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\dot_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\dot_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\dot_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\dropout_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\dsplit_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\dstack_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\einsum_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\elu_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\elu_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\elu_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\elu_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\elu_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\elu_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\elu_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\elu_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\embedding_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\embedding_bag_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\embedding_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\embedding_dense_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\embedding_dense_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\embedding_dense_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\embedding_renorm_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\embedding_renorm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\embedding_renorm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\embedding_renorm_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\embedding_sparse_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\empty_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\empty_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\empty_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\empty_like_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\empty_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\empty_permuted_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\empty_quantized_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\empty_strided_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\empty_strided_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\empty_strided_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\empty_strided_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\equal_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\equal_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\eq_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\eq_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\eq_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\eq_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\erfc_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\erfc_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\erfc_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\erfc_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\erfinv_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\erfinv_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\erfinv_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\erfinv_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\erf_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\erf_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\erf_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\erf_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\exp2_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\exp2_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\exp2_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\exp2_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\expand_as_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\expand_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\expand_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\expand_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\expm1_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\expm1_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\expm1_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\expm1_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\exponential_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\exponential_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\exponential_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\exponential_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\exp_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\exp_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\exp_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\exp_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\eye_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\eye_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\eye_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\eye_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fake_quantize_per_channel_affine_cachemask_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fake_quantize_per_channel_affine_cachemask_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fake_quantize_per_channel_affine_cachemask_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fake_quantize_per_channel_affine_cachemask_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fake_quantize_per_channel_affine_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fake_quantize_per_tensor_affine_cachemask_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fake_quantize_per_tensor_affine_cachemask_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fake_quantize_per_tensor_affine_cachemask_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fake_quantize_per_tensor_affine_cachemask_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fake_quantize_per_tensor_affine_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fbgemm_linear_fp16_weight_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fbgemm_linear_fp16_weight_fp32_activation_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fbgemm_linear_int8_weight_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fbgemm_linear_int8_weight_fp32_activation_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fbgemm_linear_quantize_weight_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fbgemm_pack_gemm_matrix_fp16_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fbgemm_pack_quantized_matrix_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\feature_alpha_dropout_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\feature_dropout_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_fft2_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_fftfreq_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_fftn_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_fftshift_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_fft_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_hfft2_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_hfftn_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_hfft_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_ifft2_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_ifftn_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_ifftshift_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_ifft_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_ihfft2_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_ihfftn_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_ihfft_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_irfft2_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_irfftn_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_irfft_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_rfft2_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_rfftfreq_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_rfftn_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fft_rfft_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fill_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fill_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fill_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fill_diagonal_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fill_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fix_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\flatten_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\flatten_dense_tensors_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fliplr_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\flipud_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\flip_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\flip_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\flip_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\float_power_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\floor_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\floor_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\floor_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\floor_divide_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\floor_divide_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\floor_divide_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\floor_divide_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\floor_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fmax_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fmax_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fmax_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fmax_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fmin_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fmin_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fmin_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fmin_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fmod_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fmod_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fmod_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fmod_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fmod_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fractional_max_pool2d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fractional_max_pool2d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fractional_max_pool2d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fractional_max_pool2d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fractional_max_pool2d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fractional_max_pool2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fractional_max_pool2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fractional_max_pool2d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fractional_max_pool3d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fractional_max_pool3d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fractional_max_pool3d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fractional_max_pool3d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fractional_max_pool3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fractional_max_pool3d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\frac_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\frac_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\frac_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\frac_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\frexp_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\frexp_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\frexp_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\frobenius_norm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\from_file_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\from_file_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\full_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\full_like_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\fused_moving_avg_obs_fake_quant_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gather_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gather_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gather_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gather_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gather_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gcd_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gcd_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gcd_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gcd_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gelu_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gelu_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gelu_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gelu_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gelu_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gelu_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gelu_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gelu_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\geometric_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\geometric_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\geometric_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\geometric_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\geqrf_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\geqrf_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ger_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\get_device_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ge_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ge_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ge_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ge_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\glu_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\glu_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\glu_backward_jvp_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\glu_backward_jvp_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\glu_backward_jvp_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\glu_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\glu_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\glu_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\glu_jvp_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\glu_jvp_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\glu_jvp_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\glu_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gradient_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\greater_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\greater_equal_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\grid_sampler_2d_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\grid_sampler_2d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\grid_sampler_2d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\grid_sampler_2d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\grid_sampler_2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\grid_sampler_2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\grid_sampler_3d_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\grid_sampler_3d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\grid_sampler_3d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\grid_sampler_3d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\grid_sampler_3d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\grid_sampler_3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\grid_sampler_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\group_norm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gru_cell_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gru_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gt_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gt_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gt_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\gt_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hamming_window_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hann_window_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardshrink_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardshrink_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardshrink_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardshrink_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardshrink_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardshrink_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardshrink_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardshrink_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardsigmoid_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardsigmoid_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardsigmoid_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardsigmoid_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardsigmoid_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardsigmoid_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardsigmoid_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardsigmoid_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardswish_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardswish_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardswish_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardswish_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardswish_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardswish_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardtanh_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardtanh_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardtanh_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardtanh_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hardtanh_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hash_tensor_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hash_tensor_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hash_tensor_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hash_tensor_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\heaviside_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\heaviside_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\heaviside_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\heaviside_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hinge_embedding_loss_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\histc_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\histc_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\histogramdd_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\histogram_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hsplit_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hstack_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\huber_loss_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\huber_loss_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\huber_loss_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\huber_loss_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\huber_loss_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hypot_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hypot_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hypot_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\hypot_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\i0_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\i0_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\i0_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\i0_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\igammac_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\igammac_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\igammac_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\igammac_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\igamma_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\igamma_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\igamma_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\igamma_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\im2col_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\im2col_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\imag_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_add_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_add_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_add_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_add_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_copy_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_copy_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_copy_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_fill_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_fill_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_fill_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_fill_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_put_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_reduce_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_reduce_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_reduce_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_reduce_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_select_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_select_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\index_select_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\indices_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\indices_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\indices_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\infinitely_differentiable_gelu_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\inner_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\instance_norm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\int_repr_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\inverse_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isclose_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isfinite_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isinf_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isin_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isin_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isin_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isin_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isnan_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isnan_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isnan_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isneginf_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isneginf_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isneginf_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isneginf_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isposinf_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isposinf_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isposinf_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isposinf_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\isreal_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\istft_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_coalesced_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_complex_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_conj_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_contiguous_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_distributed_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_floating_point_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_inference_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_leaf_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_neg_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_nonzero_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_pinned_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_same_size_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_set_to_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_set_to_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_signed_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\is_vulkan_available_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\item_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\kaiser_window_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\kl_div_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\kron_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\kthvalue_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\kthvalue_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\kthvalue_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\l1_loss_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\layer_norm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lcm_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lcm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lcm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lcm_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ldexp_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\leaky_relu_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\leaky_relu_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\leaky_relu_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\leaky_relu_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\leaky_relu_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\leaky_relu_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\leaky_relu_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\leaky_relu_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lerp_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lerp_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lerp_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lerp_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\less_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\less_equal_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\le_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\le_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\le_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\le_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lgamma_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lgamma_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lgamma_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lgamma_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lift_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lift_fresh_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lift_fresh_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lift_fresh_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_cholesky_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_cholesky_ex_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_cholesky_ex_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_cholesky_ex_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_cholesky_ex_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_cond_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_cross_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_cross_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_cross_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_cross_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_det_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_diagonal_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_eigh_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_eigvalsh_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_eigvals_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_eigvals_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_eigvals_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_eig_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_eig_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_householder_product_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_householder_product_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_inv_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_inv_ex_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_inv_ex_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_inv_ex_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_inv_ex_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_ldl_factor_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_ldl_factor_ex_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_ldl_factor_ex_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_ldl_factor_ex_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_ldl_factor_ex_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_ldl_solve_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_ldl_solve_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_ldl_solve_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_ldl_solve_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lstsq_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lstsq_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lstsq_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lu_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lu_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lu_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lu_factor_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lu_factor_ex_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lu_factor_ex_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lu_factor_ex_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lu_factor_ex_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lu_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lu_solve_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lu_solve_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lu_solve_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_lu_solve_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_matmul_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_matrix_exp_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_matrix_exp_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_matrix_exp_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_matrix_norm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_matrix_power_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_matrix_rank_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_multi_dot_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_norm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_pinv_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_pinv_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_pinv_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_qr_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_qr_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_qr_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_qr_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_slogdet_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_solve_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_solve_ex_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_solve_triangular_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_solve_triangular_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_svdvals_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_svd_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_tensorinv_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_tensorsolve_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_vander_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_vecdot_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_vector_norm_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_vector_norm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_vector_norm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg_vector_norm_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg__powsum_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg__powsum_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linalg__powsum_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linear_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linear_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linear_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linspace_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linspace_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linspace_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\linspace_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log10_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log10_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log10_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log10_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log1p_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log1p_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log1p_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log1p_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log2_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log2_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log2_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log2_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logaddexp2_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logaddexp2_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logaddexp2_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logaddexp2_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logaddexp_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logaddexp_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logaddexp_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logaddexp_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logcumsumexp_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logdet_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logical_and_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logical_and_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logical_and_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logical_not_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logical_not_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logical_not_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logical_or_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logical_or_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logical_or_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logical_xor_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logical_xor_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logical_xor_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logit_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logit_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logit_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logit_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logit_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logit_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logit_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logspace_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logspace_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logspace_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logspace_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logsumexp_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\logsumexp_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_normal_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_normal_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_normal_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_normal_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_sigmoid_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_sigmoid_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_sigmoid_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_sigmoid_forward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_sigmoid_forward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_softmax_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\log_softmax_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lshift_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lshift_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lshift_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lshift_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lstm_cell_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lstm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lstm_mps_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lt_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lt_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lt_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lt_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lu_solve_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lu_unpack_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lu_unpack_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lu_unpack_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\lu_unpack_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\margin_ranking_loss_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\masked_fill_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\masked_fill_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\masked_fill_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\masked_fill_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\masked_scatter_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\masked_scatter_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\masked_scatter_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\masked_scatter_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\masked_scatter_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\masked_select_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\masked_select_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\masked_select_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\matmul_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\matmul_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\matrix_exp_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\matrix_exp_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\matrix_H_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\matrix_power_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\maximum_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\maximum_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\maximum_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\maximum_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool1d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool1d_with_indices_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool2d_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool2d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool2d_with_indices_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool2d_with_indices_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool2d_with_indices_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool2d_with_indices_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool2d_with_indices_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool2d_with_indices_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool2d_with_indices_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool2d_with_indices_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool3d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool3d_with_indices_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool3d_with_indices_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool3d_with_indices_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_pool3d_with_indices_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_unpool2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_unpool2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_unpool3d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\max_unpool3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mean_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mean_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mean_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mean_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mean_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\median_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\median_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\median_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\meshgrid_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mH_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\minimum_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\minimum_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\minimum_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\minimum_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\min_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\min_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\min_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\min_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\min_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_batch_norm_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_batch_norm_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_batch_norm_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_batch_norm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_convolution_add_relu_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_convolution_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_convolution_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_convolution_relu_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_convolution_transpose_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_convolution_transpose_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_ctc_loss_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_ctc_loss_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_depthwise_convolution_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_depthwise_convolution_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_rnn_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_rnn_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_rnn_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\miopen_rnn_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mish_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mish_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mish_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mish_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mish_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mish_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mish_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_adaptive_avg_pool2d_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_convolution_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_linear_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_linear_backward_input_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_linear_backward_weights_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_linear_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_max_pool2d_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_max_pool2d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_max_pool3d_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_max_pool3d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_reorder_conv2d_weight_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_reorder_conv3d_weight_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_rnn_layer_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_rnn_layer_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_rnn_layer_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mkldnn_rnn_layer_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mm_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mm_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mode_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mode_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mode_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\moveaxis_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\movedim_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mps_convolution_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mps_convolution_transpose_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mse_loss_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mse_loss_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mse_loss_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mse_loss_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mse_loss_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mse_loss_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\msort_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mT_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\multilabel_margin_loss_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\multilabel_margin_loss_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\multilabel_margin_loss_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\multilabel_margin_loss_forward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\multilabel_margin_loss_forward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\multinomial_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\multinomial_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\multiply_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\multi_margin_loss_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\multi_margin_loss_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\multi_margin_loss_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\multi_margin_loss_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mul_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mul_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mul_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mul_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mul_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mvlgamma_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mvlgamma_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mvlgamma_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\mv_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nanmean_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nanmedian_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nanmedian_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nanmedian_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nanquantile_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nansum_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nansum_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nan_to_num_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nan_to_num_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nan_to_num_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\narrow_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\narrow_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\narrow_copy_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_batch_norm_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_batch_norm_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_batch_norm_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_batch_norm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_batch_norm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_channel_shuffle_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_channel_shuffle_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_dropout_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_dropout_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_dropout_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_dropout_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_dropout_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_dropout_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_group_norm_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_group_norm_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_group_norm_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_group_norm_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_group_norm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_group_norm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_layer_norm_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_layer_norm_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_layer_norm_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_layer_norm_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_layer_norm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_layer_norm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\native_norm_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\negative_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\neg_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\neg_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\neg_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\neg_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nested_to_padded_tensor_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\new_empty_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\new_empty_strided_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\new_empty_strided_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\new_full_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\new_ones_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\new_zeros_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nextafter_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nextafter_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nextafter_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nextafter_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ne_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ne_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ne_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ne_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss2d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss2d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss2d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss2d_forward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss2d_forward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss_forward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss_forward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss_forward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss_forward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nll_loss_nd_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nonzero_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nonzero_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nonzero_numpy_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nonzero_static_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nonzero_static_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\normal_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\normal_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\normal_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\normal_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\norm_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\norm_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\norm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\norm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\norm_except_dim_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\norm_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\not_equal_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\nuclear_norm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\numel_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\numpy_T_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ones_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ones_like_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\one_hot_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\orgqr_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ormqr_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ormqr_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\or_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\outer_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\output_nr_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pad_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pad_sequence_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pairwise_distance_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pdist_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\permute_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\permute_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\permute_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pinverse_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pin_memory_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pixel_shuffle_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pixel_shuffle_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pixel_shuffle_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pixel_unshuffle_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pixel_unshuffle_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pixel_unshuffle_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\poisson_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\poisson_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\poisson_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\poisson_nll_loss_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\polar_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\polar_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\polar_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\polygamma_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\polygamma_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\polygamma_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\polygamma_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\polygamma_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\positive_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pow_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pow_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pow_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\pow_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\prelu_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\prod_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\prod_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\prod_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\prod_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\prod_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\promote_types_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\put_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\put_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\put_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\put_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\qr_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantile_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantized_batch_norm_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantized_gru_cell_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantized_lstm_cell_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantized_max_pool1d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantized_max_pool2d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantized_max_pool3d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantized_rnn_relu_cell_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantized_rnn_tanh_cell_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantize_per_channel_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantize_per_channel_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantize_per_channel_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantize_per_tensor_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantize_per_tensor_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantize_per_tensor_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantize_per_tensor_dynamic_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantize_per_tensor_dynamic_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\quantize_per_tensor_dynamic_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\q_per_channel_scales_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\q_per_channel_zero_points_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rad2deg_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\randint_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\randint_like_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\randn_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\randn_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\randn_like_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\randn_like_compositeimplicitautogradnestedtensor_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\random_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\random_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\random_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\random_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\randperm_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\randperm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\randperm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rand_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rand_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rand_like_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\range_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\range_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\range_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\range_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\ravel_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\real_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reciprocal_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reciprocal_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reciprocal_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reciprocal_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\record_stream_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad1d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad1d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad1d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad1d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad1d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad1d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad1d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad1d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad2d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad2d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad3d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad3d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad3d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad3d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad3d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad3d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reflection_pad3d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\relu6_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\relu_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\relu_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\relu_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\relu_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\remainder_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\remainder_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\remainder_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\remainder_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\remainder_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\renorm_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\renorm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\renorm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\renorm_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\repeat_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\repeat_interleave_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\repeat_interleave_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\repeat_interleave_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\repeat_interleave_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad1d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad1d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad1d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad1d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad1d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad1d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad1d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad1d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad2d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad2d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad2d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad2d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad3d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad3d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad3d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad3d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\replication_pad3d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\requires_grad_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reshape_as_compositeimplicitautogradnestedtensor_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reshape_as_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reshape_compositeimplicitautogradnestedtensor_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\reshape_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\resize_as_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\resize_as_sparse_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\resize_as_sparse_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\resize_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\resize_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\resize_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\resize_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\resolve_conj_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\resolve_neg_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\result_type_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\retains_grad_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\retain_grad_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rms_norm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rnn_relu_cell_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rnn_relu_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rnn_tanh_cell_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rnn_tanh_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\roll_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\roll_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\roll_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rot90_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\round_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\round_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\round_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\round_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\row_indices_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\row_indices_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\row_indices_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\row_stack_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rrelu_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rrelu_with_noise_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rrelu_with_noise_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rrelu_with_noise_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rrelu_with_noise_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rrelu_with_noise_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rshift_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rshift_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rshift_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rshift_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rsqrt_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rsqrt_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rsqrt_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rsqrt_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rsub_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rsub_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\rsub_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\scalar_tensor_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\scaled_dot_product_attention_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\scatter_add_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\scatter_add_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\scatter_add_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\scatter_add_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\scatter_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\scatter_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\scatter_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\scatter_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\scatter_reduce_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\scatter_reduce_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\scatter_reduce_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\scatter_reduce_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\searchsorted_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\searchsorted_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\segment_reduce_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\segment_reduce_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\segment_reduce_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\select_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\select_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\select_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\select_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\select_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\select_scatter_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\select_scatter_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\selu_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\set_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\set_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\set_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\set_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\set_data_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\set_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sgn_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sgn_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sgn_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sgn_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sigmoid_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sigmoid_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sigmoid_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sigmoid_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sigmoid_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sigmoid_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sigmoid_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sigmoid_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\signbit_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\signbit_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\signbit_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\signbit_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sign_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sign_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sign_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sign_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\silu_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\silu_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\silu_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\silu_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\silu_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\silu_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\silu_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\silu_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\silu_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sinc_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sinc_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sinc_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sinc_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sinh_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sinh_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sinh_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sinh_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sin_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sin_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sin_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sin_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\size_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slice_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slice_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slice_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slice_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slice_inverse_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slice_scatter_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slice_scatter_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slogdet_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slow_conv3d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slow_conv3d_forward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slow_conv_dilated2d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slow_conv_dilated2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slow_conv_dilated2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slow_conv_dilated3d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slow_conv_dilated3d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slow_conv_dilated3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slow_conv_transpose2d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slow_conv_transpose2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slow_conv_transpose2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slow_conv_transpose2d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slow_conv_transpose3d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\slow_conv_transpose3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\smm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\smooth_l1_loss_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\smooth_l1_loss_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\smooth_l1_loss_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\smooth_l1_loss_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\smooth_l1_loss_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\smooth_l1_loss_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\smooth_l1_loss_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softmax_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softmax_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softplus_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softplus_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softplus_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softplus_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softplus_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softplus_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softplus_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softplus_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softshrink_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softshrink_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softshrink_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softshrink_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softshrink_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softshrink_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softshrink_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\softshrink_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\soft_margin_loss_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\soft_margin_loss_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sort_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sort_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sort_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sort_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sort_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sparse_bsc_tensor_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sparse_bsr_tensor_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sparse_compressed_tensor_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sparse_coo_tensor_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sparse_coo_tensor_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sparse_csc_tensor_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sparse_csr_tensor_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sparse_dim_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sparse_mask_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sparse_resize_and_clear_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sparse_resize_and_clear_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sparse_resize_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sparse_resize_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_airy_ai_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_airy_ai_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_airy_ai_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_airy_ai_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_j0_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_j0_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_j0_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_j0_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_j1_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_j1_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_j1_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_j1_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_y0_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_y0_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_y0_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_y0_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_y1_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_y1_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_y1_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_bessel_y1_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_t_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_t_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_t_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_t_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_t_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_u_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_u_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_u_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_u_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_u_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_v_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_v_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_v_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_v_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_v_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_w_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_w_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_w_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_w_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_chebyshev_polynomial_w_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_digamma_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_entr_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_entr_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_entr_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_entr_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_erfcx_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_erfcx_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_erfcx_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_erfcx_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_erfc_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_erfinv_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_erf_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_exp2_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_expit_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_expm1_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_gammaincc_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_gammainc_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_gammaln_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_hermite_polynomial_he_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_hermite_polynomial_he_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_hermite_polynomial_he_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_hermite_polynomial_he_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_hermite_polynomial_he_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_hermite_polynomial_h_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_hermite_polynomial_h_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_hermite_polynomial_h_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_hermite_polynomial_h_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_hermite_polynomial_h_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_i0e_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_i0e_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_i0e_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_i0e_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_i0_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_i1e_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_i1e_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_i1e_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_i1e_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_i1_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_i1_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_i1_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_i1_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_laguerre_polynomial_l_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_laguerre_polynomial_l_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_laguerre_polynomial_l_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_laguerre_polynomial_l_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_laguerre_polynomial_l_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_legendre_polynomial_p_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_legendre_polynomial_p_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_legendre_polynomial_p_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_legendre_polynomial_p_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_legendre_polynomial_p_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_log1p_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_logit_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_logsumexp_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_log_ndtr_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_log_ndtr_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_log_ndtr_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_log_ndtr_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_log_softmax_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_i0_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_i0_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_i0_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_i0_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_i1_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_i1_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_i1_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_i1_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_k0_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_k0_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_k0_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_k0_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_k1_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_k1_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_k1_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_modified_bessel_k1_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_multigammaln_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_ndtri_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_ndtri_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_ndtri_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_ndtri_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_ndtr_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_polygamma_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_psi_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_round_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_scaled_modified_bessel_k0_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_scaled_modified_bessel_k0_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_scaled_modified_bessel_k0_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_scaled_modified_bessel_k0_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_scaled_modified_bessel_k1_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_scaled_modified_bessel_k1_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_scaled_modified_bessel_k1_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_scaled_modified_bessel_k1_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_t_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_t_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_t_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_t_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_t_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_u_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_u_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_u_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_u_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_u_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_v_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_v_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_v_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_v_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_v_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_w_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_w_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_w_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_w_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_shifted_chebyshev_polynomial_w_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_sinc_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_softmax_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_spherical_bessel_j0_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_spherical_bessel_j0_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_spherical_bessel_j0_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_spherical_bessel_j0_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_xlog1py_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_xlog1py_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_xlog1py_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_xlog1py_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_xlog1py_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_xlogy_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_zeta_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_zeta_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_zeta_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_zeta_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\special_zeta_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\split_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\split_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\split_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\split_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\split_with_sizes_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\split_with_sizes_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\split_with_sizes_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\split_with_sizes_copy_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sqrt_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sqrt_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sqrt_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sqrt_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\square_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\squeeze_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\squeeze_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\squeeze_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sspaddmm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sspaddmm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sspaddmm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\stack_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\std_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\std_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\std_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\std_mean_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\std_mean_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\std_mean_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\std_mean_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\stft_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\storage_offset_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\stride_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\subtract_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sub_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sub_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sub_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sub_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sub_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sum_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sum_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sum_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sum_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sum_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sum_to_size_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\svd_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\swapaxes_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\swapdims_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sym_constrain_range_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sym_constrain_range_for_size_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sym_is_contiguous_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sym_numel_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sym_size_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sym_storage_offset_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\sym_stride_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\take_along_dim_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\take_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\take_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tanh_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tanh_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tanh_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tanh_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tanh_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tanh_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tanh_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tanh_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tan_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tan_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tan_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tan_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tensordot_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tensor_split_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\thnn_conv2d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\threshold_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\threshold_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\threshold_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\threshold_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\threshold_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\threshold_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\threshold_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\threshold_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tile_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\topk_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\topk_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\topk_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\topk_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\to_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\to_dense_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\to_dense_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\to_mkldnn_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\to_mkldnn_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\to_mkldnn_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\to_padded_tensor_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\to_sparse_bsc_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\to_sparse_bsr_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\to_sparse_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\to_sparse_csc_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\to_sparse_csr_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\trace_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\trace_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\trace_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\trace_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\transpose_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\transpose_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\transpose_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\trapezoid_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\trapz_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\triangular_solve_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\triangular_solve_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\triangular_solve_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\triangular_solve_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tril_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tril_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tril_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tril_indices_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tril_indices_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tril_indices_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\tril_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\triplet_margin_loss_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\triu_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\triu_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\triu_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\triu_indices_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\triu_indices_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\triu_indices_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\triu_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\true_divide_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\trunc_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\trunc_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\trunc_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\trunc_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\type_as_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\t_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\t_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\t_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unbind_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unbind_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unbind_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unflatten_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unflatten_dense_tensors_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unfold_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unfold_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unfold_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unfold_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unfold_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unfold_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unfold_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unfold_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\uniform_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\uniform_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\uniform_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\uniform_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unique_consecutive_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unique_consecutive_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unique_consecutive_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unique_dim_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unique_dim_consecutive_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unique_dim_consecutive_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unique_dim_consecutive_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unique_dim_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unique_dim_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unsafe_chunk_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unsafe_split_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unsafe_split_with_sizes_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unsqueeze_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unsqueeze_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\unsqueeze_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bicubic2d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bicubic2d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bicubic2d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bicubic2d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bicubic2d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bicubic2d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bicubic2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bicubic2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bicubic2d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bilinear2d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bilinear2d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bilinear2d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bilinear2d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bilinear2d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bilinear2d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bilinear2d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bilinear2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bilinear2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_bilinear2d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_linear1d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_linear1d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_linear1d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_linear1d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_linear1d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_linear1d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_linear1d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_linear1d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_linear1d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest1d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest1d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest1d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest1d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest1d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest1d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest1d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest1d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest1d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest2d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest2d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest2d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest2d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest2d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest2d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest2d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest2d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest3d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest3d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest3d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest3d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest3d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest3d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest3d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_nearest3d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_trilinear3d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_trilinear3d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_trilinear3d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_trilinear3d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_trilinear3d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_trilinear3d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_trilinear3d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_trilinear3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\upsample_trilinear3d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\values_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\values_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\values_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\value_selecting_reduction_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\vander_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\var_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\var_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\var_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\var_mean_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\var_mean_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\var_mean_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\var_mean_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\vdot_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\vdot_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\vdot_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_as_complex_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_as_complex_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_as_complex_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_as_complex_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_as_complex_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_as_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_as_real_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_as_real_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_as_real_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_as_real_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_as_real_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\view_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\vsplit_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\vstack_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\where_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\where_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\where_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\xlogy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\xlogy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\xlogy_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\xlogy_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\xlogy_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\xor_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\zeros_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\zeros_like_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\zeros_like_compositeimplicitautogradnestedtensor_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\zero_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\zero_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\zero_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\zero_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_adaptive_avg_pool2d_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_adaptive_avg_pool2d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_adaptive_avg_pool2d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_adaptive_avg_pool2d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_adaptive_avg_pool2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_adaptive_avg_pool2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_adaptive_avg_pool3d_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_adaptive_avg_pool3d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_adaptive_avg_pool3d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_adaptive_avg_pool3d_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_adaptive_avg_pool3d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_adaptive_avg_pool3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_addmm_activation_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_addmm_activation_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_addmm_activation_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_addmm_activation_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_add_batch_dim_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_add_relu_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_add_relu_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_add_relu_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_aminmax_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_aminmax_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_aminmax_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_amp_foreach_non_finite_check_and_unscale_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_amp_foreach_non_finite_check_and_unscale_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_amp_foreach_non_finite_check_and_unscale_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_amp_update_scale_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_amp_update_scale_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_amp_update_scale_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_amp_update_scale_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_assert_async_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_assert_async_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_assert_scalar_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_assert_tensor_metadata_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_assert_tensor_metadata_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_autocast_to_full_precision_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_autocast_to_reduced_precision_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_batch_norm_impl_index_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_batch_norm_impl_index_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_batch_norm_no_update_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_batch_norm_with_update_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_batch_norm_with_update_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_batch_norm_with_update_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cast_Byte_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cast_Char_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cast_Double_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cast_Float_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cast_Half_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cast_Int_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cast_Long_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cast_Short_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cdist_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cdist_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cdist_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cdist_forward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cdist_forward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cdist_forward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cholesky_solve_helper_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cholesky_solve_helper_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cholesky_solve_helper_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_choose_qparams_per_tensor_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_chunk_cat_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_chunk_cat_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_coalesced_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_coalesced_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_coalesce_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_compute_linear_combination_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_compute_linear_combination_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_conj_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_conj_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_conj_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_conj_physical_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_convert_indices_from_coo_to_csr_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_convert_indices_from_coo_to_csr_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_convert_indices_from_coo_to_csr_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_convert_indices_from_coo_to_csr_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_convert_indices_from_csr_to_coo_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_convert_indices_from_csr_to_coo_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_convert_indices_from_csr_to_coo_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_convert_indices_from_csr_to_coo_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_convert_weight_to_int4pack_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_convert_weight_to_int4pack_for_cpu_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_convolution_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_convolution_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_convolution_double_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_convolution_mode_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_conv_depthwise2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_copy_from_and_resize_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_copy_from_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cslt_compress_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cslt_sparse_mm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cslt_sparse_mm_search_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_ctc_loss_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_ctc_loss_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_ctc_loss_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_ctc_loss_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_ctc_loss_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_ctc_loss_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_ctc_loss_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cudnn_attention_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cudnn_attention_forward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cudnn_ctc_loss_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cudnn_ctc_loss_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cudnn_init_dropout_state_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cudnn_init_dropout_state_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cudnn_rnn_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cudnn_rnn_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cudnn_rnn_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cudnn_rnn_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cudnn_rnn_flatten_weight_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cudnn_rnn_flatten_weight_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cufft_clear_plan_cache_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cufft_get_plan_cache_max_size_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cufft_get_plan_cache_size_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cufft_set_plan_cache_max_size_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cummax_helper_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cummax_helper_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cummin_helper_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_cummin_helper_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_debug_has_internal_overlap_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_dim_arange_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_dirichlet_grad_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_dirichlet_grad_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_dirichlet_grad_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_dyn_quant_matmul_4bit_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_dyn_quant_pack_4bit_weight_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_efficientzerotensor_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_efficientzerotensor_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_efficientzerotensor_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_efficientzerotensor_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_efficient_attention_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_efficient_attention_forward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_dense_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_dense_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_dense_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_forward_only_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_forward_only_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_forward_only_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_per_sample_weights_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_per_sample_weights_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_per_sample_weights_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_embedding_bag_sparse_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_empty_affine_quantized_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_empty_affine_quantized_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_empty_per_channel_affine_quantized_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_empty_per_channel_affine_quantized_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_euclidean_dist_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fake_quantize_learnable_per_channel_affine_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fake_quantize_learnable_per_channel_affine_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fake_quantize_learnable_per_channel_affine_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fake_quantize_learnable_per_channel_affine_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fake_quantize_learnable_per_channel_affine_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fake_quantize_learnable_per_tensor_affine_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fake_quantize_learnable_per_tensor_affine_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fake_quantize_learnable_per_tensor_affine_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fake_quantize_learnable_per_tensor_affine_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fake_quantize_learnable_per_tensor_affine_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fake_quantize_per_tensor_affine_cachemask_tensor_qparams_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fake_quantize_per_tensor_affine_cachemask_tensor_qparams_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fake_quantize_per_tensor_affine_cachemask_tensor_qparams_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fft_c2c_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fft_c2c_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fft_c2r_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fft_c2r_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fft_r2c_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fft_r2c_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fill_mem_eff_dropout_mask_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fill_mem_eff_dropout_mask_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_flash_attention_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_flash_attention_forward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_flash_attention_forward_no_dropout_inplace_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foobar_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foobar_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_abs_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_abs_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_acos_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_acos_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_addcdiv_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_addcdiv_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_addcmul_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_addcmul_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_add_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_add_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_asin_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_asin_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_atan_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_atan_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_ceil_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_ceil_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_clamp_max_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_clamp_max_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_clamp_min_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_clamp_min_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_clone_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_clone_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_copy_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_cosh_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_cosh_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_cos_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_cos_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_div_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_div_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_erfc_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_erfc_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_erf_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_erf_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_expm1_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_expm1_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_exp_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_exp_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_floor_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_floor_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_frac_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_frac_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_lerp_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_lerp_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_lgamma_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_lgamma_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_log10_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_log10_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_log1p_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_log1p_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_log2_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_log2_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_log_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_log_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_maximum_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_maximum_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_max_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_max_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_minimum_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_minimum_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_mm_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_mul_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_mul_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_neg_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_neg_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_norm_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_norm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_powsum_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_powsum_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_pow_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_pow_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_reciprocal_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_reciprocal_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_round_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_round_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_rsqrt_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_rsqrt_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_sigmoid_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_sigmoid_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_sign_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_sign_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_sinh_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_sinh_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_sin_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_sin_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_sqrt_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_sqrt_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_sub_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_sub_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_tanh_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_tanh_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_tan_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_tan_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_trunc_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_trunc_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_zero_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_foreach_zero_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_functional_assert_async_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_functional_assert_scalar_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_functional_sym_constrain_range_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_functional_sym_constrain_range_for_size_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_adagrad_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_adagrad_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_adagrad_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_adamw_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_adamw_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_adamw_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_adam_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_adam_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_adam_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_dropout_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_dropout_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_moving_avg_obs_fq_helper_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_moving_avg_obs_fq_helper_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_moving_avg_obs_fq_helper_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_rms_norm_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_rms_norm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_rms_norm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_sdp_choice_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_sdp_choice_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_sdp_choice_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_sgd_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_sgd_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fused_sgd_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fw_primal_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fw_primal_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_fw_primal_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_gather_sparse_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_grid_sampler_2d_cpu_fallback_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_grid_sampler_2d_cpu_fallback_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_grouped_mm_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_grouped_mm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_has_compatible_shallow_copy_type_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_has_same_storage_numel_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_histogramdd_bin_edges_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_histogramdd_bin_edges_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_histogramdd_from_bin_cts_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_histogramdd_from_bin_cts_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_histogramdd_from_bin_tensors_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_histogramdd_from_bin_tensors_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_index_put_impl_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_index_put_impl_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_index_put_impl_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_index_put_impl_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_indices_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_indices_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_int_mm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_int_mm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_is_all_true_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_is_any_true_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_is_zerotensor_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_jagged_to_padded_dense_forward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_jagged_to_padded_dense_forward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_lazy_clone_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_check_errors_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_det_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_det_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_det_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_det_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_eigh_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_eigh_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_eigh_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_eigh_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_eigvals_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_eigvals_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_slogdet_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_slogdet_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_slogdet_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_slogdet_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_solve_ex_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_solve_ex_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_solve_ex_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_solve_ex_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_svd_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_svd_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_svd_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_linalg_svd_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_local_scalar_dense_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_local_scalar_dense_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_logcumsumexp_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_logcumsumexp_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_log_softmax_backward_data_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_log_softmax_backward_data_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_log_softmax_backward_data_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_log_softmax_backward_data_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_log_softmax_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_log_softmax_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_log_softmax_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_log_softmax_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_lstm_mps_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_lu_with_info_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_make_dep_token_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_make_dual_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_make_dual_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_make_dual_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_make_per_channel_quantized_tensor_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_make_per_channel_quantized_tensor_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_make_per_channel_quantized_tensor_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_make_per_tensor_quantized_tensor_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_make_per_tensor_quantized_tensor_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_make_per_tensor_quantized_tensor_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_masked_scale_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_masked_scale_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_masked_softmax_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_masked_softmax_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_masked_softmax_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_masked_softmax_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_masked_softmax_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_masked_softmax_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_mixed_dtypes_linear_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_mkldnn_reshape_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_mkldnn_transpose_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_mkldnn_transpose_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_mps_convolution_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_mps_convolution_transpose_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_native_batch_norm_legit_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_native_batch_norm_legit_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_native_batch_norm_legit_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_native_batch_norm_legit_no_training_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_native_multi_head_attention_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_native_multi_head_attention_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_native_multi_head_attention_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_neg_view_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_neg_view_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_neg_view_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_compute_contiguous_strides_offsets_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_compute_contiguous_strides_offsets_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_from_padded_and_nested_example_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_from_padded_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_from_padded_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_from_padded_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_get_values_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_get_values_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_tensor_from_mask_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_tensor_from_mask_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_tensor_from_mask_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_tensor_from_mask_left_aligned_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_tensor_from_mask_left_aligned_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_tensor_from_tensor_list_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_tensor_size_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_tensor_storage_offsets_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_tensor_strides_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_view_from_buffer_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_view_from_buffer_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_view_from_buffer_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_view_from_buffer_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_view_from_jagged_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nested_view_from_jagged_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_new_zeros_with_same_feature_meta_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nnpack_available_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_nnpack_spatial_convolution_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_pack_padded_sequence_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_pack_padded_sequence_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_padded_dense_to_jagged_forward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_padded_dense_to_jagged_forward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_pad_circular_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_pad_enum_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_pad_packed_sequence_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_pdist_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_pdist_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_pdist_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_pdist_forward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_pdist_forward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_pdist_forward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_philox_key_fold_in_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_philox_key_split_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_philox_normal_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_philox_normal_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_philox_normal_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_philox_uniform_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_philox_uniform_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_philox_uniform_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_pin_memory_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_prelu_kernel_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_prelu_kernel_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_prelu_kernel_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_prelu_kernel_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_print_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_propagate_xla_data_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_remove_batch_dim_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_reshape_alias_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_reshape_alias_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_reshape_alias_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_reshape_alias_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_reshape_alias_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_reshape_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_reshape_from_tensor_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_resize_output_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_resize_output_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_rowwise_prune_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_safe_softmax_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sample_dirichlet_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sample_dirichlet_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sample_dirichlet_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_saturate_weight_to_fp16_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_dot_product_attention_math_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_dot_product_cudnn_attention_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_dot_product_cudnn_attention_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_dot_product_efficient_attention_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_dot_product_efficient_attention_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_dot_product_flash_attention_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_dot_product_flash_attention_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_dot_product_flash_attention_for_cpu_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_dot_product_flash_attention_for_cpu_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_dot_product_fused_attention_overrideable_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_dot_product_fused_attention_overrideable_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_grouped_mm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_grouped_mm_v2_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_mm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_mm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_mm_v2_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_scaled_mm_v2_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_segment_reduce_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_segment_reduce_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_segment_reduce_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_shape_as_tensor_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_slow_conv2d_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_slow_conv2d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_slow_conv2d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_slow_conv2d_forward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_slow_conv2d_forward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sobol_engine_draw_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sobol_engine_ff_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sobol_engine_initialize_state_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sobol_engine_scramble_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_softmax_backward_data_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_softmax_backward_data_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_softmax_backward_data_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_softmax_backward_data_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_softmax_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_softmax_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_softmax_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_softmax_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_addmm_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_broadcast_to_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_broadcast_to_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_bsc_tensor_unsafe_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_bsr_tensor_unsafe_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_compressed_tensor_unsafe_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_compressed_tensor_with_dims_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_coo_tensor_unsafe_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_coo_tensor_with_dims_and_tensors_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_coo_tensor_with_dims_and_tensors_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_coo_tensor_with_dims_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_coo_tensor_with_dims_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_csc_tensor_unsafe_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_csr_prod_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_csr_sum_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_csr_tensor_unsafe_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_log_softmax_backward_data_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_log_softmax_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_log_softmax_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_mask_projection_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_mm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_semi_structured_addmm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_semi_structured_apply_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_semi_structured_apply_dense_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_semi_structured_linear_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_semi_structured_mm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_semi_structured_tile_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_softmax_backward_data_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_softmax_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_softmax_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_sparse_matmul_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_sum_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_sum_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_sparse_sum_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_spdiags_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_spdiags_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_stack_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_stack_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_standard_gamma_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_standard_gamma_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_standard_gamma_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_standard_gamma_grad_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_standard_gamma_grad_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_standard_gamma_grad_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_ambiguous_defaults_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_autograd_multiple_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_autograd_multiple_dispatch_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_autograd_multiple_dispatch_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_autograd_multiple_dispatch_native.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_autograd_multiple_dispatch_ops.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_autograd_multiple_dispatch_view.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_autograd_multiple_dispatch_view_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_autograd_multiple_dispatch_view_copy.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_autograd_multiple_dispatch_view_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_autograd_multiple_dispatch_view_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_autograd_multiple_dispatch_view_copy_native.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_autograd_multiple_dispatch_view_copy_ops.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_autograd_multiple_dispatch_view_native.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_autograd_multiple_dispatch_view_ops.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_check_tensor_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_functorch_fallback_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_functorch_fallback_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_optional_filled_intlist_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_optional_filled_intlist_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_optional_floatlist_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_optional_floatlist_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_optional_intlist_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_optional_intlist_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_parallel_materialize_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_serialization_subcmul_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_string_default_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_test_warn_in_autograd_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_thnn_differentiable_gru_cell_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_thnn_differentiable_lstm_cell_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_thnn_fused_gru_cell_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_thnn_fused_gru_cell_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_thnn_fused_gru_cell_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_thnn_fused_gru_cell_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_thnn_fused_lstm_cell_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_thnn_fused_lstm_cell_backward_impl_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_thnn_fused_lstm_cell_backward_impl_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_thnn_fused_lstm_cell_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_thnn_fused_lstm_cell_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_cpu_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_dense_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_bsc_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_bsc_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_bsc_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_bsr_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_bsr_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_bsr_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_csc_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_csc_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_csc_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_csr_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_csr_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_csr_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_to_sparse_semi_structured_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_transformer_encoder_layer_fwd_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_transformer_encoder_layer_fwd_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_transformer_encoder_layer_fwd_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_transform_bias_rescale_qkv_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_transform_bias_rescale_qkv_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_transform_bias_rescale_qkv_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_trilinear_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_trilinear_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_triton_multi_head_attention_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_triton_multi_head_attention_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_triton_scaled_dot_attention_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_triton_scaled_dot_attention_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_unique2_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_unique2_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_unique2_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_unique_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_unique_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_unique_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_unpack_dual_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_unsafe_index_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_unsafe_index_put_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_unsafe_masked_index_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_unsafe_masked_index_put_accumulate_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_unsafe_view_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bicubic2d_aa_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bicubic2d_aa_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bicubic2d_aa_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bicubic2d_aa_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bicubic2d_aa_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bicubic2d_aa_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bicubic2d_aa_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bicubic2d_aa_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bicubic2d_aa_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bilinear2d_aa_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bilinear2d_aa_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bilinear2d_aa_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bilinear2d_aa_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bilinear2d_aa_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bilinear2d_aa_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bilinear2d_aa_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bilinear2d_aa_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_bilinear2d_aa_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_lanczos2d_aa_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_lanczos2d_aa_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_lanczos2d_aa_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_lanczos2d_aa_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_lanczos2d_aa_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_lanczos2d_aa_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_lanczos2d_aa_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact1d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact1d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact1d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact1d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact1d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact1d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact1d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact1d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact1d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact2d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact2d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact2d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact2d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact2d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact2d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact2d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact2d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact2d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact3d_backward_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact3d_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact3d_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact3d_backward_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact3d_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact3d_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact3d_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact3d_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_upsample_nearest_exact3d_meta_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_use_cudnn_ctc_loss_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_use_cudnn_rnn_flatten_weight_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_use_miopen_ctc_loss_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_validate_compressed_sparse_indices_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_validate_compressed_sparse_indices_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_validate_sparse_bsc_tensor_args_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_validate_sparse_bsr_tensor_args_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_validate_sparse_compressed_tensor_args_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_validate_sparse_coo_tensor_args_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_validate_sparse_csc_tensor_args_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_validate_sparse_csr_tensor_args_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_values_copy_compositeexplicitautogradnonfunctional_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_values_copy_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_version_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_weight_int4pack_mm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_weight_int4pack_mm_for_cpu_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_weight_int8pack_mm_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_weight_int8pack_mm_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_weight_norm_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_weight_norm_differentiable_backward_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_weight_norm_interface_backward_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_weight_norm_interface_backward_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_weight_norm_interface_backward_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_weight_norm_interface_compositeexplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_weight_norm_interface_cpu_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_weight_norm_interface_cuda_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_wrapped_linear_prepack_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\ATen\ops\_wrapped_quantized_linear_prepacked_compositeimplicitautograd_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\c10\core\DispatchKey.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\c10\core\DispatchKeySet.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\c10\core\impl\LocalDispatchKeySet.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\c10\core\impl\PythonDispatcherTLS.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\c10\core\impl\TorchDispatchModeTLS.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\torch\csrc\utils\python_dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\torch\csrc\utils\torch_dispatch_mode.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\torch\headeronly\core\Dispatch.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\include\torch\headeronly\core\Dispatch_v2.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\onnx\_internal\exporter\_dispatching.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\utils\_python_dispatch.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\utils\__pycache__\_python_dispatch.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\_functorch\predispatch.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\_functorch\__pycache__\predispatch.cpython-313.pyc
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torch\_inductor\runtime\static_triton_launcher.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torchgen\api\dispatcher.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torchgen\dest\register_dispatch_key.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torchgen\packaged\ATen\templates\DispatchKeyFunction.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torchgen\packaged\ATen\templates\DispatchKeyFunctions.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torchgen\packaged\ATen\templates\DispatchKeyFunctions_inl.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torchgen\packaged\ATen\templates\DispatchKeyNativeFunctions.cpp
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torchgen\packaged\ATen\templates\DispatchKeyNativeFunctions.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torchgen\packaged\ATen\templates\RedispatchFunctions.cpp
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torchgen\packaged\ATen\templates\RedispatchFunctions.h
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torchgen\packaged\ATen\templates\RegisterDispatchDefinitions.ini
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\torchgen\packaged\ATen\templates\RegisterDispatchKey.cpp
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\transformers\monkey_patching.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\transformers\models\patchtsmixer\configuration_patchtsmixer.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\transformers\models\patchtsmixer\modeling_patchtsmixer.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\transformers\models\patchtst\configuration_patchtst.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\transformers\models\patchtst\modeling_patchtst.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\ultron\presets\spec-search-quickstart.toml
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\wrapt\patches.py
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\_deploy\windows\install.ps1
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\_install_scripts\install-rust.sh
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\_install_scripts\install.sh
-C:\Users\OMER\OpenUltron\.venv\Lib\site-packages\_install_scripts\ultron-uninstall.sh
-C:\Users\OMER\OpenUltron\configs\ultron\examples\spec-search-quickstart.toml
-C:\Users\OMER\OpenUltron\deploy\windows\install.ps1
-C:\Users\OMER\OpenUltron\docs\gen_install_script.py
-C:\Users\OMER\OpenUltron\docs\getting-started\install.md
-C:\Users\OMER\OpenUltron\docs\getting-started\installation.md
-C:\Users\OMER\OpenUltron\docs\getting-started\quickstart.md
-C:\Users\OMER\OpenUltron\examples\ultron\spec_search_quickstart.py
-C:\Users\OMER\OpenUltron\frontend\node_modules\@base-ui\react\docs\react\overview\quick-start.md
-C:\Users\OMER\OpenUltron\frontend\node_modules\@base-ui\react\utils\dispatchClickWithModifiers.d.mts
-C:\Users\OMER\OpenUltron\frontend\node_modules\@base-ui\react\utils\dispatchClickWithModifiers.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\@base-ui\react\utils\dispatchClickWithModifiers.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\@base-ui\react\utils\dispatchClickWithModifiers.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\@posthog\browser-common\dist\utils\patch.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\@posthog\browser-common\dist\utils\patch.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\@posthog\browser-common\dist\utils\patch.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\caniuse-lite\data\features\dispatchevent.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\caniuse-lite\data\features\pad-start-end.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\postinstall.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\actual\instance\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\actual\instance\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\actual\instance\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\actual\string\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\actual\string\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\actual\string\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\actual\string\virtual\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\actual\string\virtual\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\actual\string\virtual\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\es\instance\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\es\instance\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\es\instance\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\es\string\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\es\string\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\es\string\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\es\string\virtual\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\es\string\virtual\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\es\string\virtual\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\features\instance\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\features\instance\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\features\instance\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\features\string\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\features\string\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\features\string\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\features\string\virtual\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\features\string\virtual\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\features\string\virtual\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\full\instance\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\full\instance\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\full\instance\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\full\string\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\full\string\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\full\string\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\full\string\virtual\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\full\string\virtual\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\full\string\virtual\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\internals\error-stack-install.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\internals\error-stack-installable.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\internals\install-error-cause.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\internals\string-trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\modules\es.string.pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\modules\es.string.starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\modules\es.string.trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\stable\instance\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\stable\instance\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\stable\instance\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\stable\string\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\stable\string\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\stable\string\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\stable\string\virtual\pad-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\stable\string\virtual\starts-with.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\core-js\stable\string\virtual\trim-start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-abstract\2025\GeneratorStart.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\compat\padStart.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\compat\padStart.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\compat\startCase.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\compat\startCase.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\compat\startsWith.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\compat\startsWith.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\compat\trimStart.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\compat\trimStart.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\padStart.d.mts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\padStart.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\padStart.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\padStart.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\startCase.d.mts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\startCase.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\startCase.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\startCase.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\startsWith.d.mts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\startsWith.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\startsWith.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\startsWith.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\trimStart.d.mts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\trimStart.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\trimStart.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\compat\string\trimStart.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\string\startCase.d.mts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\string\startCase.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\string\startCase.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\string\startCase.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\string\trimStart.d.mts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\string\trimStart.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\string\trimStart.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\es-toolkit\dist\string\trimStart.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\framer-motion\dist\es\animation\optimized-appear\start.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\framer-motion\dist\es\animation\optimized-appear\start.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\immer\src\plugins\patches.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\align-horizontal-distribute-start.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\align-horizontal-distribute-start.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\align-horizontal-justify-start.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\align-horizontal-justify-start.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\align-start-horizontal.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\align-start-horizontal.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\align-start-vertical.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\align-start-vertical.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\align-vertical-distribute-start.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\align-vertical-distribute-start.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\align-vertical-justify-start.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\align-vertical-justify-start.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\between-horizonal-start.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\between-horizonal-start.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\between-horizontal-start.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\between-horizontal-start.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\between-vertical-start.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\between-vertical-start.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\list-restart.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\list-restart.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\list-start.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\list-start.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\text-align-justify-start.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\text-align-justify-start.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\text-align-start.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\text-align-start.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\zodiac-gemini.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\lucide-react\dist\esm\icons\zodiac-gemini.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\micromark-core-commonmark\dev\lib\label-start-image.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\micromark-core-commonmark\dev\lib\label-start-image.d.ts.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\micromark-core-commonmark\dev\lib\label-start-image.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\micromark-core-commonmark\dev\lib\label-start-link.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\micromark-core-commonmark\dev\lib\label-start-link.d.ts.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\micromark-core-commonmark\dev\lib\label-start-link.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\micromark-core-commonmark\lib\label-start-image.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\micromark-core-commonmark\lib\label-start-image.d.ts.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\micromark-core-commonmark\lib\label-start-image.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\micromark-core-commonmark\lib\label-start-link.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\micromark-core-commonmark\lib\label-start-link.d.ts.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\micromark-core-commonmark\lib\label-start-link.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\motion-dom\dist\es\animation\waapi\start-waapi-animation.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\motion-dom\dist\es\animation\waapi\start-waapi-animation.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\motion-dom\dist\es\view\start.mjs
-C:\Users\OMER\OpenUltron\frontend\node_modules\motion-dom\dist\es\view\start.mjs.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\napi-windows-process-start-time\native\process-start-time.win32-arm64.node
-C:\Users\OMER\OpenUltron\frontend\node_modules\napi-windows-process-start-time\native\process-start-time.win32-x64.node
-C:\Users\OMER\OpenUltron\frontend\node_modules\posthog-js\dist\src\request-dispatch.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\posthog-js\dist\src\extensions\replay\rrweb-plugins\patch.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\posthog-js\lib\src\request-dispatch.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\posthog-js\lib\src\request-dispatch.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\posthog-js\lib\src\request-dispatch.js.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\posthog-js\lib\src\extensions\replay\rrweb-plugins\patch.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\posthog-js\lib\src\extensions\replay\rrweb-plugins\patch.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\posthog-js\lib\src\extensions\replay\rrweb-plugins\patch.js.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\react-redux\src\connect\mapDispatchToProps.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\react-redux\src\hooks\useDispatch.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\react-router\docs\start\data\installation.md
-C:\Users\OMER\OpenUltron\frontend\node_modules\react-router\docs\start\declarative\installation.md
-C:\Users\OMER\OpenUltron\frontend\node_modules\react-router\docs\start\framework\installation.md
-C:\Users\OMER\OpenUltron\frontend\node_modules\recharts\es6\animation\useAnimationStartSnapshot.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\recharts\lib\animation\useAnimationStartSnapshot.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\recharts\types\animation\useAnimationStartSnapshot.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\regenerate-unicode-properties\Binary_Property\ID_Start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\regenerate-unicode-properties\Binary_Property\XID_Start.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\web-vitals\dist\modules\lib\getActivationStart.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\web-vitals\dist\modules\lib\getActivationStart.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\web-vitals\dist\modules\lib\getActivationStart.js.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\web-vitals\src\lib\getActivationStart.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\web-vitals-soft-navs\dist\modules\lib\getActivationStart.d.ts
-C:\Users\OMER\OpenUltron\frontend\node_modules\web-vitals-soft-navs\dist\modules\lib\getActivationStart.js
-C:\Users\OMER\OpenUltron\frontend\node_modules\web-vitals-soft-navs\dist\modules\lib\getActivationStart.js.map
-C:\Users\OMER\OpenUltron\frontend\node_modules\web-vitals-soft-navs\src\lib\getActivationStart.ts
-C:\Users\OMER\OpenUltron\frontend\src\pages\GetStartedPage.tsx
-C:\Users\OMER\OpenUltron\scripts\quickstart.sh
-C:\Users\OMER\OpenUltron\scripts\install\install-rust.sh
-C:\Users\OMER\OpenUltron\scripts\install\install.sh
-C:\Users\OMER\OpenUltron\scripts\install\ultron-uninstall.sh
-C:\Users\OMER\OpenUltron\src\ultron\cli\quickstart_cmd.py
-C:\Users\OMER\OpenUltron\src\ultron\cli\_install_detect.py
-C:\Users\OMER\OpenUltron\src\ultron\cli\__pycache__\quickstart_cmd.cpython-313.pyc
-C:\Users\OMER\OpenUltron\src\ultron\cli\__pycache__\_install_detect.cpython-313.pyc
-C:\Users\OMER\OpenUltron\src\ultron\evals\configs\gaia-gemini-31-pro.toml
-C:\Users\OMER\OpenUltron\src\ultron\evals\configs\liveresearch-gemini-31-pro.toml
-C:\Users\OMER\OpenUltron\src\ultron\evals\configs\pinchbench-gemini-31-pro.toml
-C:\Users\OMER\OpenUltron\src\ultron\evals\configs\taubench-gemini-31-pro.toml
-C:\Users\OMER\OpenUltron\src\ultron\learning\spec_search\gate\cold_start.py
-C:\Users\OMER\OpenUltron\src\ultron\mining\_install.py
-C:\Users\OMER\OpenUltron\src\ultron\mining\__pycache__\_install.cpython-313.pyc
-C:\Users\OMER\OpenUltron\src\ultron\server\gemini_helpers.py
-C:\Users\OMER\OpenUltron\src\ultron\tools\apply_patch.py
-C:\Users\OMER\OpenUltron\src\ultron\tools\__pycache__\apply_patch.cpython-313.pyc
-C:\Users\OMER\OpenUltron\tests\cli\test_install_detect.py
-C:\Users\OMER\OpenUltron\tests\cli\test_quickstart.py
-C:\Users\OMER\OpenUltron\tests\evals\comparison\test_cli_backend_dispatch.py
-C:\Users\OMER\OpenUltron\tests\install\test_quickstart_prerequisites.py
-C:\Users\OMER\OpenUltron\tests\install\test_uninstall.py
-C:\Users\OMER\OpenUltron\tests\install\bash\run_installer_pty.py
-C:\Users\OMER\OpenUltron\tests\install\bash\test_install.bats
-C:\Users\OMER\OpenUltron\tests\install\bash\test_install_rust.bats
-C:\Users\OMER\OpenUltron\tests\learning\spec_search\test_cold_start.py
-C:\Users\OMER\OpenUltron\tests\mining\test_install.py
-C:\Users\OMER\OpenUltron\tests\skills\test_cli_install.py
-C:\Users\OMER\OpenUltron\tests\tools\test_apply_patch.py
+C:\Users\OMER\OpenUltron>type "%USERPROFILE%\Downloads\16122026_GEMINI.md"
+# ARFEZ AI v7.0 ÔÇö GEMINI N─░HA─░ SENTEZ VE KARAR DESTEK RAPORU (`16122026_GEMINI.md`)
+
+## 1. Ajan Kimli─şi, Rol ve Dosya Kimli─şi
+- **Ajan / Rol:** `Gemini` (`agent_id: A5_GEMINI` | A┼şama 7: Nihai Sentez ve Karar Destek Uzman─▒ ÔÇö `OPERATIONAL_MULTI_AGENT`)
+- **Hedef Dosya:** `16122026_GEMINI.md` *(Yerel ├ğal─▒┼şma alan─▒na yaz─▒lm─▒┼şt─▒r; GitHub yazma eri┼şimi/token bulunmad─▒─ş─▒ndan `write_capability: LOCAL_WORKSPACE_ONLY` ÔÇö depoya push edilmemi┼ştir)*
+- **Mimari / `AK-10` Notu:** `OPERATIONAL_MULTI_AGENT` ak─▒┼ş─▒ yaln─▒zca operasyonel prompt senkronizasyonudur; `ARFEZ_AI_v7.0.md` ana ┼şartnamesini ve depodaki `0 .py` (`RUNTIME_UNVERIFIED`) uygulama durumunu de─şi┼ştirmez.
+
+## 2. Ba─şlay─▒c─▒ ┼Şartname S├╝r├╝m├╝, Dosya Kimli─şi, Normatif Hiyerar┼şi ve ├çal─▒┼şma Modu Beyan─▒
+- **Do─şrulanm─▒┼ş Ba─şlay─▒c─▒ Kaynak:** `ARFEZ_AI_v7.0.md` *(Kanonik: `https://github.com/ArfezAI/ARFEZ_AI_v6.2.1_FINAL/blob/main/ARFEZ_AI_v7.0.md`, Blob SHA: `c35f106f2deb05b1498ce7d619b1e1e5d04ad4de`, 11.573 sat─▒r / 971.731 bayt; yerel ┼şablondaki eski `ARFEZ_AI_v7.0.md` yerine GitHub g├╝ncel s├╝r├╝m├╝ do─şrulanm─▒┼şt─▒r)*
+- **S├╝r├╝m ─░├ğ Referans─▒:** `DOCUMENT_VERSION = 7.0 / 2026-12-11` + `EK-F config/thresholds.yaml v6.2.1-REV-D`
+- **Normatif Katman (`Y├Ânetici ├ûzeti Madde 5`):** `KISIM VI (B├Âl├╝m 74ÔÇô87)` + `EK-F` + onayl─▒ `EK-J / EK-M`; `EK-G` prototip; `EK-E [E.2.5.3, E.3.1, E.3.2, E.5] / EK-H / EK-I..O` bilgilendirici (`E.2.5.3` hari├ğ `E.1ÔÇôE.2.6` ve `E.4` tarihsel); `KISIM IÔÇôV / EK-A..D` tarihsel; `AK-01..AK-10` ve `ODR-01..ODR-12` pasif/ertelenmi┼ş.
+- **├çal─▒┼şma Modu (`workflow_mode`):** `OPERATIONAL_MULTI_AGENT` *(Aktif s─▒ra: `A0 [Google AI_3] ÔåÆ A1 [Google AI_1] ÔåÆ A2 [Google AI_2] ÔåÆ A3 [Google AI_4] ÔåÆ A4 [Google AI_5] ÔåÆ A0 [Google AI_3 ├çapraz Denetim] ÔåÆ A5 [Gemini] ÔåÆ A0 [Google AI_3 Son Denetim]`)*
+
+## 3. Zaman Damgalar─▒ ve Oturum Kimlikleri
+- **`analysis_id`:** `ARFEZ-20261216-0755Z-01` | **`session_id`:** `SES-20261216-16122026-V70`
+- **`decision_time`:** `2026-12-16T07:55:19Z` (`2026-12-16 02:55:19 ET` / `2026-12-16 10:55:19 TRT`)
+- **`asof_date`:** `2026-12-14` *(tamamlanm─▒┼ş son ABD EOD bar─▒; `2026-12-15` Yahoo bar─▒ `close: None` d├Ând├╝rm├╝┼şt├╝r)* | **`data_timestamp`:** `2026-12-14T21:00:00Z` *(SEC EDGAR PIT bildirimleri `<= 2026-12-15T22:14:44Z <= decision_time_utc` dahil)*
+
+## 4. ├çal─▒┼şma Modlar─▒, 8 G├╝venlik Kilidi ve Kalibrasyon / ├ûn Onay Durumu
+- **`workflow_mode`:** `OPERATIONAL_MULTI_AGENT` | **`execution_mode`:** `MANUAL_PORTFOLIO` | **`data_mode`:** `EOD`
+- **`calibration_mode` (`┬ğ75.2ÔÇô75.4`):** `COLD_START` *(kan─▒t durumu: `UNVERIFIED_DEFAULT_COLD_START` ÔÇö s─▒f─▒r kapal─▒ OOS i┼şlem, s─▒f─▒r ├╝retim backtesti, `MODEL_NOT_IMPLEMENTED`)*
+- **8 De─şi┼şmez Kilit (`ARFEZ_AI_v7.0`):** `LIVE_EXECUTION_ALLOWED=false`, `AUTO_EXECUTE_DEFAULT=false`, `PHASE_1_CORE_ONLY=true`, `ENABLE_PYRAMIDING=false`, `ENABLE_ASYMMETRIC_TPSL=false`, `ENABLE_CAPITAL_ROTATION=false`, `ENABLE_S_VOLUME_INST=false`, `ENABLE_S_VALUATION=false`
+- **4 Aktif Faz-1 Bayra─ş─▒ & 3 Ayr─▒ Sistem Parametresi:** `ENABLE_PORTFOLIO_STATE_STORE=true`, `ENABLE_CHANDELIER_EXIT=true`, `ENABLE_PROFIT_FLOOR=true`, `ENABLE_TRIM_COOLDOWN=true` | `KELLY_ENABLED=false`, `L2_L3_DATA_AVAILABLE=false`, `CASH_DEFAULT="T-BILL_4W"` (`cash_classification_only: true`, `actual_bond_purchase: false`)
+- **`A0 (Google AI_3)` A┼şama-6 ├ûn Onay Durumu:** **`READY_WITH_LIMITATIONS`** (`16122026_GOOGLE_AI_3_CAPRAZDENETCI.md` `hard_blocks_for_a5`: a├ğ─▒k ABD pozisyonlar─▒ en fazla `HOLD`, uygun adaylar `WAIT`, evren d─▒┼ş─▒ 18 sembol `REJECT`; `BUY_CANDIDATE`, `TRIM_*`, `EXIT` veya say─▒sal `Q_final`/`Exit_Risk_Score` ├╝retimi yasakt─▒r).
+
+## 5. K├╝resel Piyasa Rejimi, Siyah Ku─şu Kriterleri, `macro_quality_status` ve `macro_context_status`
+- **Ana Piyasa Rejimi (`┬ğ76.10A`, `38.3`):** **`HIGH_VOLATILITY`** *(Kademe ├Ânceli─şi: `CRISIS_STRESS > RISK_OFF > HIGH_VOLATILITY > TRANSITION > RISK_ON / NEUTRAL`)*
+  - **Siyah Ku─şu / `CRISIS_STRESS` Kontrol├╝ (`>=2` kriter gerekir ÔåÆ `0/4`):** `VIX = 24.61 < 40`, 1G `VIX` art─▒┼ş─▒ `+%5.85 < +30%`, `SPY` 1G getiri sert ├ğ├Âk├╝┼ş (`<= -%3.5`) yok, `HY OAS` ikincil kaynak `~%3.85 < %6.00` ÔåÆ **`CRISIS_STRESS` aktif de─şil**.
+  - **`HIGH_VOLATILITY` Tetikleyicileri (`TAMAM`):** `CBOE VIX` ard─▒┼ş─▒k 2 EOD g├╝n├╝ `[22, 40]` band─▒nda (`12-11: 23.25`, `12-14: 24.61`; `252G medyan = 17.485`) VE `SPY ATR14 / Close = %1.872 > P80 (%1.402)` + `SPY ($697.43) < SMA50 ($747.47) & < SMA200 ($735.39)` + `DX-Y.NYB = 105.92 (z_20d > +2¤â)`. `RISK_OFF` ise `VIX <= 25` ve `NH-NL` eksikli─şi nedeniyle kesin do─şrulanamad─▒─ş─▒ndan **`HIGH_VOLATILITY`** atanm─▒┼şt─▒r.
+- **`macro_quality_status` (`7` etiket):** **`MISSING`** *(CBOE `VIX_History.csv` ve US Treasury g├╝nl├╝k e─şri `VALID`; ancak `NH-NL`, `%>50SMA`, `%>200SMA` piyasa geni┼şli─şi ve CBOE `totalpc.csv` `MISSING`, FRED `BAMLH0A0HYM2` 252G CSV serisi ortamda zaman a┼ş─▒m─▒na u─şrad─▒─ş─▒ndan `VALID` kabul edilmez)*.
+- **`macro_context_status` (`INDPRO / PAYEMS / CPI`):** **`WARNING`**
+  - **FOMC (`2026-12-09`):** Politika faizi `+25 bps` art─▒┼şla **`%4.00ÔÇô%4.25`** band─▒na ├ğekildi (`12ÔÇô0` oy).
+  - **BLS CPI (`Kas─▒m 2026`, yay─▒n `2026-12-10T13:30Z`):** Man┼şet `-0.1% MoM` / **`%3.7 YoY`**; ├çekirdek `+0.2% MoM` / **`%2.9 YoY`**.
+  - **BLS ─░stihdam (`Kas─▒m 2026`, yay─▒n `2026-12-04T13:30Z`):** Tar─▒m d─▒┼ş─▒ istihdam `-6.000` (Eyl├╝lÔÇôEkim toplam `-78.000` revizyon), i┼şsizlik `%4.0`.
+  - **Fed G.17 Sanayi ├£retimi (`WARNING` nedeni):** Kas─▒m 2026 G.17 yay─▒n─▒ **`2026-12-16 14:15Z`** (`> decision_time_utc 07:55:19Z`) oldu─şundan PIT-ge├ğerli son veri Ekim 2026 (`-0.4% MoM`, kapasite kullan─▒m─▒ `~%76.4`) olup FRED makine-okur CSV u├ğ noktalar─▒ ortamda zaman a┼ş─▒m─▒na u─şram─▒┼şt─▒r.
+
+## 6. Makroekonomik Ko┼şullar, ├çapraz-Varl─▒k G├Âr├╝n├╝m├╝ ve `┬ğ78.6` / `┬ğ78A.6` Skorlar─▒
+> **B├Âl├╝m 74.4 & ┬ğ78A.6 (`P0-05`) Kural─▒:** Do─şrulanm─▒┼ş ├╝retim Python/SQL motoru ├ğal─▒┼şmad─▒─ş─▒ndan (`RUNTIME_UNVERIFIED`) ve `macro_quality_status = MISSING` (`NH-NL` yok; FRED `BAMLH0A0HYM2` 252G `med/IQR` yok) oldu─şundan normatif nihai skorlar **`null` (`NOT_COMPUTED`)** b─▒rak─▒lm─▒┼şt─▒r; eksik Boolean modifikat├Ârler asla `False` say─▒lmaz.
+
+| Bile┼şen / Fakt├Âr | A─ş─▒rl─▒k (`w`) | Do─şrulanm─▒┼ş PIT Girdileri (`asof_date = 2026-12-14`) | Ara / K─▒smi Tan─▒ Hesab─▒ (`┬ğ78.6` / `┬ğ78A.6`) | Kanonik Motor Skoru | Kalite & Blokaj Durumu |
+|---|---:|---|---|---:|---|
+| **`S_macro_regime` (`┬ğ78.6`)** | `0.13` | `VIX = 24.61` (`252G med 17.485`), `US 10Y = %4.86`, `2Y = %4.72` (`+14 bps`), `HY OAS` ikincil `~%3.85` (252G CSV yok) | `s_vix = -0.3073`, `s_curve = +0.0933`, `s_hy = NOT_COMPUTED` | **`null`** | **`NOT_COMPUTED / RUNTIME_UNVERIFIED`** *(FRED 252G IQR `MISSING`)* |
+| **`S_cross_asset` (`┬ğ78.6`)** | `0.08` | `SPY = $697.43` (`R20d -%7.55`), `RSP = $210.23` (`R20d -%4.94`), `DXY = 105.92` (`z20 = +2.024/+2.077/+2.36`), `breadth_pct = MISSING` | `s_eqw = +0.6535`, `s_dxy = -0.8097` *(DXY >+2¤â)*, `s_breadth = MISSING` | **`null`** | **`NOT_COMPUTED / WAIT("DATA_QUALITY")`** *(`breadth_pct` eksik)* |
+| **`S_Regime` (`┬ğ78A.6`, SAT)** | `0.16129` *(norm)* | Taban `HIGH_VOLATILITY = 50`; `VIX<=25` (`+0`), `^GSPC 6984.58 < SMA50 7494.91` (`+5`), `DXY >+2¤â` (`+10`), **`NH-NL = MISSING`** | `P0-05` gere─şi `macro_quality_status = MISSING` iken sessiz `False` yasakt─▒r | **`null`** | **`BLOCKED`** *(`REGIME_MACRO_DATA_MISSING_BLOCKED`)* |
+
+## 7. Sekt├Âr, Alt-Sekt├Âr ve Rekabet G├Âr├╝n├╝m├╝ (`B├Âl├╝m 78.7` ÔÇö `S_sector`, `w = 0.09`)
+- **GICS Sekt├Âr ETF 60G G├Âreceli Performans (`SPY R_60d = -8.44%`, `2026-12-14`):** `XLV +5.94%` (Savunma lideri), `XLY +3.96%`, `XLU +2.55%`, `XLC -1.77%`, `XLB -1.78%`, `XLF -3.94%`, `XLI -4.48%`, **`XLK -19.20%`** (Teknoloji sert geride). T├╝m 25 sembolda GICS sekt├Âr medyan `OpMargin_sector_median / MAD` serisi mevcut olmad─▒─ş─▒ndan kanonik **`S_sector = null` (`NOT_COMPUTED / RUNTIME_UNVERIFIED`)** b─▒rak─▒lm─▒┼şt─▒r.
+
+| Sembol | GICS Sekt├Âr & ETF | `Stock R_60d` | `ETF R_60d` | `Stock - ETF` (`60G`) | Kanonik `S_sector` (`┬ğ78.7`) |
+|---|---|---:|---:|---:|---|
+| **GOOGL** | Communication Services (`XLC`) | `-23.73%` | `-1.77%` | `-21.96%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **META** | Communication Services (`XLC`) | `-0.99%` | `-1.77%` | `+0.78%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **SKHY** | Information Technology (`XLK`) | `-33.79%` | `-19.20%` | `-14.59%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **MU** | Information Technology (`XLK`) | `-27.19%` | `-19.20%` | `-7.98%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **CRM** | Information Technology (`XLK`) | `-30.86%` | `-19.20%` | `-11.66%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **COF** | Financials (`XLF`) | `-16.94%` | `-3.94%` | `-13.00%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **ETR** | Utilities (`XLU`) | `-1.54%` | `+2.55%` | `-4.09%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **LNT** | Utilities (`XLU`) | `+6.42%` | `+2.55%` | `+3.86%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **INTC** | Information Technology (`XLK`) | `-52.25%` | `-19.20%` | `-33.04%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **XEL** | Utilities (`XLU`) | `+6.47%` | `+2.55%` | `+3.92%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **MCHP** | Information Technology (`XLK`) | `-22.67%` | `-19.20%` | `-3.47%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **AEE** | Utilities (`XLU`) | `+3.47%` | `+2.55%` | `+0.92%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **CG** | Financials (`XLF`) | `-11.05%` | `-3.94%` | `-7.11%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **TTMI** | Information Technology (`XLK`) | `-49.18%` | `-19.20%` | `-29.98%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **BGC** | Financials (`XLF`) | `-10.88%` | `-3.94%` | `-6.95%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **CENX** | Materials (`XLB`) | `-31.07%` | `-1.78%` | `-29.29%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **SONO** | Consumer Discretionary (`XLY`) | `+18.29%` | `+3.96%` | `+14.32%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **RUN** | Industrials (`XLI`) | `-16.88%` | `-4.48%` | `-12.40%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **VRNS** | Information Technology (`XLK`) | `+4.50%` | `-19.20%` | `+23.70%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **SYNA** | Information Technology (`XLK`) | `+24.58%` | `-19.20%` | `+43.79%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **PAYO** | Financials (`XLF`) | `+0.84%` | `-3.94%` | `+4.78%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **CRWV** | Information Technology (`XLK`) | `-51.39%` | `-19.20%` | `-32.19%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **GLXY** | Financials (`XLF`) | `-63.87%` | `-3.94%` | `-59.93%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **TPG** | Financials (`XLF`) | `-7.12%` | `-3.94%` | `-3.18%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+| **ABCL** | Health Care (`XLV`) | `-14.33%` | `+5.94%` | `-20.28%` | **`null` (`NOT_COMPUTED`)** *(sekt├Âr medyan/MAD eksik)* |
+
+## 8. Girdi/Ajan Dosya Kontrol├╝, ─░sim Standard─▒ ve `A4 (GOOGLE AI_5)` Ba─ş─▒ms─▒z Risk Denetim Modu
+| Ajan / Rol | Kanonik Dosya Ad─▒ (`PORMPT_GEMINI`) | Depodaki Ger├ğek Dosya Ad─▒ | Dosya Durumu & ─░sim Standard─▒ |
+|---|---|---|---|
+| `A0` (Koordinat├Âr & A┼şama-6) | `16122026_GOOGLE_AI_3.md` | `16122026_GOOGLE_AI_3_KOORDINATOR.md` & `_CAPRAZDENETCI.md` | `FOUND` (`NAMING_STANDARD_DEVIATION`) |
+| `A1` (Temel & Olaylar) | `16122026_GOOGLE.md` | `16122026_GOOGLE_AI_1.md` | `FOUND` (`NAMING_STANDARD_DEVIATION`) |
+| `A2` (De─şerleme & EDGE) | `16122026_GOOGLE_2.md` | `16122026_GOOGLE_AI_2.md` | `FOUND` (`NAMING_STANDARD_DEVIATION`) |
+| `A3` (Teknik & Stop) | `16122026_GOOGLE_AI_4.md` | `16122026_GOOGLE_AI_4.md` | `FOUND` (`STANDARD_OK`) |
+| `A4` (Risk & Mutabakat) | `16122026_GOOGLE_AI_5.md` | `16122026_GOOGLE_AI_5.md` | `FOUND` (`STANDARD_OK`; JSON ge├ğerli, dosya sonunda eksik kapatma ` ``` ` fark edildi) |
+- **Oturum Uyumu:** T├╝m 6 dosyada `analysis_id = ARFEZ-20261216-0755Z-01`, `session_id = SES-20261216-16122026-V70` ve `asof_date = 2026-12-14` birebir e┼şle┼şti─şinden durum **`NAMING_STANDARD_DEVIATION`** (*`CONFLICT` de─şil*) olarak kilitlenmi┼ştir.
+- **`A4 (GOOGLE AI_5)` Risk Denetimi & Sa─şlay─▒c─▒ Ba─ş─▒ms─▒zl─▒─ş─▒ (`ODR-12`):** `audit_mode_a4 = BLIND_AUDIT_EXECUTED`, **`independent_verification_status = NOT_INDEPENDENTLY_VERIFIED`** *(A0ÔÇôA5 t├╝m ajanlar Google sa─şlay─▒c─▒ ailesindedir; `SOURCE_CONSISTENCY_REVIEW` + `SPEC_COMPLIANCE_REVIEW` uyguland─▒)*. A4 vetolar─▒ (`RECONCILIATION_REQUIRED`, `Q_final = null`, `Kill Switch BLOCKED_BY_RECONCILIATION`) A5 taraf─▒ndan a┼ş─▒lmam─▒┼şt─▒r.
+
+## 9. Kaynak / Ajan ├çeli┼şkileri, `SPEC_CONFLICT` Kay─▒tlar─▒ ve ├ç├Âz├╝m Hiyerar┼şisi
+> *Tek-Ana-Yer: 1) Normatif ┼Şartname (`KISIM VI + EK-F + onayl─▒ EK-J/EK-M`) > 2) Katman-1 Kaynak > 3) PIT (`available_at <= decision_time`) > 4) Alan Otoritesi & `A4/A0` Veto > 5) Muhafazak├ór Taraf.*
+
+| Kaynak / Konu | Tespit Edilen ├çeli┼şki veya `SPEC_CONFLICT` | Ba─şlay─▒c─▒ ┼Şartname H├╝km├╝ & ├ç├Âz├╝m |
+|---|---|---|
+| `B├Âl├╝m 76.5 vs 80` (`WEEKLY_LOSS_STRUCTURAL = -0.10`) | `76.5` `-10%` haftal─▒k zarar tetikleyicisi yazarken `80` ge├ği┼ş tablosunda otomatik Kill Switch ge├ği┼ş kural─▒ yoktur. | **`SPEC_CONFLICT` korunur**; haftal─▒k zarar otomatik Kill Switch ge├ği┼şi say─▒lmad─▒. |
+| `B├Âl├╝m 79.1/79.2 vs EK-F / 79B.1` (`Spread_avg`) | `0.10 * mean((H-L)/C)` ile `1.0 * (H-L)/C` aras─▒nda `10├ù` spread fark─▒ mevcuttur. | **`SPEC_CONFLICT` korunur**; `INFERRED` spread NBBO say─▒lmad─▒, `c_norm_ex_comm` iki bant notuyla raporland─▒. |
+| `B├Âl├╝m 77 Ad─▒m 10 vs 79B.2` (`0.002` EDGE) | `P50_net > 0` ile `P50_net >= 0.002` aras─▒nda `0 <= P50_net < 0.002` ├ğeli┼şkisi vard─▒r. | **`SPEC_CONFLICT` korunur**; zaten `P50_net = NOT_COMPUTABLE` (`COLD_START`). |
+| `B├Âl├╝m 76.9 vs EK-O.1.4` (`QualityEnum`) | `76.9` `7` etiket (`UNKNOWN` dahil), `EK-O.1.4` `6` etiket tan─▒mlar. | **`SPEC_CONFLICT` korunur**; `UNKNOWN` yaln─▒z global/makro istisnalar─▒nda tutulup `field_quality` alanlar─▒na atanmad─▒. |
+| `B├Âl├╝m 76.9 vs 78.3` (`<= 0` & `Cash Runway`) | Negatif `EPS/FCF` kural─▒ ile `Cash Runway` form├╝l (`y─▒l`) vs metin (`ay`) birim ├ğeli┼şkisi + `78.8` `age_days` (`first_published` vs `available_at`). | **`SPEC_CONFLICT` korunur**; negatif veriler `78.3` sekt├Âr adapt├Âr├╝ne al─▒nd─▒, `Cash Runway` ham y─▒l (`y`) cinsinden b─▒rak─▒ld─▒. |
+| `B├Âl├╝m E.5 (14 madde)` & `79.1` `Stop_ATR` ├çarpan─▒ | `SAT` alt motorlar─▒ i├ğin `14` ├ğ├Âz├╝m bekleyen `E.5` ├ğeli┼şkisi + `79.1` `low/mid/high_vol` s─▒n─▒rlar─▒n─▒n normatif yoklu─şu. | **`OWNER_DECISION_REQUIRED` / `Stop_ATR = null`**, `Exit_Risk_Score = null`. |
+| `A0/A4`: Portf├Ây Maliyet Birimi & `16.12` Canl─▒ vs `12-14` EOD | Kullan─▒c─▒n─▒n `$297 / $198 / $198` (`16.11` OHLCV aral─▒─ş─▒yla ├ğeli┼şir) ve `16.12 10:44 TRT` g├Âr├╝nt├╝s├╝ (`$2,113.40`) vs `12-14 EOD` (`$1,849.59` ABD / `~$2,119.62` ASELS dahil) + `79A.4` kesirli lot (`floor`). | **`CONFLICT_USER_VS_A0_PORTFOLIO` / `BLOCKED_BY_RECONCILIATION`**; t├╝m a├ğ─▒k ABD pozisyonlar─▒ `HOLD` kilidinde tutulur. |
+| `A1 vs A2` SEC Birincil D├╝zeltmeleri | `CRWV` borcu (`$17.31B` Q1 ÔåÆ `$46.87B` Q3 `htm`), `GOOGL` gelir (FY24 ÔåÆ FY25/TTM) & KV yat─▒r─▒mlar (`+$208.77B`), `META` (`+$71.23B`), `VRNS/SYNA/PAYO` gizli M&A s├Âzle┼şmeleri, `CRM` Finnhub tarih ├ğeli┼şkisi. | **Katman-1 (`SEC EDGAR`) & `A2` alan otoritesi ├╝st├╝nl├╝─ş├╝** gere─şi A2 birincil SEC de─şerleri esas al─▒nd─▒. |
+| `A3 vs A4` (`ABCL stop_struct`) & `DXY z_20d` | `ABCL` yap─▒sal stopu `A3`'te **`$9.5259`** (`N=5` `2026-11-20` pivotu), `A4` tablosunda `$10.2233`; `DXY z_20d` A3'te `+2.36`, Python ├Ârneklem/pop├╝lasyon `+2.0242/+2.0768`. | **Alan otoritesi (`A3` teknik/stop)** gere─şi `ABCL` i├ğin `$9.5259` esas al─▒nd─▒; `DXY` her iki hesapta `>+2¤â` tetikleyicisini do─şrular. |
+
+## 10. Aday Hisseler ve Evren De─şerlendirmesi (`B├Âl├╝m 77` 14 Ad─▒m ÔåÆ `AL / BEKLE / RED`)
+### A. 22 Uygun ├çekirdek ─░zleme Aday─▒ (`WAIT` ÔÇö `BUY_CANDIDATE = 0`)
+
+| Sembol | Evren (`76.7`) & `76.8` | PIT & `76.9` Kalite | `W-2026-11-B` (`G / H / Val`) & `s_tech` | `78.5` & EDGE (`P50_net`) | `A4` `Q_final` Kap─▒s─▒ (`Corr / Single7%`) | Nihai Karar & Dayana─ş─▒ |
+|---|---|---|---|---|---|---|
+| **MU** (`$739.65`) | `VALID_CORE` / `76.8` BLACKOUT (`17.12 AMC`, T-1G) | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:+1.000 H:+1.000 V:-1.000` / `s_tech=0.2005` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.9115 (`0`), S7=0, stop_str=$650.18) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, EVENT_OR_REGIME_LOCK`)** |
+| **CRM** (`$164.50`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:+0.026 H:0.000 V:+1.000` / `s_tech=-0.3717` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.2397 (`NO_CORR_CAP`), S7=0, stop_str=$154.33) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, POSITION_NOT_FEASIBLE`)** |
+| **COF** (`$168.14`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:-0.265 H:+1.000 V:+0.981` / `s_tech=-0.9841` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.2646 (`NO_CORR_CAP`), S7=0, stop_str=K─▒r─▒k (`INVALID_STRUCTURAL_STOP`)) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, INVALID_STRUCTURAL_STOP_ABOVE_ENTRY`)** |
+| **ETR** (`$100.44`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:N/A H:-1.000 V:NOT_COMPUTED` / `s_tech=-0.9284` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.2328 (`NO_CORR_CAP`), S7=1, stop_str=$96.42) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, RECONCILIATION_REQUIRED`)** |
+| **LNT** (`$69.82`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:N/A H:-1.000 V:NOT_COMPUTED` / `s_tech=-0.5834` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=-0.0916 (`NO_CORR_CAP`), S7=1, stop_str=$62.19) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, RECONCILIATION_REQUIRED`)** |
+| **INTC** (`$51.86`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:+0.494 H:-1.000 V:-1.000` / `s_tech=-0.5803` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.7504 (`50PCT_REDUCE_DIAG`), S7=2, stop_str=$48.90) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, CORR_50PCT_REDUCE_0_7504`)** |
+| **XEL** (`$76.98`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:N/A H:-1.000 V:NOT_COMPUTED` / `s_tech=-0.5734` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=-0.0631 (`NO_CORR_CAP`), S7=1, stop_str=$68.34) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, RECONCILIATION_REQUIRED`)** |
+| **MCHP** (`$56.66`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:+0.786 H:-1.000 V:-1.000` / `s_tech=-0.5549` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.7261 (`NO_CORR_CAP`), S7=2, stop_str=$53.14) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, RECONCILIATION_REQUIRED`)** |
+| **AEE** (`$105.78`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:N/A H:-1.000 V:NOT_COMPUTED` / `s_tech=-0.3287` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=-0.0888 (`NO_CORR_CAP`), S7=1, stop_str=$97.65) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, RECONCILIATION_REQUIRED`)** |
+| **CG** (`$35.67`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:-1.000 H:N/A V:NOT_APPL` / `s_tech=-0.9043` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.4352 (`NO_CORR_CAP`), S7=3, stop_str=$35.23) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, RECONCILIATION_REQUIRED`)** |
+| **TTMI** (`$59.95`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:+1.000 H:0.000 V:-1.000` / `s_tech=-0.5591` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.8301 (`50PCT_REDUCE_DIAG`), S7=2, stop_str=$52.36) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, CORR_50PCT_REDUCE_0_8301`)** |
+| **BGC** (`$10.89`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:+0.425 H:N/A V:NOT_APPL` / `s_tech=-0.2533` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.3725 (`NO_CORR_CAP`), S7=11, stop_str=$10.21) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, RECONCILIATION_REQUIRED`)** |
+| **CENX** (`$26.89`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:N/A H:+1.000 V:-1.000` / `s_tech=-0.9062` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.6698 (`NO_CORR_CAP`), S7=4, stop_str=K─▒r─▒k (`INVALID_STRUCTURAL_STOP`)) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, INVALID_STRUCTURAL_STOP_ABOVE_ENTRY`)** |
+| **SONO** (`$18.37`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:+0.171 H:+1.000 V:-0.915` / `s_tech=0.4136` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.3959 (`NO_CORR_CAP`), S7=7, stop_str=$13.93) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, RECONCILIATION_REQUIRED`)** |
+| **RUN** (`$7.09`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:+1.000 H:-1.000 V:-1.000` / `s_tech=-0.4351` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.1513 (`NO_CORR_CAP`), S7=18, stop_str=$6.36) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, RECONCILIATION_REQUIRED`)** |
+| **VRNS** (`$49.70`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:N/A H:-1.000 V:NOT_COMPUTED` / `s_tech=0.4382` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.0235 (`NO_CORR_CAP`), S7=2, stop_str=$48.45) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, MERGER_PRICE_PIN_REDUCTION`)** |
+| **SYNA** (`$116.00`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:-1.000 H:-1.000 V:NOT_COMPUTED` / `s_tech=-0.1072` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.2386 (`NO_CORR_CAP`), S7=1, stop_str=$114.22) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, MERGER_PRICE_PIN_REDUCTION`)** |
+| **PAYO** (`$7.19`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:-0.868 H:+1.000 V:+0.406` / `s_tech=0.1045` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.1311 (`NO_CORR_CAP`), S7=18, stop_str=$7.09) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, MERGER_PRICE_PIN_REDUCTION`)** |
+| **CRWV** (`$39.55`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:+0.993 H:-1.000 V:NOT_COMPUTED` / `s_tech=-0.879` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.7909 (`50PCT_REDUCE_DIAG`), S7=3, stop_str=$37.20) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, CORR_50PCT_REDUCE_0_7909`)** |
+| **GLXY** (`$8.92`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:-1.000 H:N/A V:NOT_APPL` / `s_tech=-0.916` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.7234 (`NO_CORR_CAP`), S7=14, stop_str=K─▒r─▒k (`INVALID_STRUCTURAL_STOP`)) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, INVALID_STRUCTURAL_STOP_ABOVE_ENTRY`)** |
+| **TPG** (`$43.16`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:+0.506 H:N/A V:NOT_APPL` / `s_tech=-0.2849` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.3993 (`NO_CORR_CAP`), S7=2, stop_str=$41.02) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, RECONCILIATION_REQUIRED`)** |
+| **ABCL** (`$10.82`) | `VALID_CORE` / `76.8` Temiz | `PIT_OK` / `S_news=NOT_COMPUTED` | `G:N/A H:-1.000 V:NOT_COMPUTED` / `s_tech=-0.2332` | `NOT_AVAILABLE` (`COLD_START`) | `Q_final=null` (¤ü=0.52 (`NO_CORR_CAP`), S7=11, stop_str=$9.53) | **`WAIT` (`COLD_START_LOCK, DATA_QUALITY, RECONCILIATION_REQUIRED`)** |
+
+### B. Evren D─▒┼ş─▒ / Reddedilen Semboller (`18 REJECT` + `1 ASELS Kapsam D─▒┼ş─▒`)
+
+| Semboller | Kapsam / Kategori | ─░hlal Edilen Kriter (`┬ğ76.7` / `┬ğ74.2`) | Nihai Karar |
+|---|---|---|---|
+| **`ASELS`** (`39` lot, `Ôé║354.50` / `~$270.02`) | A├ğ─▒k BIST Pozisyonu | `B├Âl├╝m 74.2`, `76.7`, `76.10` (BIST/TRY Faz-2 pasif; otomatik sat─▒┼ş yok) | **`UNIVERSE_OUT_OF_SCOPE / FAZ_2_PASIF`** |
+| **`ACHR` (`$2.97`), `TE` (`$1.02`)** | ─░zleme D─▒┼ş─▒ (`2`) | `Fiyat < $5.00` yap─▒sal alt s─▒n─▒r ihlali | **`REJECT` (`UNIVERSE_INELIGIBLE`)** |
+| **`EMXC`** (`ETF`) | ─░zleme D─▒┼ş─▒ (`1`) | Yaln─▒zca uygun ┼şirket hisseleri; ETF kapsam d─▒┼ş─▒ | **`REJECT` (`UNIVERSE_INELIGIBLE`)** |
+| **`ACCV` (`49G`), `SUNB` (`200G`), `DPC` (`120G`)** | ─░zleme D─▒┼ş─▒ (`3`) | `Tarih├ğe < 252 i┼ş g├╝n├╝` (`ACCV` ek `$14.10M ADV`, `SUNB/DPC` NYSE S&P 500 d─▒┼ş─▒) | **`REJECT` (`UNIVERSE_INELIGIBLE`)** |
+| **`YARW` (`$3.88M`), `BCBP` (`$3.27M`)** | ─░zleme D─▒┼ş─▒ (`2`) | `20G ADV < $20M` likidite kap─▒s─▒ ihlali | **`REJECT` (`UNIVERSE_INELIGIBLE`)** |
+| **`CCJ, ITT, BWA, ALH, NATL, CLS, CRBG, OGE, AA, BXMT`** | ─░zleme D─▒┼ş─▒ (`10`) | `NYSE` kotasyonlu olup `S&P 500` bile┼şeni d─▒┼ş─▒ (`BXMT` ayr─▒ca REIT/GYO) | **`REJECT` (`UNIVERSE_INELIGIBLE`)** |
+
+## 11. Mevcut Portf├Ây Pozisyonlar─▒ De─şerlendirmesi (`B├Âl├╝m 77A` 10 Ad─▒m ÔåÆ `TUT / AZALT / ├çIK`)
+- **ABD Portf├Ây ├ûzeti (`2026-12-14` EOD):** A├ğ─▒k Hisse `$672.84` (`%36.38`) + Nakit **`$1,176.75` (`%63.62`, `T-BILL_4W` [4W BD `%4.11` / CE `%4.18`] ÔÇö `cash_classification_only: true`, `actual_bond_purchase: false`)** = **`$1,849.59` Toplam ABD ├ûzsermayesi**. *(Kullan─▒c─▒ `16.12 10:44 TRT` canl─▒ g├Âr├╝nt├╝ fark─▒ `+$263.81` toplamda `ASELS` BIST kapsam ayr─▒m─▒ndan kaynaklan─▒r.)*
+
+| Pozisyon | Adet & De─şer (`12-14`) | Maliyet / HWM / `R_gain` | `Data Sanity Guard` (`80A.4`) | `Stop_active` / `79A.3` / Gap | `Exit_Risk_Score` & ├çift Tetik | Cooldown & `79A.4` Lot | Nihai Karar & Dayana─ş─▒ |
+|---|---|---|---|---|---|---|---|
+| **GOOGL** | `1.00918` @ `$266.59` (`$269.04`, `%14.55` > `%7/%10`) | `CONFLICT` (`$297?`) / HWM `$301.68` (`25G`), `R_gain=null` | ─░naktif (ancak `CONFLICT` + `S_Regime=null` koruma aktif) | `Stop_ATR=null`, `Stop_str=$261.40`, `79A.3` TEM─░Z, `Gap99=%5.55` | **`null` (`NOT_COMPUTED`)** (`E.5` + `S_Regime=null`) | Cooldown `NOT_PROVIDED`, kesirli lot `floor=0` (`SAT_TRIM_INFEASIBLE`) | **`HOLD`** (`BLOCKED_BY_RECONCILIATION` + `PYRAMIDING_DISABLED_PHASE_1`) |
+| **META** | `0.31115` @ `$659.14` (`$205.09`, `%11.09` > `%7/%10`) | `CONFLICT` (`$198?`) / HWM `$692.65`, `R_gain=null` | ─░naktif (`CONFLICT` + `S_Regime=null` koruma aktif) | `Stop_ATR=null`, `Stop_str=$552.80`, `79A.3` TEM─░Z, `Gap99=%3.10` | **`null` (`NOT_COMPUTED`)** | Cooldown `NOT_PROVIDED`, `floor(0.31*0.25)=0` | **`HOLD`** (`BLOCKED_BY_RECONCILIATION` + `PYRAMIDING_DISABLED_PHASE_1`) |
+| **SKHY** | `1.60072` @ `$124.14` (`$198.71`, `%10.74` > `%7/%10`) | `CONFLICT` (`$198?`) / HWM `$142.18`, `R_gain=null` | **Zorunlu Uyar─▒** (`XBRL=MISSING`, `<252G`; zorla sat─▒┼ş yok) | `Stop_ATR=null`, `Stop_str=$101.29`, `79A.3` Temel `MISSING`, `Gap99=%7.97` | **`null` (`NOT_COMPUTED`)** | Cooldown `NOT_PROVIDED`, `floor=0` | **`HOLD`** (`DATA_QUALITY` + `BLOCKED_BY_RECONCILIATION`) |
+| **ASELS** | `39` lot @ `Ôé║354.50` (`~$270.02`, `USDTRY 51.20`) | BIST/TRY | Faz-2 Pasif | Kapsam d─▒┼ş─▒ | `NOT_APPLICABLE` | Kapsam d─▒┼ş─▒ | **`UNIVERSE_OUT_OF_SCOPE / FAZ_2_PASIF`** |
+
+## 12. Portf├Ây Risk, Tarihsel VaR/ES, Yo─şunla┼şma, Kill Switch ve `Q_final` Do─şrulamas─▒ (`A4 GOOGLE AI_5`)
+- **252G Tarihsel VaR / ES:** **`null` (`NOT_COMPUTED`)**. Sebepleri (`6 reproducibility` kriteri): `1)` Portf├Ây getiri serisi y├Ântemi (`SPEC_GAP`), `2)` A─ş─▒rl─▒k taban─▒ (`SPEC_GAP`), `3)` Nakit getiri i┼şleme (`NOT_SPECIFIED`), `4)` Giri┼ş/├ğ─▒k─▒┼ş y├Ânetimi (`SPEC_GAP` ÔÇö `SKHY` 110G < 252G), `5)` `SPLIT_ADJUSTED_CLOSE` tan─▒ml─▒, `6)` Y├╝zdelik interpolasyon y├Ântemi (`NOT_SPECIFIED`). *Tan─▒sal 109G (`%36.4` hisse / `%63.6` nakit): g├╝nl├╝k ort `-%0.08%`, std `%1.22`, 1G `VaR95=-%1.98`, `ES95=-%3.30`, `VaR99=-%3.81`, `ES99=-%4.25` (resmi kap─▒ yerine ge├ğmez!).*
+- **`60G` Tam Korelasyon Matrisi & Rejim Kaymas─▒:** A├ğ─▒k ├ğiftler: `GOOGL-META = 0.2713`, `GOOGL-SKHY = 0.4657`, `META-SKHY = 0.3812`. **VIX >= 20 (`n=22/58`) rejiminde korelasyon s─▒├ğramas─▒:** `GOOGL-META = 0.6067`, **`GOOGL-SKHY = 0.7158`** (normal `0.0404`), **`META-SKHY = 0.6978`** (normal `0.0133`). Aday yasak/k─▒s─▒tlar: **`MU-SKHY = 0.9115 > 0.90` (`CORR_MERGE` YASA─ŞI)**; **`TTMI (0.8301)`**, **`CRWV (0.7909)`**, **`INTC (0.7504)`** `> 0.75` (`%50` boyut k─▒sma band─▒).
+- **Sekt├Âr & Tek-Hisse Yo─şunla┼şmas─▒:** `GOOGL %14.55`, `META %11.09`, `SKHY %10.74` tek-hisse `%7` (ve `%10` Core) s─▒n─▒r─▒n─▒; `Communication Services (GOOGL+META) = %25.63 > %25` sekt├Âr tavan─▒n─▒ a┼şmaktad─▒r.
+- **Tarihsel Stres Testleri (`2008 / 2020 / 2022`):** Stat├╝ **`PARTIAL`**, `portfolio_stress_loss_pct = null` (`SKHY` 10.07.2026 IPO ve `META` 2012 IPO nedeniyle). Tekil ger├ğekle┼şmeler: `2008 GFC`: `GOOGL -%52.71` (`maxDD -%65.29`, `SPY -%56.78`); `2020 COVID`: `GOOGL -%30.87`, `META -%31.90` (`SPY -%33.92`); `2022 Faiz ┼Şoku`: `GOOGL -%33.40` (`maxDD -%35.37`), **`META -%62.56`** (`XLC -%38.66`, `SPY -%25.30`).
+- **Portfolio State Store (`11` alan) & Kill Switch (`9` ge├ği┼ş alan─▒):** `db_persistence = NONE_STATELESS`, `reconciliation_status = RECONCILIATION_REQUIRED` (`avg_entry_price = CONFLICT`, `initial_stop = null`, `current_stop = null`, `cooldown/position_type = NOT_PROVIDED`). `kill_switch_state = NOT_PROVIDED`, `kill_switch_reliability = BLOCKED_BY_RECONCILIATION` (eksik `running_peak_equity` & `prev_day_equity`; kullan─▒c─▒ teyidi zorunlu).
+- **`Q_final` Do─şrulamas─▒:** T├╝m `25` ├ğekirdek sembol i├ğin **`Q_final = null` (`NOT_COMPUTED`)** ÔÇö `COLD_START`, `Stop_ATR = null`, `commission_usd = MISSING`, `factor_classification = MISSING`, `252G VaR = NOT_COMPUTED` ve `RECONCILIATION_REQUIRED` nedenleriyle A4 vetosu a┼ş─▒lmaz (`MU/CRM/COF` ayr─▒ca tek-hisse `%7 = $129.47` alt─▒nda tam hisse `0` s─▒n─▒r─▒na tak─▒l─▒r).
+
+## 13. Kanonik Tahmin Ufuklar─▒ (`1D / 5D / 20D` ÔÇö `B├Âl├╝m 78.5`)
+> **B├Âl├╝m 78.5 & 74.4 Kural─▒:** `CALIBRATION_MODE = COLD_START` ve ├ğal─▒┼şan istatistiksel Forecast Engine olmamas─▒ (`0 .py` / `RUNTIME_UNVERIFIED`) sebebiyle t├╝m `25` ├ğekirdek hisse ve her `3` kanonik ufukta (`1D [d_h=0.5%]`, `5D [d_h=1.5%]`, `20D [d_h=3.0%]`) nicel ├ğ─▒kt─▒ **`null` / `NOT_AVAILABLE`** olarak sabitlenmi┼ştir; sahte `0` veya el yap─▒m─▒ tahmin ├╝retilmemi┼ştir.
+
+| Sembol Grubu | Ufuklar (`d_h`) | `P10 / P50 / P90` | `direction_prob` | `return_event_prob` | `class_prob (BULL/BEAR/NEUT)` | Stat├╝ |
+|---|---|---|---|---|---|---|
+| **T├╝m `25` ├çekirdek Hisse** (`GOOGL..ABCL`) | `1D (0.5%)` / `5D (1.5%)` / `20D (3.0%)` | `null / null / null` | `null` | `null` | `null / null / null` | **`NOT_AVAILABLE`** (`RUNTIME_UNVERIFIED` & `COLD_START`) |
+
+## 14. `3M` Kanonik-D─▒┼ş─▒ Senaryo Analizi (Varsay─▒m & Mant─▒k vs Motor Tabanl─▒ Say─▒sal Hedef Ayr─▒m─▒)
+> **Zorunlu Kural (`PORMPT_GEMINI ┬ğ6`):** Katman A (`scenario_logic_status = PREPARED_ASSUMPTIONS_ONLY`) t├╝m `25` ├ğekirdek hisse i├ğin haz─▒rlanm─▒┼şt─▒r. Ancak do─şrulanm─▒┼ş hesaplama motoru ├ğal─▒┼şt─▒r─▒lamad─▒─ş─▒ndan (`RUNTIME_UNVERIFIED`), Katman B say─▒sal `Bear / Base / Bull` hedef fiyatlar─▒ t├╝m `25` sembolde zorunlu olarak **`null` / `NOT_AVAILABLE`** b─▒rak─▒lm─▒┼şt─▒r (`is_canonical_78_5: false`, `scenario_only: true`).
+
+| Sembol | Mevcut Fiyat (`12-14` & Kaynak) | Senaryo Mant─▒─ş─▒ Stat├╝s├╝ | Say─▒sal Hedef Motor Stat├╝s├╝ | `3M` Y├Ân | `Bear / Base / Bull` | A├ğ─▒k Varsay─▒mlar (B├╝y├╝me / Marj / De─şerleme / Makro) | `3M` Ge├ğersizlik Ko┼şullar─▒ |
+|---|---:|---|---|---|---|---|---|
+| **GOOGL** | `$266.59` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** Bulut ve arama gelirleri %12+ art─▒┼ş─▒n─▒ korur ancak TTM $159.8B AI CapEx temposu 3M FCF d├Ân├╝┼ş├╝m├╝n├╝ (0.08x) bask─▒lar. **M:** Br├╝t marj %60.9'da g├╝├ğl├╝ kalsa da CapEx/amortisman art─▒┼ş─▒ i┼şletme marj─▒ geni┼şlemesini s─▒n─▒rlar. **D:** FY25 norm DCF adil de─şeri ($58.27) mevcut fiyat─▒n alt─▒nda; y├╝ksek CapEx d├Âneminde ├ğarpan geni┼şlemesi DXY > 105 ve VIX 24.61 alt─▒nda k─▒s─▒tl─▒. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLC 60G=-1.77% vs SPY -8.44%. | AI CapEx rehberli─şinde belirgin yava┼şlama + TTM FCF/NI > 0.50x toparlanmas─▒ veya SPY SMA50 ├╝zeri kal─▒c─▒ d├Ân├╝┼ş. |
+| **META** | `$659.14` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** Reklam geliri %15+ ivmesini korur, ancak Reality Labs/AI altyap─▒ ($104.4B TTM CapEx) serbest nakit ak─▒┼ş─▒ ├╝zerinde bask─▒ yarat─▒r. **M:** Br├╝t marj %81.0 sa─şlam; EBITDA marj─▒nda g├Âr├╝len hafif daralma (%46.0 ÔåÆ %43.2) devam ederse k├órl─▒l─▒k bask─▒lan─▒r. **D:** FY25 norm DCF ($151.77) fiyat─▒n olduk├ğa alt─▒nda; teknik momentum pozitif (+0.4298) olsa da y├╝ksek volatilite rejiminde primlenme s─▒n─▒rl─▒. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLC 60G=-1.77% vs SPY -8.44%. | AI CapEx disiplini ile EBITDA marj─▒n─▒n %46 ├╝zerine d├Ânmesi veya META'n─▒n $552.80 yap─▒sal stop alt─▒na sarkmas─▒. |
+| **SKHY** | `$124.14` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** HBM/DRAM AI bellek talebi g├╝├ğl├╝ seyretse de son 60G'de -%33.8 d├╝┼ş├╝┼ş ve 17.12 MU bilan├ğosu bellek grubunda oynakl─▒─ş─▒ y├╝ksek tutar. **M:** SEC XBRL mali tablosu eksik (`MISSING`); Kore K-IFRS marj verileri hen├╝z ARFEZ veri hatt─▒na entegre edilmedi. **D:** 1 ADS = 0.10 KRW adi hisse baz─▒nda de─şerleme ├ğarpan─▒ do─şrulanmam─▒┼ş (`MISSING`); MU ile ¤ü=0.9115 korelasyonu sekt├Âr hassasiyetini art─▒r─▒r. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%. | SK hynix 20-F/F-1 XBRL finansallar─▒n─▒n sisteme girilmesi, 17.12 MU bilan├ğosu sonras─▒ bellek fiyatlamas─▒ ve $101.29 yap─▒sal destek testi. |
+| **MU** | `$739.65` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** 17.12.2026 AMC Q1 FY27 bilan├ğosu (`EPS tah. $39.39`, `Gelir tah. $63.85B`) 3M y├Ân├╝n├╝ belirleyecek ana kataliz├Ârd├╝r. **M:** ROIC %82.4 ve net nakit ($35.6B) zirvede; ancak bellek d├Âng├╝s├╝nde DSO y├╝kselmesi (73.7 ÔåÆ 87.1) marj normalle┼şmesi riskini ta┼ş─▒r. **D:** DCF ($484.91) y├╝ksek beta (3.43) ve %21.86 WACC nedeniyle mevcut $739.65 fiyat─▒n %34.4 alt─▒nda iskonto veriyor. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%. | 17.12 Q1 FY27 bilan├ğosunda >┬▒%5/%10 gap a├ğ─▒l─▒┼ş─▒ veya DSO/stok d├Âng├╝s├╝n├╝n belirgin bozulmas─▒. |
+| **CRM** | `$164.50` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `BULLISH` | `null / null / null` | **B:** Q3 FY27 sonras─▒ (+%19.2 EPS s├╝rprizi) Rule of 40 (%41.5) kurumsal yaz─▒l─▒m talebini koruyor; ancak 60G'de -%30.9 geri ├ğekildi. **M:** G├╝├ğl├╝ FCF/NI (1.50x); buna kar┼ş─▒n uzun vadeli borcun $39.3B'ye ├ğ─▒kmas─▒ (ND/EBITDA 3.36x) faiz gideri takibini gerektirir. **D:** DCF baz adil de─şer ($241.39, +%46.7 MoS) belirgin ucuzluk sunuyor; fakat RSI 24.24 a┼ş─▒r─▒ sat─▒mda ve fiyat SMA50 ($213.19) alt─▒nda. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%. | Kurumsal AI yaz─▒l─▒m harcamalar─▒nda daralma veya bor├ğ y├╝k├╝n├╝n FCF d├Ân├╝┼ş├╝m├╝n├╝ 1.0x alt─▒na ├ğekmesi. |
+| **COF** | `$168.14` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** Discover birle┼şmesi sonras─▒ kart portf├Ây├╝ ├Âl├ğe─şi b├╝y├╝m├╝┼ş durumda; 11-26 ayl─▒k NCO (%2.73) ve NPL (%0.88) verileri stabil. **M:** NIM %8.41 ve 9M26 ROTCE %17.04 g├╝├ğl├╝; LLR/Loans %4.92 kar┼ş─▒l─▒k oran─▒ makro yava┼şlamada tampon sa─şl─▒yor. **D:** Banka P/TBV modeli ($217.65, +%29.4 MoS) de─şer sunuyor; ancak teknik k─▒r─▒l─▒m (RSI 22.39, N=5 yap─▒sal pivot k─▒r─▒k) nedeniyle d├╝┼ş├╝┼ş trendi bask─▒n. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLF 60G=-3.94% vs SPY -8.44%. | Kredi kart─▒ temerr├╝tlerinin (NCO > %3.5) s─▒├ğramas─▒ veya fiyat─▒n $180 ├╝zerinde yeni higher-low yap─▒s─▒ kuramamas─▒. |
+| **ETR** | `$100.44` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** D├╝zenlenmi┼ş ┼şebeke yat─▒r─▒mlar─▒ ├Âng├Âr├╝lebilir gelir sa─şlar; ancak y├╝ksek bor├ğlanma maliyetleri b├╝y├╝meyi s─▒n─▒rlar. **M:** Faiz kar┼ş─▒lama (1.81x) ve ND/EBITDA (5.91x) k─▒r─▒lgan; CapEx yo─şunlu─şu FCF'yi negatif tutuyor. **D:** EV/RAB proxy (1.38x) makul banttad─▒r; 10Y ABD tahvilinin %4.86 seviyesinde seyri altyap─▒ ├ğarpanlar─▒n─▒ bask─▒lar. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLU 60G=+2.55% vs SPY -8.44%. | ABD 10Y tahvil faizinin %5.25 ├╝zerine ├ğ─▒kmas─▒ veya d├╝zenleyici tarife onaylar─▒n─▒n gecikmesi. |
+| **LNT** | `$69.82` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** Reg├╝le elektrik/gaz da─ş─▒t─▒m─▒nda istikrarl─▒ taban b├╝y├╝mesi, $2.28B ┼şebeke CapEx program─▒yla destekleniyor. **M:** Y├╝ksek CapEx nedeniyle FCF negatif (nakit pisti 0.12y); s├╝rekli sermaye piyasas─▒/bor├ğ eri┼şimi kritik. **D:** EV/RAB 1.49x akran grubuna g├Âre hafif primli; son 60G'de XLU ile paralel (+%6.42) defansif kald─▒. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLU 60G=+2.55% vs SPY -8.44%. | Faiz kar┼ş─▒lama oran─▒n─▒n (1.76x) 1.5x alt─▒na d├╝┼şmesi veya $62.19 yap─▒sal deste─şin k─▒r─▒lmas─▒. |
+| **INTC** | `$51.86` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `BEARISH` | `null / null / null` | **B:** D├Âk├╝mhane (Foundry) d├Ân├╝┼ş├╝m├╝ y├╝ksek sermaye t├╝ketirken gelir/pazar pay─▒ bask─▒s─▒ devam ediyor. **M:** Br├╝t marj %56.0'dan %39.9'a darald─▒ (-16.1 puan); ROIC %1.3 < WACC %18.0 ve +%5.8 hisse seyrelmesi ciddi erozyon yarat─▒yor. **D:** Negatif FCFF/├Âzsermaye k├Âpr├╝s├╝ (-$2.11) mevcut; HIGH_VOLATILITY rejiminde y├╝ksek beta (3.18) k─▒r─▒lganl─▒─ş─▒ art─▒r─▒yor. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%. | D├Âk├╝mhane segmentinde somut d─▒┼ş m├╝┼şteri hacim anla┼şmas─▒ ve br├╝t marj─▒n %45 ├╝zerine toparlanmas─▒. || **XEL** | `$76.98` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** ─░letim/da─ş─▒t─▒m altyap─▒s─▒ talep art─▒┼ş─▒yla dengeli; ancak %10Y %4.86 faiz ortam─▒nda finansman maliyeti y├╝ksek. **M:** Y├╝ksek kald─▒ra├ğ (ND/EBITDA 12.14x, $12.69B CapEx) FCF'yi negatifte tutuyor (Runway 0.33y). **D:** EV/RAB 1.22x ile grup i├ği g├Ârece ucuz; defansif rota ak─▒┼ş─▒nda XLU ├╝zerinde (+%6.47) tutunuyor. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLU 60G=+2.55% vs SPY -8.44%. | Kredi notu bask─▒s─▒ veya d├╝zenleyici sermaye geri d├Ân├╝┼ş (ROE) tavanlar─▒n─▒n d├╝┼ş├╝r├╝lmesi. |
+| **MCHP** | `$56.66` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** Analog/mikrodenetleyici envanter d├╝zeltmesi s├╝r├╝yor; y├╝ksek DIO (195.1 g├╝n) toparlanma h─▒z─▒n─▒ geciktiriyor. **M:** OCF/NI 1.82x ile nakit d├Ân├╝┼ş├╝m├╝ iyi olsa da ROIC %8.6 < WACC %14.1 ve ND/EBITDA 2.85x kald─▒ra├ğ bask─▒s─▒ mevcut. **D:** DCF ($24.14, -%57.4 MoS) y├╝ksek ger├ğekle┼şmi┼ş beta (2.22) ve iskontoyla mevcut fiyat─▒ pahal─▒ g├Âsteriyor. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%. | DIO'nun 150 g├╝n alt─▒na inerek sipari┼ş backlogunun toparlanmas─▒ veya $53.14 deste─şinin k─▒r─▒lmas─▒. |
+| **AEE** | `$105.78` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** ┼Şebeke modernizasyon yat─▒r─▒mlar─▒ devam ediyor; savunmac─▒ sekt├Âr konumlanmas─▒yla 60G'de +%3.47 pozitif kald─▒. **M:** Nakit rezervinin ($12M, Runway 0.01y) ├ğok d├╝┼ş├╝k olmas─▒ k─▒sa vadeli kredi/revolver ba─ş─▒ml─▒l─▒─ş─▒n─▒ art─▒r─▒yor. **D:** EV/RAB 1.24x iskontolu say─▒lsa da ND/EBITDA (9.49x) y├╝ksek faiz ortam─▒nda yukar─▒ potansiyeli k─▒s─▒tl─▒yor. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLU 60G=+2.55% vs SPY -8.44%. | K─▒sa vadeli likidite/kredi tesisinde s─▒k─▒la┼şma veya ABD 10Y > %5.20 ┼şoku. |
+| **CG** | `$35.67` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `BEARISH` | `null / null / null` | **B:** Alternatif varl─▒k fon toplama h─▒z─▒ y├╝ksek DXY/faiz ortam─▒nda yava┼şl─▒yor (S_fund_growth -1.000). **M:** Negatif OCF (-$2.08B fon ak─▒┼ş─▒) ve %11.7 SBC/gelir y├╝k├╝ serbest nakit ├╝retimini bozuyor. **D:** EV/Sales 4.17x; teknik tarafta t├╝m ortalamalar─▒n alt─▒nda (`s_tech = -0.9043`) ve $35.23 deste─şine ├ğok yak─▒n. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLF 60G=-3.94% vs SPY -8.44%. | ├ûzel sermaye ├ğ─▒k─▒┼şlar─▒n─▒n (realizations) h─▒zlanmas─▒ veya $35.23 yap─▒sal deste─şin k─▒r─▒lmas─▒. |
+| **TTMI** | `$59.95` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** Savunma ve veri merkezi PCB talebi br├╝t marj─▒ (%22.2) desteklese de hisse 60G'de -%49.2 sert geri ├ğekildi. **M:** CapEx art─▒┼ş─▒ nedeniyle TTM FCF s─▒f─▒ra yak─▒n ($0.01B); ROIC %11.3 < WACC %18.7 de─şer yarat─▒m─▒n─▒ k─▒s─▒tl─▒yor. **D:** DCF ($7.47) a┼ş─▒r─▒ y├╝ksek beta (3.64, WACC %18.67) alt─▒nda derin iskonto g├Âsteriyor; SKHY ile ¤ü=0.8301. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%. | CapEx tepe noktas─▒n─▒n ge├ğerek FCF marj─▒n─▒n >%8'e ├ğ─▒kmas─▒ veya $52.36 pivotunun k─▒r─▒lmas─▒. |
+| **BGC** | `$10.89` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** Faiz ve kur oynakl─▒─ş─▒ elektronik i┼şlem masas─▒ (FMX) komisyon hacimlerini destekliyor. **M:** OCF/NI 2.48x ve FCF +$0.55B ile nakit d├Ân├╝┼ş├╝m├╝ olduk├ğa temiz. **D:** EV/Sales 2.22x; b├╝y├╝k finansallara k─▒yasla diren├ğli ancak S_tech (-0.2533) k─▒sa vadede ivme kayb─▒nda. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLF 60G=-3.94% vs SPY -8.44%. | ─░┼şlem hacimlerinde keskin d├╝┼ş├╝┼ş veya $10.21 yap─▒sal deste─şin alt─▒na k─▒r─▒l─▒m. |
+| **CENX** | `$26.89` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `BEARISH` | `null / null / null` | **B:** Al├╝minyum fiyatlar─▒ndaki oynakl─▒k 60G'de hisseyi -%31.1 a┼şa─ş─▒ ├ğekti; zirve tek-y─▒l verisi s├╝rd├╝r├╝lebilir de─şil. **M:** Spot ROIC %44.2 ve net nakit iyi g├Âr├╝nse de Mid-Cycle FCFF ($0.02B) normalizasyonda sert daralmaya i┼şaret ediyor. **D:** Mid-Cycle DCF ($3.27, -%87.8 MoS) mevcut fiyatta emtia d├Âng├╝s├╝ zirve riskini fiyatl─▒yor; N=5 pivot k─▒r─▒lm─▒┼ş. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLB 60G=-1.78% vs SPY -8.44%. | Al├╝minyum LME fiyatlar─▒n─▒n ralli yapmas─▒ ve fiyat─▒n k─▒r─▒lan N=5 pivotunu geri almas─▒. |
+| **SONO** | `$18.37` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** T├╝ketici ses donan─▒m─▒ talebi ─▒l─▒ml─▒; XLY i├ğinde 60G'de +%18.29 pozitif ayr─▒┼şma g├Âsterdi. **M:** ROIC %30.2, bor├ğsuz net nakit ($0.18B) ve OCF/NI 1.61x bilan├ğo kalitesini y├╝ksek tutuyor. **D:** DCF ($13.33, -%27.4 MoS) mevcut fiyata k─▒yasla temkinli; teknik trend (+0.4136) pozitif olsa da VIX 24.61 risk olu┼şturur. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLY 60G=+3.96% vs SPY -8.44%. | Tatil/yeni ├╝r├╝n sat─▒┼şlar─▒nda marj d├╝┼ş├╝┼ş├╝ veya $13.93 deste─şinin ihlali. |
+| **RUN** | `$7.09` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `BEARISH` | `null / null / null` | **B:** Y├╝ksek politika faizi (%4.00ÔÇô%4.25 Fed) ve 10Y %4.86 konut g├╝ne┼ş enerjisi finansman─▒n─▒ bask─▒lamaya devam ediyor. **M:** ROIC %1.1 < WACC %6.0, $15.39B proje/kurumsal bor├ğ (ND/EBITDA 50.9x) ve +%19.0 seyrelme bilan├ğo riskini b├╝y├╝t├╝yor. **D:** Negatif ├Âzsermaye k├Âpr├╝s├╝ (-$13.74); sermaye yo─şunlu─şu nedeniyle faiz duyarl─▒l─▒─ş─▒ a┼ş─▒r─▒ y├╝ksek. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLI 60G=-4.48% vs SPY -8.44%. | Fed'den beklenmedik h─▒zl─▒ faiz indirim sinyali ve bor├ğ/seyrelme y├╝k├╝nde kal─▒c─▒ azalma. |
+| **VRNS** | `$49.70` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** Proofpoint (Thoma Bravo) birle┼şme s├╝reci nedeniyle fiyat ($49.70) i┼şlem fiyat─▒na kilitlenmi┼ş (pinned) durumda. **M:** GAAP EBIT negatif ve SBC %19.8 seviyesinde; i┼şlem ba─ş─▒ms─▒z olarak de─şil M&A arbitraj dinami─şiyle ilerliyor. **D:** EV/Sales 7.35x M&A anla┼şmas─▒yla ├ğ─▒palanm─▒┼ş; standalone DCF uygulanamaz. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%. | Proofpoint birle┼şme anla┼şmas─▒nda d├╝zenleyici ret, fesih veya dava gecikmesi (`15.12 8-K`). |
+| **SYNA** | `$116.00` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** onsemi ile aktif birle┼şme anla┼şmas─▒ (`04.12 8-K`) k─▒sa vadeli fiyat hareketini ($116.00) belirliyor. **M:** Tekil olarak ROIC -%3.6 ve EBITDA marj─▒ -%3.0 bozulmu┼ş durumda; son ├ğeyrek OCF negatife d├Ând├╝. **D:** EV/Sales 4.27x M&A s├Âzle┼şme de─şerine ba─şl─▒; standalone de─şerleme anlam─▒n─▒ yitiriyor. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%. | onsemi birle┼şmesinin iptali veya antitr├Âst engeli (bu halde temel zay─▒fl─▒k h─▒zla fiyatlan─▒r). |
+| **PAYO** | `$7.19` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** Nuvei birle┼şme s├Âzle┼şmesi (`12.06 & 08.09 8-K`) hisseyi ($7.19) d├╝┼ş├╝k oynakl─▒kla sabitliyor. **M:** ROIC %21.4, OCF/NI 4.74x ve net nakit pozisyonu standalone temel sa─şl─▒─ş─▒ destekliyor. **D:** DCF ($8.07, +%12.2 MoS) Nuvei anla┼şmas─▒ tavan─▒yla s─▒n─▒rl─▒ yukar─▒ alan b─▒rak─▒yor. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLF 60G=-3.94% vs SPY -8.44%. | Nuvei i┼şleminin finansman veya d├╝zenleyici onayla ilgili bozulmas─▒. |
+| **CRWV** | `$39.55` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `BEARISH` | `null / null / null` | **B:** Gelir b├╝y├╝mesi (+%168 YoY) g├╝├ğl├╝ olsa da son 60G'de -%51.4 ├ğ├Âk├╝┼ş ve 14.12 yeni DDTL bor├ğlanmas─▒ bask─▒ kurdu. **M:** 9M26 -$2.08B zarar, $46.87B bor├ğ ($10.57B <12 ay vade duvar─▒), $19.35B lease ve 0.20y nakit pisti a─ş─▒r refinansman riski ta┼ş─▒r. **D:** EV/Sales 8.55x ($84.6B market EV) negatif EBIT/FCF ortam─▒nda y├╝ksek bor├ğ riskine a├ğ─▒k; SKHY ¤ü=0.7909. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%. | B├╝y├╝k ├Âl├ğekli ├Âzsermaye art─▒r─▒m─▒ olmaks─▒z─▒n k─▒sa vadeli bor├ğ vade duvar─▒n─▒n g├╝venli refinansman─▒. |
+| **GLXY** | `$8.92` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `BEARISH` | `null / null / null` | **B:** 15.12'de $445M tahvilin nakden ├Âdenmesi olumlu olsa da kripto/dijital varl─▒k volatilitesi 60G'de -%63.9 kay─▒p getirdi. **M:** FCF -$2.14B ve broker-dealer br├╝t gelir yap─▒s─▒ nedeniyle geleneksel marj/ROIC g├Âstergeleri uygulanamaz. **D:** K─▒r─▒k yap─▒sal pivot (`stop_struct = INVALID`) ve SKHY ile y├╝ksek korelasyon (¤ü=0.7234) teknik riski b├╝y├╝t├╝yor. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLF 60G=-3.94% vs SPY -8.44%. | Dijital varl─▒k piyasalar─▒nda kal─▒c─▒ toparlanma ve k─▒r─▒lan N=5 teknik yap─▒n─▒n yeniden in┼şas─▒. |
+| **TPG** | `$43.16` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `NEUTRAL` | `null / null / null` | **B:** ├ûzel sermaye ├╝cret gelirleri dengeli; ancak y├╝ksek DXY/VIX ortam─▒nda ├ğ─▒k─▒┼ş (exit) ├ğarpanlar─▒ yava┼şl─▒yor. **M:** OCF/NI 2.71x g├╝├ğl├╝ olsa da %34.2 SBC/gelir y├╝k├╝ ve $2.28B bor├ğ / $2.62B NCI k├ór payla┼ş─▒m─▒n─▒ inceliyor. **D:** EV/Sales 7.55x; fiyat EMA20 ($46.68) ve SMA50 ($46.27) alt─▒nda zay─▒flama b├Âlgesinde. **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLF 60G=-3.94% vs SPY -8.44%. | ├£cret ba─şlant─▒l─▒ k├ór b├╝y├╝mesinin h─▒zlanmas─▒ veya $41.02 yap─▒sal deste─şin k─▒r─▒lmas─▒. |
+| **ABCL** | `$10.82` (`Yahoo v8`) | `PREPARED_ASSUMPTIONS_ONLY` | `NOT_AVAILABLE` (`NOT_EXECUTED`) | `BEARISH` | `null / null / null` | **B:** Biyoteknoloji i┼ş ortakl─▒klar─▒ndan gelen erken gelir ($0.07B) ticari ├Âl├ğe─şe hen├╝z ula┼şmad─▒. **M:** Nakit pisti 4.99 y─▒l ($164M nakit) sa─şlam tampon sunsa da ROIC -%15.5, EBITDA marj─▒ -%258.6 ve SBC %72.0. **D:** EV/Sales 48.88x ├ğok y├╝ksek beklenti i├ğeriyor; fiyat SMA50 ($11.82) alt─▒nda (`s_tech = -0.2332`). **Mk:** HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLV 60G=+5.94% vs SPY -8.44%. | Faz-3 / ortak program klinik kilometre ta┼şlar─▒ veya $9.53 A3 yap─▒sal deste─şinin k─▒r─▒lmas─▒. |
+
+## 15. Karar Gerek├ğeleri ve Kataliz├Âr / Tetikleyici Haritas─▒ (`B├Âl├╝m 87.3` `reasons_top3`)
+1. **Sistem ve ├çal─▒┼şma Zaman─▒ Kilidi (`COLD_START` + `0 .py`):** `ARFEZ_AI_v7.0` ┼şartnamesinde ├╝retim kodu ve `OOS >= 200` kalibrasyon havuzu mevcut de─şildir; `S_news = NOT_COMPUTED_BY_AGENT`, `Forecast 1D/5D/20D = NOT_AVAILABLE`, `S_macro_regime = null`, `S_cross_asset = null`, `S_sector = null` ve `S_Regime = null` nedeniyle `BUY_CANDIDATE` ├╝retimi imk├óns─▒zd─▒r.
+2. **Portf├Ây Mutabakat ve A4 Veto Kilidi (`BLOCKED_BY_RECONCILIATION`):** A├ğ─▒k 3 ABD pozisyonunun `16.11` maliyet birimi (`$297/$198/$198`), `Stop_init / HWM / running_peak_equity` ve `comm = MISSING` bo┼şluklar─▒ ├ğ├Âz├╝lmeden hem Kill Switch g├╝venilirli─şi hem `Q_final` s─▒f─▒r (`null`) kilidindedir; a├ğ─▒k pozisyonlar `HOLD` kal─▒r.
+3. **Sembol ve Rejim Kataliz├Ârleri:** `HIGH_VOLATILITY` (`VIX=24.61`, `DXY=105.92`, `US10Y=%4.86`) ortam─▒nda `MU` `17.12 AMC` Q1 FY27 bilan├ğosu (`76.8` T-1G blackout + `SKHY` `0.9115` korelasyon), `VRNS/SYNA/PAYO` aktif M&A anla┼şmalar─▒, `CRWV` `$10.57B` k─▒sa vadeli bor├ğ vade duvar─▒ ve `CRM/COF` DCF ucuzlu─şu vs k─▒r─▒k teknik momentum izlenecek ana kataliz├Ârlerdir (*t├╝m `25+19` sembol `reasons_top3` dizileri ┬ğ22 JSON zarf─▒ndad─▒r*).
+
+## 16. Kar┼ş─▒ Tez (`bear_case`) ve ├çeli┼şen Fakt├Ârlerin ├ç├Âz├╝m├╝ (`conflicting_factors`)
+- **Portf├Ây Kar┼ş─▒ Tezi (`bear_case`):** `%63.62` `T-BILL_4W` nakit kalkan─▒na ra─şmen a├ğ─▒k `%36.38` ABD sepeti yaln─▒z 2 teknoloji/ileti┼şim devine (`GOOGL %14.55`, `META %11.09`) ve 1 FPI bellek ADR'─▒na (`SKHY %10.74`) yo─şunla┼şm─▒┼şt─▒r. `VIX >= 20` d├Âneminde ikili korelasyonlar `0.01ÔÇô0.04`'ten `0.70ÔÇô0.72`'ye s─▒├ğramakta, `SKHY` 110G tarih├ğesi y├╝z├╝nden `2008/2020/2022` stres ve 252G VaR ├Âl├ğ├╝mleri `PARTIAL / null` kalmaktad─▒r. `17.12` `MU` bilan├ğosu `SKHY` ├╝zerinden ani gap ┼şoku yaratabilir.
+- **Adaylar Kar┼ş─▒ Tezi & ├ç├Âz├╝len ├çeli┼şkiler (`conflicting_factors`):** `CRM (+%46.7 MoS)` ve `COF (+%29.4 MoS)` temel ucuzlu─şa ra─şmen derin teknik d├╝┼ş├╝┼ştedir (`RSI 24.2 / 22.4`); `COF/CENX/GLXY` yap─▒sal pivotlar─▒ k─▒r─▒lm─▒┼şt─▒r (`INVALID_STRUCTURAL_STOP_ABOVE_ENTRY`). Muhafazak├ór ├ğ├Âz├╝m gere─şi t├╝m `10` aktif `SPEC_CONFLICT` ve `5` `SPEC_GAP` korunarak s─▒f─▒r yeni pozisyon (`WAIT`) tercih edilmi┼ştir (*sembol bazl─▒ tam `bear_case` ve `conflicting_factors` ┬ğ22 JSON'dad─▒r*).
+
+## 17. Ge├ğersizle┼şme ┼Şartlar─▒ (`invalidation_conditions`), `next_evaluation_trigger` ve `user_override`
+- **Portf├Ây & Sistem Ge├ğersizle┼şme ┼Şartlar─▒:** (1) Kullan─▒c─▒n─▒n `16.11.2026` birim/toplam maliyetini, `initial_stop / current_stop`, `HWM`, `running_peak_equity` ve `ASELS` ayr─▒m─▒n─▒ yaz─▒l─▒ onaylamas─▒; (2) `ARFEZ_AI_v7.0` ├╝retim Python/SQL motorunun ├ğal─▒┼şt─▒r─▒larak `S_news`, `S_macro`, `S_cross_asset`, `S_sector`, `S_Regime` ve `Stop_ATR` ├╝retmesi; (3) `OOS >= 200` ile `COLD_START`'tan ├ğ─▒k─▒lmas─▒; (4) `SKHY` i├ğin 252G VaR/XBRL kural─▒n─▒n Sahip taraf─▒ndan netle┼ştirilmesi.
+- **`next_evaluation_trigger`:** Kullan─▒c─▒ mutabakat onay─▒ + `17.12.2026 AMC` `MU` bilan├ğosu sonras─▒ (`18.12` a├ğ─▒l─▒┼ş+30dk) ve sonraki tamamlanm─▒┼ş EOD kesiti.
+- **`user_override`:** `null` *(manuel portf├Âyde zorlay─▒c─▒ kullan─▒c─▒ ge├ğersiz k─▒lmas─▒ yoktur)*.
+
+## 18. Risk Uyar─▒lar─▒, G├╝venlik Kontrolleri ve Veri Kalitesi ├ûzeti (`76.9`, `76.12` & `80A.4`)
+- **G├╝venlik Taramas─▒ (`76.12`):** Harici SEC metinleri ve `deanfi-data` JSON kay─▒tlar─▒ `UNTRUSTED_DATA` olarak ayr─▒┼şt─▒r─▒lm─▒┼ş; **`SECURITY_PROMPT_INJECTION_ATTEMPT = 0`** bulgu saptanm─▒┼şt─▒r.
+- **Data Sanity Guard (`80A.4`):** `SKHY` XBRL eksikli─şi, `S_Regime = null` ve portf├Ây maliyet ├ğeli┼şkisinde a├ğ─▒k pozisyonlarda asla zorla sat─▒┼ş tetiklenmez; yaln─▒zca `HOLD` ve uyar─▒ etiketi verilir.
+- **Veri Kalitesi & Eksikler (`76.9`):** `US EOD 2026-12-14`, `CBOE VIX`, `US Treasury` = `VALID`; `macro_quality_status` (`NH-NL`, `%>50/200SMA`), `SKHY XBRL`, `comm`, `FRED 252G HY OAS CSV` = `MISSING`; `S_analyst`, `S_options`, `1D/5D/20D Forecast`, `3M Say─▒sal Hedef` = `NOT_AVAILABLE`; `avg_entry_price` = `CONFLICT`; `L1 NBBO` = `INFERRED`; `S_news`, `Q_final`, `VaR_252D`, `Exit_Risk_Score` = `NOT_COMPUTED`.
+
+## 19. Epistemolojik ve Altyap─▒ D├╝r├╝stl├╝k Beyan─▒
+- **Depo Ger├ğekli─şi:** `ARFEZ_AI_v6.2.1_FINAL` deposunda ├ğal─▒┼şan `.py` / `SQLite` ├╝retim motoru yoktur (`0 .py`, `RUNTIME_UNVERIFIED`, `NONE_STATELESS`). Bu rapordaki t├╝m makro/sekt├Âr ba─şlam hesaplamalar─▒ do─şrulanm─▒┼ş ham verilere dayal─▒ tan─▒ kontrolleridir; **motor ├ğ─▒kt─▒s─▒ym─▒┼ş gibi sahte `ARFEZ_Score`, `Exit_Risk_Score`, `P10/P50/P90`, `3M` hedef fiyat veya `Q_final` ├╝retilmemi┼ştir (`┬ğ74 ─░lke 4`)**.
+- **Sahte S─▒f─▒r / `false` Yasa─ş─▒ & `AK-10`:** Hesaplanamayan hi├ğbir metrikte `0` veya sahte `false` kullan─▒lmam─▒┼ş (`null` + `NOT_COMPUTED` / `NOT_AVAILABLE`), de─şi┼şiklik yaln─▒zca `AK-10` operasyonel senkronizasyonu s─▒n─▒r─▒nda tutulmu┼ştur. ├ç─▒kt─▒ `LOCAL_WORKSPACE_ONLY` olup GitHub'a push edilmemi┼ştir.
+
+## 20. `OWNER_DECISION_REQUIRED` / `AK-01..AK-10` A├ğ─▒k Konu Etkisi
+- **Mevcut Karara Do─şrudan Etki Eden A├ğ─▒k Sahip Kararlar─▒:** `AK-03` (`Crowding_Score` katsay─▒ kilidi), `AK-10` (├ğoklu ajan prompt senkronizasyonunun kod yerine ge├ğmemesi), `E.5` (`14` adet `SAT` alt-motor ├ğeli┼şkisi), `79.1` `Stop_ATR` rejim e┼şikleri, `VAR_252D` 6 yeniden ├╝retilebilirlik kriteri ve `79A.4` kesirli lot (`MANUAL_PORTFOLIO`) kural─▒ ├ğ├Âz├╝lmeden Faz-1 otomatik skorlama ve ger├ğek boyutland─▒rma `BLOCKED` kalmaya devam edecektir.
+
+## 21. Kapan─▒┼ş ├ûzeti, Tamamlanamayan / Bloklu Kalemler (`A0 [GOOGLE AI_3]` A┼şama-8 Devri)
+- **Tekrars─▒zl─▒k ve Karar ├ûzeti:** Portf├Âydeki **3 a├ğ─▒k ABD pozisyonu ÔåÆ `HOLD`**, **`ASELS` ÔåÆ `UNIVERSE_OUT_OF_SCOPE / FAZ_2_PASIF`**, **22 uygun aday ÔåÆ `WAIT`** (`BUY_CANDIDATE = 0`), **18 evren d─▒┼ş─▒ aday ÔåÆ `REJECT`** (`UNIVERSE_INELIGIBLE`).
+- **Bloklu Kalem ├çapraz Referanslar─▒:** Portf├Ây maliyet/stop mutabakat─▒ (`Bkz. B├Âl├╝m 9, 11, 12`), `0 .py` / `COLD_START` / `S_news` / `1D-5D-20D` eksikli─şi (`Bkz. B├Âl├╝m 4, 13, 19`), `macro_quality_status = MISSING` / `FRED` (`Bkz. B├Âl├╝m 5, 6`), `S_sector` medyan eksikli─şi (`Bkz. B├Âl├╝m 7`), `10 SPEC_CONFLICT` + `AK/ODR` a├ğ─▒klar─▒ (`Bkz. B├Âl├╝m 9, 20`). `A0 (Google AI_3)` A┼şama-8 son denetimine devredilmi┼ştir.
+
+## 22. Makine-Okur ─░zlenebilir Kan─▒t JSON Zarf─▒
+```json
+{
+  "analysis_id": "ARFEZ-20261216-0755Z-01",
+  "session_id": "SES-20261216-16122026-V70",
+  "agent_id": "A5_GEMINI",
+  "workflow_mode": "OPERATIONAL_MULTI_AGENT",
+  "workflow_sequence": [
+    "A0_GOOGLE_AI_3",
+    "A1_GOOGLE",
+    "A2_GOOGLE_AI_2",
+    "A3_GOOGLE_AI_4",
+    "A4_GOOGLE_AI_5",
+    "A0_GOOGLE_AI_3_STAGE6_CROSS_AUDIT",
+    "A5_GEMINI_STAGE7_SYNTHESIS",
+    "A0_GOOGLE_AI_3_STAGE8_FINAL_AUDIT"
+  ],
+  "binding_spec": {
+    "verified_file": "ARFEZ_AI_v7.0.md",
+    "canonical_url": "https://github.com/ArfezAI/ARFEZ_AI_v6.2.1_FINAL/blob/main/ARFEZ_AI_v7.0.md",
+    "internal_revision_ref": "DOCUMENT_VERSION=7.0 / 2026-12-11 (Blob SHA c35f106f2deb05b1498ce7d619b1e1e5d04ad4de)"
+  },
+  "target_file": "16122026_GEMINI.md",
+  "decision_time_utc": "2026-12-16T07:55:19Z",
+  "asof_date": "2026-12-14",
+  "data_timestamp": "2026-12-14T21:00:00Z",
+  "a0_stage6_status": "READY_WITH_LIMITATIONS",
+  "agent_files_audit": {
+    "A0_GOOGLE_AI_3": "16122026_GOOGLE_AI_3_KOORDINATOR.md + 16122026_GOOGLE_AI_3_CAPRAZDENETCI.md",
+    "A1_GOOGLE": "16122026_GOOGLE_AI_1.md",
+    "A2_GOOGLE_AI_2": "16122026_GOOGLE_AI_2.md",
+    "A3_GOOGLE_AI_4": "16122026_GOOGLE_AI_4.md",
+    "A4_GOOGLE_AI_5": "16122026_GOOGLE_AI_5.md",
+    "naming_status": "NAMING_STANDARD_DEVIATION"
+  },
+  "a4_risk_audit": {
+    "a4_agent_id": "A4_GOOGLE_AI_5",
+    "a4_source_file": "16122026_GOOGLE_AI_5.md",
+    "audit_mode": "BLIND_AUDIT_EXECUTED",
+    "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+    "provider_family_review_mode": "SOURCE_CONSISTENCY_REVIEW + SPEC_COMPLIANCE_REVIEW",
+    "a4_veto_active": true,
+    "reconciliation_status": "BLOCKED_BY_RECONCILIATION"
+  },
+  "runtime_status": "RUNTIME_UNVERIFIED",
+  "write_capability": "LOCAL_WORKSPACE_ONLY",
+  "market_regime": "HIGH_VOLATILITY",
+  "macro_quality_status": "MISSING",
+  "macro_context_status": "WARNING",
+  "macro_context_warning": [
+    "FRED_CSV_DIRECT_FETCH_TIMEOUT (BAMLH0A0HYM2, INDPRO, PAYEMS, CPIAUCSL)",
+    "FED_G17_NOV2026_POST_DECISION_TIME (14:15Z > 07:55:19Z; Oct 2026 -0.4% PIT-valid)",
+    "BREADTH_METRICS_MISSING (NH-NL, %>50SMA, %>200SMA) -> S_Regime_78A_6 BLOCKED"
+  ],
+  "phase_1_locks": {
+    "LIVE_EXECUTION_ALLOWED": false,
+    "AUTO_EXECUTE_DEFAULT": false,
+    "PHASE_1_CORE_ONLY": true,
+    "ENABLE_PYRAMIDING": false,
+    "ENABLE_ASYMMETRIC_TPSL": false,
+    "ENABLE_CAPITAL_ROTATION": false,
+    "ENABLE_S_VOLUME_INST": false,
+    "ENABLE_S_VALUATION": false
+  },
+  "system_parameters": {
+    "CALIBRATION_MODE": "COLD_START",
+    "calibration_evidence_status": "UNVERIFIED_DEFAULT_COLD_START",
+    "L2_L3_DATA_AVAILABLE": false,
+    "KELLY_ENABLED": false,
+    "CASH_DEFAULT": "T-BILL_4W"
+  },
+  "macro_cross_sector_scores": {
+    "calculation_method": "NOT_EXECUTED",
+    "calculation_status": "NOT_COMPUTED",
+    "S_macro_regime_78_6": null,
+    "S_cross_asset_78_6": null,
+    "S_sector_78_7_by_symbol": {
+      "GOOGL": null,
+      "META": null,
+      "SKHY": null,
+      "MU": null,
+      "CRM": null,
+      "COF": null,
+      "ETR": null,
+      "LNT": null,
+      "INTC": null,
+      "XEL": null,
+      "MCHP": null,
+      "AEE": null,
+      "CG": null,
+      "TTMI": null,
+      "BGC": null,
+      "CENX": null,
+      "SONO": null,
+      "RUN": null,
+      "VRNS": null,
+      "SYNA": null,
+      "PAYO": null,
+      "CRWV": null,
+      "GLXY": null,
+      "TPG": null,
+      "ABCL": null
+    },
+    "S_Regime_78A_6": null,
+    "S_Regime_coverage": "BLOCKED"
+  },
+  "horizons_summary": {
+    "canonical_78_5": [
+      "1D",
+      "5D",
+      "20D"
+    ],
+    "canonical_forecast_status": "NOT_AVAILABLE",
+    "operational_non_canonical": [
+      "3M"
+    ]
+  },
+  "three_month_scenarios": [
+    {
+      "symbol": "GOOGL",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 266.59,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Bulut ve arama gelirleri %12+ art─▒┼ş─▒n─▒ korur ancak TTM $159.8B AI CapEx temposu 3M FCF d├Ân├╝┼ş├╝m├╝n├╝ (0.08x) bask─▒lar.",
+        "margin": "Br├╝t marj %60.9'da g├╝├ğl├╝ kalsa da CapEx/amortisman art─▒┼ş─▒ i┼şletme marj─▒ geni┼şlemesini s─▒n─▒rlar.",
+        "valuation": "FY25 norm DCF adil de─şeri ($58.27) mevcut fiyat─▒n alt─▒nda; y├╝ksek CapEx d├Âneminde ├ğarpan geni┼şlemesi DXY > 105 ve VIX 24.61 alt─▒nda k─▒s─▒tl─▒.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLC 60G=-1.77% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "AI CapEx rehberli─şinde belirgin yava┼şlama + TTM FCF/NI > 0.50x toparlanmas─▒ veya SPY SMA50 ├╝zeri kal─▒c─▒ d├Ân├╝┼ş."
+    },
+    {
+      "symbol": "META",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 659.14,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/META",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Reklam geliri %15+ ivmesini korur, ancak Reality Labs/AI altyap─▒ ($104.4B TTM CapEx) serbest nakit ak─▒┼ş─▒ ├╝zerinde bask─▒ yarat─▒r.",
+        "margin": "Br├╝t marj %81.0 sa─şlam; EBITDA marj─▒nda g├Âr├╝len hafif daralma (%46.0 ÔåÆ %43.2) devam ederse k├órl─▒l─▒k bask─▒lan─▒r.",
+        "valuation": "FY25 norm DCF ($151.77) fiyat─▒n olduk├ğa alt─▒nda; teknik momentum pozitif (+0.4298) olsa da y├╝ksek volatilite rejiminde primlenme s─▒n─▒rl─▒.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLC 60G=-1.77% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "AI CapEx disiplini ile EBITDA marj─▒n─▒n %46 ├╝zerine d├Ânmesi veya META'n─▒n $552.80 yap─▒sal stop alt─▒na sarkmas─▒."
+    },
+    {
+      "symbol": "SKHY",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 124.14,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SKHY",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "HBM/DRAM AI bellek talebi g├╝├ğl├╝ seyretse de son 60G'de -%33.8 d├╝┼ş├╝┼ş ve 17.12 MU bilan├ğosu bellek grubunda oynakl─▒─ş─▒ y├╝ksek tutar.",
+        "margin": "SEC XBRL mali tablosu eksik (`MISSING`); Kore K-IFRS marj verileri hen├╝z ARFEZ veri hatt─▒na entegre edilmedi.",
+        "valuation": "1 ADS = 0.10 KRW adi hisse baz─▒nda de─şerleme ├ğarpan─▒ do─şrulanmam─▒┼ş (`MISSING`); MU ile ¤ü=0.9115 korelasyonu sekt├Âr hassasiyetini art─▒r─▒r.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "SK hynix 20-F/F-1 XBRL finansallar─▒n─▒n sisteme girilmesi, 17.12 MU bilan├ğosu sonras─▒ bellek fiyatlamas─▒ ve $101.29 yap─▒sal destek testi."
+    },
+    {
+      "symbol": "MU",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 739.65,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MU",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "17.12.2026 AMC Q1 FY27 bilan├ğosu (`EPS tah. $39.39`, `Gelir tah. $63.85B`) 3M y├Ân├╝n├╝ belirleyecek ana kataliz├Ârd├╝r.",
+        "margin": "ROIC %82.4 ve net nakit ($35.6B) zirvede; ancak bellek d├Âng├╝s├╝nde DSO y├╝kselmesi (73.7 ÔåÆ 87.1) marj normalle┼şmesi riskini ta┼ş─▒r.",
+        "valuation": "DCF ($484.91) y├╝ksek beta (3.43) ve %21.86 WACC nedeniyle mevcut $739.65 fiyat─▒n %34.4 alt─▒nda iskonto veriyor.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "17.12 Q1 FY27 bilan├ğosunda >┬▒%5/%10 gap a├ğ─▒l─▒┼ş─▒ veya DSO/stok d├Âng├╝s├╝n├╝n belirgin bozulmas─▒."
+    },
+    {
+      "symbol": "CRM",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 164.5,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CRM",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "BULLISH",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Q3 FY27 sonras─▒ (+%19.2 EPS s├╝rprizi) Rule of 40 (%41.5) kurumsal yaz─▒l─▒m talebini koruyor; ancak 60G'de -%30.9 geri ├ğekildi.",
+        "margin": "G├╝├ğl├╝ FCF/NI (1.50x); buna kar┼ş─▒n uzun vadeli borcun $39.3B'ye ├ğ─▒kmas─▒ (ND/EBITDA 3.36x) faiz gideri takibini gerektirir.",
+        "valuation": "DCF baz adil de─şer ($241.39, +%46.7 MoS) belirgin ucuzluk sunuyor; fakat RSI 24.24 a┼ş─▒r─▒ sat─▒mda ve fiyat SMA50 ($213.19) alt─▒nda.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "Kurumsal AI yaz─▒l─▒m harcamalar─▒nda daralma veya bor├ğ y├╝k├╝n├╝n FCF d├Ân├╝┼ş├╝m├╝n├╝ 1.0x alt─▒na ├ğekmesi."
+    },
+    {
+      "symbol": "COF",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 168.14,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/COF",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Discover birle┼şmesi sonras─▒ kart portf├Ây├╝ ├Âl├ğe─şi b├╝y├╝m├╝┼ş durumda; 11-26 ayl─▒k NCO (%2.73) ve NPL (%0.88) verileri stabil.",
+        "margin": "NIM %8.41 ve 9M26 ROTCE %17.04 g├╝├ğl├╝; LLR/Loans %4.92 kar┼ş─▒l─▒k oran─▒ makro yava┼şlamada tampon sa─şl─▒yor.",
+        "valuation": "Banka P/TBV modeli ($217.65, +%29.4 MoS) de─şer sunuyor; ancak teknik k─▒r─▒l─▒m (RSI 22.39, N=5 yap─▒sal pivot k─▒r─▒k) nedeniyle d├╝┼ş├╝┼ş trendi bask─▒n.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLF 60G=-3.94% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "Kredi kart─▒ temerr├╝tlerinin (NCO > %3.5) s─▒├ğramas─▒ veya fiyat─▒n $180 ├╝zerinde yeni higher-low yap─▒s─▒ kuramamas─▒."
+    },
+    {
+      "symbol": "ETR",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 100.44,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ETR",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "D├╝zenlenmi┼ş ┼şebeke yat─▒r─▒mlar─▒ ├Âng├Âr├╝lebilir gelir sa─şlar; ancak y├╝ksek bor├ğlanma maliyetleri b├╝y├╝meyi s─▒n─▒rlar.",
+        "margin": "Faiz kar┼ş─▒lama (1.81x) ve ND/EBITDA (5.91x) k─▒r─▒lgan; CapEx yo─şunlu─şu FCF'yi negatif tutuyor.",
+        "valuation": "EV/RAB proxy (1.38x) makul banttad─▒r; 10Y ABD tahvilinin %4.86 seviyesinde seyri altyap─▒ ├ğarpanlar─▒n─▒ bask─▒lar.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLU 60G=+2.55% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "ABD 10Y tahvil faizinin %5.25 ├╝zerine ├ğ─▒kmas─▒ veya d├╝zenleyici tarife onaylar─▒n─▒n gecikmesi."
+    },
+    {
+      "symbol": "LNT",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 69.82,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/LNT",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Reg├╝le elektrik/gaz da─ş─▒t─▒m─▒nda istikrarl─▒ taban b├╝y├╝mesi, $2.28B ┼şebeke CapEx program─▒yla destekleniyor.",
+        "margin": "Y├╝ksek CapEx nedeniyle FCF negatif (nakit pisti 0.12y); s├╝rekli sermaye piyasas─▒/bor├ğ eri┼şimi kritik.",
+        "valuation": "EV/RAB 1.49x akran grubuna g├Âre hafif primli; son 60G'de XLU ile paralel (+%6.42) defansif kald─▒.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLU 60G=+2.55% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "Faiz kar┼ş─▒lama oran─▒n─▒n (1.76x) 1.5x alt─▒na d├╝┼şmesi veya $62.19 yap─▒sal deste─şin k─▒r─▒lmas─▒."
+    },
+    {
+      "symbol": "INTC",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 51.86,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/INTC",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "BEARISH",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "D├Âk├╝mhane (Foundry) d├Ân├╝┼ş├╝m├╝ y├╝ksek sermaye t├╝ketirken gelir/pazar pay─▒ bask─▒s─▒ devam ediyor.",
+        "margin": "Br├╝t marj %56.0'dan %39.9'a darald─▒ (-16.1 puan); ROIC %1.3 < WACC %18.0 ve +%5.8 hisse seyrelmesi ciddi erozyon yarat─▒yor.",
+        "valuation": "Negatif FCFF/├Âzsermaye k├Âpr├╝s├╝ (-$2.11) mevcut; HIGH_VOLATILITY rejiminde y├╝ksek beta (3.18) k─▒r─▒lganl─▒─ş─▒ art─▒r─▒yor.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "D├Âk├╝mhane segmentinde somut d─▒┼ş m├╝┼şteri hacim anla┼şmas─▒ ve br├╝t marj─▒n %45 ├╝zerine toparlanmas─▒."
+    },
+    {
+      "symbol": "XEL",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 76.98,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XEL",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "─░letim/da─ş─▒t─▒m altyap─▒s─▒ talep art─▒┼ş─▒yla dengeli; ancak %10Y %4.86 faiz ortam─▒nda finansman maliyeti y├╝ksek.",
+        "margin": "Y├╝ksek kald─▒ra├ğ (ND/EBITDA 12.14x, $12.69B CapEx) FCF'yi negatifte tutuyor (Runway 0.33y).",
+        "valuation": "EV/RAB 1.22x ile grup i├ği g├Ârece ucuz; defansif rota ak─▒┼ş─▒nda XLU ├╝zerinde (+%6.47) tutunuyor.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLU 60G=+2.55% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "Kredi notu bask─▒s─▒ veya d├╝zenleyici sermaye geri d├Ân├╝┼ş (ROE) tavanlar─▒n─▒n d├╝┼ş├╝r├╝lmesi."
+    },
+    {
+      "symbol": "MCHP",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 56.66,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MCHP",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Analog/mikrodenetleyici envanter d├╝zeltmesi s├╝r├╝yor; y├╝ksek DIO (195.1 g├╝n) toparlanma h─▒z─▒n─▒ geciktiriyor.",
+        "margin": "OCF/NI 1.82x ile nakit d├Ân├╝┼ş├╝m├╝ iyi olsa da ROIC %8.6 < WACC %14.1 ve ND/EBITDA 2.85x kald─▒ra├ğ bask─▒s─▒ mevcut.",
+        "valuation": "DCF ($24.14, -%57.4 MoS) y├╝ksek ger├ğekle┼şmi┼ş beta (2.22) ve iskontoyla mevcut fiyat─▒ pahal─▒ g├Âsteriyor.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "DIO'nun 150 g├╝n alt─▒na inerek sipari┼ş backlogunun toparlanmas─▒ veya $53.14 deste─şinin k─▒r─▒lmas─▒."
+    },
+    {
+      "symbol": "AEE",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 105.78,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AEE",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "┼Şebeke modernizasyon yat─▒r─▒mlar─▒ devam ediyor; savunmac─▒ sekt├Âr konumlanmas─▒yla 60G'de +%3.47 pozitif kald─▒.",
+        "margin": "Nakit rezervinin ($12M, Runway 0.01y) ├ğok d├╝┼ş├╝k olmas─▒ k─▒sa vadeli kredi/revolver ba─ş─▒ml─▒l─▒─ş─▒n─▒ art─▒r─▒yor.",
+        "valuation": "EV/RAB 1.24x iskontolu say─▒lsa da ND/EBITDA (9.49x) y├╝ksek faiz ortam─▒nda yukar─▒ potansiyeli k─▒s─▒tl─▒yor.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLU 60G=+2.55% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "K─▒sa vadeli likidite/kredi tesisinde s─▒k─▒la┼şma veya ABD 10Y > %5.20 ┼şoku."
+    },
+    {
+      "symbol": "CG",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 35.67,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CG",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "BEARISH",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Alternatif varl─▒k fon toplama h─▒z─▒ y├╝ksek DXY/faiz ortam─▒nda yava┼şl─▒yor (S_fund_growth -1.000).",
+        "margin": "Negatif OCF (-$2.08B fon ak─▒┼ş─▒) ve %11.7 SBC/gelir y├╝k├╝ serbest nakit ├╝retimini bozuyor.",
+        "valuation": "EV/Sales 4.17x; teknik tarafta t├╝m ortalamalar─▒n alt─▒nda (`s_tech = -0.9043`) ve $35.23 deste─şine ├ğok yak─▒n.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLF 60G=-3.94% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "├ûzel sermaye ├ğ─▒k─▒┼şlar─▒n─▒n (realizations) h─▒zlanmas─▒ veya $35.23 yap─▒sal deste─şin k─▒r─▒lmas─▒."
+    },
+    {
+      "symbol": "TTMI",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 59.95,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TTMI",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Savunma ve veri merkezi PCB talebi br├╝t marj─▒ (%22.2) desteklese de hisse 60G'de -%49.2 sert geri ├ğekildi.",
+        "margin": "CapEx art─▒┼ş─▒ nedeniyle TTM FCF s─▒f─▒ra yak─▒n ($0.01B); ROIC %11.3 < WACC %18.7 de─şer yarat─▒m─▒n─▒ k─▒s─▒tl─▒yor.",
+        "valuation": "DCF ($7.47) a┼ş─▒r─▒ y├╝ksek beta (3.64, WACC %18.67) alt─▒nda derin iskonto g├Âsteriyor; SKHY ile ¤ü=0.8301.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "CapEx tepe noktas─▒n─▒n ge├ğerek FCF marj─▒n─▒n >%8'e ├ğ─▒kmas─▒ veya $52.36 pivotunun k─▒r─▒lmas─▒."
+    },
+    {
+      "symbol": "BGC",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 10.89,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BGC",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Faiz ve kur oynakl─▒─ş─▒ elektronik i┼şlem masas─▒ (FMX) komisyon hacimlerini destekliyor.",
+        "margin": "OCF/NI 2.48x ve FCF +$0.55B ile nakit d├Ân├╝┼ş├╝m├╝ olduk├ğa temiz.",
+        "valuation": "EV/Sales 2.22x; b├╝y├╝k finansallara k─▒yasla diren├ğli ancak S_tech (-0.2533) k─▒sa vadede ivme kayb─▒nda.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLF 60G=-3.94% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "─░┼şlem hacimlerinde keskin d├╝┼ş├╝┼ş veya $10.21 yap─▒sal deste─şin alt─▒na k─▒r─▒l─▒m."
+    },
+    {
+      "symbol": "CENX",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 26.89,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CENX",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "BEARISH",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Al├╝minyum fiyatlar─▒ndaki oynakl─▒k 60G'de hisseyi -%31.1 a┼şa─ş─▒ ├ğekti; zirve tek-y─▒l verisi s├╝rd├╝r├╝lebilir de─şil.",
+        "margin": "Spot ROIC %44.2 ve net nakit iyi g├Âr├╝nse de Mid-Cycle FCFF ($0.02B) normalizasyonda sert daralmaya i┼şaret ediyor.",
+        "valuation": "Mid-Cycle DCF ($3.27, -%87.8 MoS) mevcut fiyatta emtia d├Âng├╝s├╝ zirve riskini fiyatl─▒yor; N=5 pivot k─▒r─▒lm─▒┼ş.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLB 60G=-1.78% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "Al├╝minyum LME fiyatlar─▒n─▒n ralli yapmas─▒ ve fiyat─▒n k─▒r─▒lan N=5 pivotunu geri almas─▒."
+    },
+    {
+      "symbol": "SONO",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 18.37,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SONO",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "T├╝ketici ses donan─▒m─▒ talebi ─▒l─▒ml─▒; XLY i├ğinde 60G'de +%18.29 pozitif ayr─▒┼şma g├Âsterdi.",
+        "margin": "ROIC %30.2, bor├ğsuz net nakit ($0.18B) ve OCF/NI 1.61x bilan├ğo kalitesini y├╝ksek tutuyor.",
+        "valuation": "DCF ($13.33, -%27.4 MoS) mevcut fiyata k─▒yasla temkinli; teknik trend (+0.4136) pozitif olsa da VIX 24.61 risk olu┼şturur.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLY 60G=+3.96% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "Tatil/yeni ├╝r├╝n sat─▒┼şlar─▒nda marj d├╝┼ş├╝┼ş├╝ veya $13.93 deste─şinin ihlali."
+    },
+    {
+      "symbol": "RUN",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 7.09,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RUN",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "BEARISH",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Y├╝ksek politika faizi (%4.00ÔÇô%4.25 Fed) ve 10Y %4.86 konut g├╝ne┼ş enerjisi finansman─▒n─▒ bask─▒lamaya devam ediyor.",
+        "margin": "ROIC %1.1 < WACC %6.0, $15.39B proje/kurumsal bor├ğ (ND/EBITDA 50.9x) ve +%19.0 seyrelme bilan├ğo riskini b├╝y├╝t├╝yor.",
+        "valuation": "Negatif ├Âzsermaye k├Âpr├╝s├╝ (-$13.74); sermaye yo─şunlu─şu nedeniyle faiz duyarl─▒l─▒─ş─▒ a┼ş─▒r─▒ y├╝ksek.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLI 60G=-4.48% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "Fed'den beklenmedik h─▒zl─▒ faiz indirim sinyali ve bor├ğ/seyrelme y├╝k├╝nde kal─▒c─▒ azalma."
+    },
+    {
+      "symbol": "VRNS",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 49.7,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/VRNS",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Proofpoint (Thoma Bravo) birle┼şme s├╝reci nedeniyle fiyat ($49.70) i┼şlem fiyat─▒na kilitlenmi┼ş (pinned) durumda.",
+        "margin": "GAAP EBIT negatif ve SBC %19.8 seviyesinde; i┼şlem ba─ş─▒ms─▒z olarak de─şil M&A arbitraj dinami─şiyle ilerliyor.",
+        "valuation": "EV/Sales 7.35x M&A anla┼şmas─▒yla ├ğ─▒palanm─▒┼ş; standalone DCF uygulanamaz.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "Proofpoint birle┼şme anla┼şmas─▒nda d├╝zenleyici ret, fesih veya dava gecikmesi (`15.12 8-K`)."
+    },
+    {
+      "symbol": "SYNA",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 116.0,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SYNA",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "onsemi ile aktif birle┼şme anla┼şmas─▒ (`04.12 8-K`) k─▒sa vadeli fiyat hareketini ($116.00) belirliyor.",
+        "margin": "Tekil olarak ROIC -%3.6 ve EBITDA marj─▒ -%3.0 bozulmu┼ş durumda; son ├ğeyrek OCF negatife d├Ând├╝.",
+        "valuation": "EV/Sales 4.27x M&A s├Âzle┼şme de─şerine ba─şl─▒; standalone de─şerleme anlam─▒n─▒ yitiriyor.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "onsemi birle┼şmesinin iptali veya antitr├Âst engeli (bu halde temel zay─▒fl─▒k h─▒zla fiyatlan─▒r)."
+    },
+    {
+      "symbol": "PAYO",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 7.19,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PAYO",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Nuvei birle┼şme s├Âzle┼şmesi (`12.06 & 08.09 8-K`) hisseyi ($7.19) d├╝┼ş├╝k oynakl─▒kla sabitliyor.",
+        "margin": "ROIC %21.4, OCF/NI 4.74x ve net nakit pozisyonu standalone temel sa─şl─▒─ş─▒ destekliyor.",
+        "valuation": "DCF ($8.07, +%12.2 MoS) Nuvei anla┼şmas─▒ tavan─▒yla s─▒n─▒rl─▒ yukar─▒ alan b─▒rak─▒yor.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLF 60G=-3.94% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "Nuvei i┼şleminin finansman veya d├╝zenleyici onayla ilgili bozulmas─▒."
+    },
+    {
+      "symbol": "CRWV",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 39.55,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CRWV",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "BEARISH",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Gelir b├╝y├╝mesi (+%168 YoY) g├╝├ğl├╝ olsa da son 60G'de -%51.4 ├ğ├Âk├╝┼ş ve 14.12 yeni DDTL bor├ğlanmas─▒ bask─▒ kurdu.",
+        "margin": "9M26 -$2.08B zarar, $46.87B bor├ğ ($10.57B <12 ay vade duvar─▒), $19.35B lease ve 0.20y nakit pisti a─ş─▒r refinansman riski ta┼ş─▒r.",
+        "valuation": "EV/Sales 8.55x ($84.6B market EV) negatif EBIT/FCF ortam─▒nda y├╝ksek bor├ğ riskine a├ğ─▒k; SKHY ¤ü=0.7909.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLK 60G=-19.20% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "B├╝y├╝k ├Âl├ğekli ├Âzsermaye art─▒r─▒m─▒ olmaks─▒z─▒n k─▒sa vadeli bor├ğ vade duvar─▒n─▒n g├╝venli refinansman─▒."
+    },
+    {
+      "symbol": "GLXY",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 8.92,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GLXY",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "BEARISH",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "15.12'de $445M tahvilin nakden ├Âdenmesi olumlu olsa da kripto/dijital varl─▒k volatilitesi 60G'de -%63.9 kay─▒p getirdi.",
+        "margin": "FCF -$2.14B ve broker-dealer br├╝t gelir yap─▒s─▒ nedeniyle geleneksel marj/ROIC g├Âstergeleri uygulanamaz.",
+        "valuation": "K─▒r─▒k yap─▒sal pivot (`stop_struct = INVALID`) ve SKHY ile y├╝ksek korelasyon (¤ü=0.7234) teknik riski b├╝y├╝t├╝yor.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLF 60G=-3.94% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "Dijital varl─▒k piyasalar─▒nda kal─▒c─▒ toparlanma ve k─▒r─▒lan N=5 teknik yap─▒n─▒n yeniden in┼şas─▒."
+    },
+    {
+      "symbol": "TPG",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 43.16,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TPG",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "NEUTRAL",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "├ûzel sermaye ├╝cret gelirleri dengeli; ancak y├╝ksek DXY/VIX ortam─▒nda ├ğ─▒k─▒┼ş (exit) ├ğarpanlar─▒ yava┼şl─▒yor.",
+        "margin": "OCF/NI 2.71x g├╝├ğl├╝ olsa da %34.2 SBC/gelir y├╝k├╝ ve $2.28B bor├ğ / $2.62B NCI k├ór payla┼ş─▒m─▒n─▒ inceliyor.",
+        "valuation": "EV/Sales 7.55x; fiyat EMA20 ($46.68) ve SMA50 ($46.27) alt─▒nda zay─▒flama b├Âlgesinde.",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLF 60G=-3.94% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "├£cret ba─şlant─▒l─▒ k├ór b├╝y├╝mesinin h─▒zlanmas─▒ veya $41.02 yap─▒sal deste─şin k─▒r─▒lmas─▒."
+    },
+    {
+      "symbol": "ABCL",
+      "is_canonical_78_5": false,
+      "scenario_only": true,
+      "scenario_logic_status": "PREPARED_ASSUMPTIONS_ONLY",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_AVAILABLE",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "current_price": 10.82,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ABCL",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "direction": "BEARISH",
+      "bear_target_price": null,
+      "base_target_price": null,
+      "bull_target_price": null,
+      "assumptions": {
+        "growth": "Biyoteknoloji i┼ş ortakl─▒klar─▒ndan gelen erken gelir ($0.07B) ticari ├Âl├ğe─şe hen├╝z ula┼şmad─▒.",
+        "margin": "Nakit pisti 4.99 y─▒l ($164M nakit) sa─şlam tampon sunsa da ROIC -%15.5, EBITDA marj─▒ -%258.6 ve SBC %72.0.",
+        "valuation": "EV/Sales 48.88x ├ğok y├╝ksek beklenti i├ğeriyor; fiyat SMA50 ($11.82) alt─▒nda (`s_tech = -0.2332`).",
+        "macro": "HIGH_VOLATILITY (VIX=24.61, DXY=105.92, US10Y=%4.86); XLV 60G=+5.94% vs SPY -8.44%."
+      },
+      "invalidation_conditions": "Faz-3 / ortak program klinik kilometre ta┼şlar─▒ veya $9.53 A3 yap─▒sal deste─şinin k─▒r─▒lmas─▒."
+    }
+  ],
+  "decisions": [
+    {
+      "symbol": "GOOGL",
+      "scope": "POSITION_SAT",
+      "action": "HOLD",
+      "operational_label": "POSITION_OPEN_HOLD",
+      "decision_basis": "POSITION_OPEN_HOLD",
+      "reason_codes": [
+        "RECONCILIATION_REQUIRED",
+        "PYRAMIDING_DISABLED_PHASE_1",
+        "DATA_QUALITY",
+        "SAT_TRIM_INFEASIBLE"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "A├ğ─▒k ABD pozisyonu (GOOGL, A4 `RECONCILIATION_REQUIRED`): `16.11` maliyet birimi (`$297/$198/$198`) ve `Stop_init / HWM / Cooldown` eksikli─şi nedeniyle `BLOCKED_BY_RECONCILIATION` kilidi aktiftir.",
+        "A3 teknik & 79A.3 kontrol├╝: `C_t=$266.59`, `s_tech_raw=-0.8935`, `Stop_ATR=null`, `Exit_Risk_Score=null`; `ENABLE_PYRAMIDING=false` + `79A.4` kesirli lot (`SAT_TRIM_INFEASIBLE`) ek al─▒m veya otomatik trimi engeller.",
+        "B├Âl├╝m `80A.4` Data Sanity Guard: Eksik temel/rejim (`SKHY` XBRL `MISSING`, `S_Regime=null`) sebebiyle zorla sat─▒┼ş ├╝retilmez ÔåÆ muhafazak├ór `HOLD`."
+      ],
+      "bear_case": "GOOGL VIX=24.61 y├╝ksek volatilite rejiminde ikili korelasyon s─▒├ğramas─▒na (0.61ÔÇô0.72) ve Gap_99 (5.55%) ┼şokuna a├ğ─▒kt─▒r; Std FCFF (FY25 norm $35.43B, TTM CapEx $159.8B bask─▒s─▒; Net Nakit $265.1B, C$6B tahvil).",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED",
+        "PORTFOLIO_COST_UNIT_AMBIGUITY",
+        "FRACTIONAL_QTY_VS_79A4_FLOOR"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "Kullan─▒c─▒n─▒n 16.11 maliyet/HWM/stop mutabakat─▒n─▒ yaz─▒l─▒ teyit etmesi, `macro_quality_status=VALID` ile `S_Regime` a├ğ─▒lmas─▒ veya fiyat─▒n A3 yap─▒sal referans─▒ ($261.3971) alt─▒na sarkmas─▒yla manuel inceleme.",
+      "next_evaluation_trigger": "Kullan─▒c─▒ portf├Ây mutabakat onay─▒ + sonraki EOD (`2026-12-16` kapan─▒┼ş─▒) de─şerlendirmesi"
+    },
+    {
+      "symbol": "META",
+      "scope": "POSITION_SAT",
+      "action": "HOLD",
+      "operational_label": "POSITION_OPEN_HOLD",
+      "decision_basis": "POSITION_OPEN_HOLD",
+      "reason_codes": [
+        "RECONCILIATION_REQUIRED",
+        "PYRAMIDING_DISABLED_PHASE_1",
+        "DATA_QUALITY",
+        "SAT_TRIM_INFEASIBLE"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "A├ğ─▒k ABD pozisyonu (META, A4 `RECONCILIATION_REQUIRED`): `16.11` maliyet birimi (`$297/$198/$198`) ve `Stop_init / HWM / Cooldown` eksikli─şi nedeniyle `BLOCKED_BY_RECONCILIATION` kilidi aktiftir.",
+        "A3 teknik & 79A.3 kontrol├╝: `C_t=$659.14`, `s_tech_raw=0.4298`, `Stop_ATR=null`, `Exit_Risk_Score=null`; `ENABLE_PYRAMIDING=false` + `79A.4` kesirli lot (`SAT_TRIM_INFEASIBLE`) ek al─▒m veya otomatik trimi engeller.",
+        "B├Âl├╝m `80A.4` Data Sanity Guard: Eksik temel/rejim (`SKHY` XBRL `MISSING`, `S_Regime=null`) sebebiyle zorla sat─▒┼ş ├╝retilmez ÔåÆ muhafazak├ór `HOLD`."
+      ],
+      "bear_case": "META VIX=24.61 y├╝ksek volatilite rejiminde ikili korelasyon s─▒├ğramas─▒na (0.61ÔÇô0.72) ve Gap_99 (3.10%) ┼şokuna a├ğ─▒kt─▒r; Std FCFF (FY25 norm $23.87B, TTM CapEx $104.4B; OCF/NI 1.77x, GM %81.0).",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED",
+        "PORTFOLIO_COST_UNIT_AMBIGUITY",
+        "FRACTIONAL_QTY_VS_79A4_FLOOR"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "Kullan─▒c─▒n─▒n 16.11 maliyet/HWM/stop mutabakat─▒n─▒ yaz─▒l─▒ teyit etmesi, `macro_quality_status=VALID` ile `S_Regime` a├ğ─▒lmas─▒ veya fiyat─▒n A3 yap─▒sal referans─▒ ($552.8043) alt─▒na sarkmas─▒yla manuel inceleme.",
+      "next_evaluation_trigger": "Kullan─▒c─▒ portf├Ây mutabakat onay─▒ + sonraki EOD (`2026-12-16` kapan─▒┼ş─▒) de─şerlendirmesi"
+    },
+    {
+      "symbol": "SKHY",
+      "scope": "POSITION_SAT",
+      "action": "HOLD",
+      "operational_label": "POSITION_OPEN_HOLD",
+      "decision_basis": "POSITION_OPEN_HOLD",
+      "reason_codes": [
+        "RECONCILIATION_REQUIRED",
+        "PYRAMIDING_DISABLED_PHASE_1",
+        "DATA_QUALITY",
+        "SHORT_HISTORY_LT_252D",
+        "SAT_TRIM_INFEASIBLE"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "A├ğ─▒k ABD pozisyonu (SKHY, A4 `RECONCILIATION_REQUIRED`): `16.11` maliyet birimi (`$297/$198/$198`) ve `Stop_init / HWM / Cooldown` eksikli─şi nedeniyle `BLOCKED_BY_RECONCILIATION` kilidi aktiftir.",
+        "A3 teknik & 79A.3 kontrol├╝: `C_t=$124.14`, `s_tech_raw=None`, `Stop_ATR=null`, `Exit_Risk_Score=null`; `ENABLE_PYRAMIDING=false` + `79A.4` kesirli lot (`SAT_TRIM_INFEASIBLE`) ek al─▒m veya otomatik trimi engeller.",
+        "B├Âl├╝m `80A.4` Data Sanity Guard: Eksik temel/rejim (`SKHY` XBRL `MISSING`, `S_Regime=null`) sebebiyle zorla sat─▒┼ş ├╝retilmez ÔåÆ muhafazak├ór `HOLD`."
+      ],
+      "bear_case": "SKHY VIX=24.61 y├╝ksek volatilite rejiminde ikili korelasyon s─▒├ğramas─▒na (0.61ÔÇô0.72) ve Gap_99 (7.97%) ┼şokuna a├ğ─▒kt─▒r; FPI 6-K (1 ADS = 0.10 KRW hisse); SEC companyfacts XBRL YOK ÔåÆ DATA_QUALITY.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED",
+        "PORTFOLIO_COST_UNIT_AMBIGUITY",
+        "FRACTIONAL_QTY_VS_79A4_FLOOR"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "Kullan─▒c─▒n─▒n 16.11 maliyet/HWM/stop mutabakat─▒n─▒ yaz─▒l─▒ teyit etmesi, `macro_quality_status=VALID` ile `S_Regime` a├ğ─▒lmas─▒ veya fiyat─▒n A3 yap─▒sal referans─▒ ($101.2893) alt─▒na sarkmas─▒yla manuel inceleme.",
+      "next_evaluation_trigger": "Kullan─▒c─▒ portf├Ây mutabakat onay─▒ + sonraki EOD (`2026-12-16` kapan─▒┼ş─▒) de─şerlendirmesi"
+    },
+    {
+      "symbol": "MU",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "EVENT_OR_REGIME_LOCK",
+        "CORR_MERGE_0_9115_GT_0_90",
+        "POSITION_NOT_FEASIBLE",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`0`, `max_corr_60d=0.9115`.",
+        "A2/A3 sembol profili (`C_t=$739.65`): `s_tech_raw=0.2005`, `W-2026-11-B` (`S_growth=+1.000`, `S_health=+1.000`, `S_val=-1.000`) ÔÇö ROIC %82.4, Net Nakit $35.6B; 2026-12-17 AMC bilanco blackout + MU-SKHY ¤ü=0.9115."
+      ],
+      "bear_case": "MU (Information Technology) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=7.58%` kuyruk riski ta┼ş─▒r; ROIC %82.4, Net Nakit $35.6B; 2026-12-17 AMC bilanco blackout + MU-SKHY ¤ü=0.9115.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "17.12.2026 MU bilan├ğosu sonras─▒ (`MU` ├Âzelinde `2026-12-18` a├ğ─▒l─▒┼ş+30dk) / Faz-1 runtime do─şrulamas─▒ ve kullan─▒c─▒ mutabakat─▒"
+    },
+    {
+      "symbol": "CRM",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "POSITION_NOT_FEASIBLE",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.2397`.",
+        "A2/A3 sembol profili (`C_t=$164.50`): `s_tech_raw=-0.3717`, `W-2026-11-B` (`S_growth=+0.026`, `S_health=0.000`, `S_val=+1.000`) ÔÇö Rule of 40 %41.5, Q3 EPS +%19.2 s├╝rprizi; bor├ğ $39.3B (ND/EBITDA 3.36x)."
+      ],
+      "bear_case": "CRM (Information Technology) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=5.02%` kuyruk riski ta┼ş─▒r; Rule of 40 %41.5, Q3 EPS +%19.2 s├╝rprizi; bor├ğ $39.3B (ND/EBITDA 3.36x).",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "COF",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "INVALID_STRUCTURAL_STOP_ABOVE_ENTRY",
+        "POSITION_NOT_FEASIBLE",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.2646`.",
+        "A2/A3 sembol profili (`C_t=$168.14`): `s_tech_raw=-0.9841`, `W-2026-11-B` (`S_growth=-0.265`, `S_health=+1.000`, `S_val=+0.981`) ÔÇö Banka (TBVPS $102.72, ROTCE %17.04, CET1 %13.8, NIM %8.41); pivot k─▒r─▒k + tek-hisse 7%=0."
+      ],
+      "bear_case": "COF (Financials) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=3.55%` kuyruk riski ta┼ş─▒r; Banka (TBVPS $102.72, ROTCE %17.04, CET1 %13.8, NIM %8.41); pivot k─▒r─▒k + tek-hisse 7%=0.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED",
+        "INVALID_STRUCTURAL_STOP_ABOVE_ENTRY"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "ETR",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.2328`.",
+        "A2/A3 sembol profili (`C_t=$100.44`): `s_tech_raw=-0.9284`, `W-2026-11-B` (`S_growth=N/A`, `S_health=-1.000`, `S_val=NOT_COMPUTED`) ÔÇö Altyap─▒; FCF negatif (CapEx), ND/EBITDA 5.91x, Faiz kar┼ş─▒lama 1.81x."
+      ],
+      "bear_case": "ETR (Utilities) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=1.55%` kuyruk riski ta┼ş─▒r; Altyap─▒; FCF negatif (CapEx), ND/EBITDA 5.91x, Faiz kar┼ş─▒lama 1.81x.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "LNT",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=-0.0916`.",
+        "A2/A3 sembol profili (`C_t=$69.82`): `s_tech_raw=-0.5834`, `W-2026-11-B` (`S_growth=N/A`, `S_health=-1.000`, `S_val=NOT_COMPUTED`) ÔÇö Altyap─▒; FCF negatif ($2.28B ┼şebeke CapEx), Runway 0.12y, ND/EBITDA 6.23x."
+      ],
+      "bear_case": "LNT (Utilities) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=0.99%` kuyruk riski ta┼ş─▒r; Altyap─▒; FCF negatif ($2.28B ┼şebeke CapEx), Runway 0.12y, ND/EBITDA 6.23x.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "INTC",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "CORR_50PCT_REDUCE_0_7504",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`50PCT_REDUCE_DIAG`, `max_corr_60d=0.7504`.",
+        "A2/A3 sembol profili (`C_t=$51.86`): `s_tech_raw=-0.5803`, `W-2026-11-B` (`S_growth=+0.494`, `S_health=-1.000`, `S_val=-1.000`) ÔÇö ROIC %1.3 < WACC %18.0, +%5.8 seyrelme, GM %39.9 (-16.1 puan); SKHY ¤ü=0.7504."
+      ],
+      "bear_case": "INTC (Information Technology) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=7.42%` kuyruk riski ta┼ş─▒r; ROIC %1.3 < WACC %18.0, +%5.8 seyrelme, GM %39.9 (-16.1 puan); SKHY ¤ü=0.7504.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "XEL",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=-0.0631`.",
+        "A2/A3 sembol profili (`C_t=$76.98`): `s_tech_raw=-0.5734`, `W-2026-11-B` (`S_growth=N/A`, `S_health=-1.000`, `S_val=NOT_COMPUTED`) ÔÇö Altyap─▒; $12.69B CapEx, ND/EBITDA 12.14x, Runway 0.33y."
+      ],
+      "bear_case": "XEL (Utilities) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=1.39%` kuyruk riski ta┼ş─▒r; Altyap─▒; $12.69B CapEx, ND/EBITDA 12.14x, Runway 0.33y.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "MCHP",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.7261`.",
+        "A2/A3 sembol profili (`C_t=$56.66`): `s_tech_raw=-0.5549`, `W-2026-11-B` (`S_growth=+0.786`, `S_health=-1.000`, `S_val=-1.000`) ÔÇö ROIC %8.6 < WACC %14.1, DIO 195.1 g├╝n, ND/EBITDA 2.85x, SKHY ¤ü=0.7261."
+      ],
+      "bear_case": "MCHP (Information Technology) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=4.56%` kuyruk riski ta┼ş─▒r; ROIC %8.6 < WACC %14.1, DIO 195.1 g├╝n, ND/EBITDA 2.85x, SKHY ¤ü=0.7261.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "AEE",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=-0.0888`.",
+        "A2/A3 sembol profili (`C_t=$105.78`): `s_tech_raw=-0.3287`, `W-2026-11-B` (`S_growth=N/A`, `S_health=-1.000`, `S_val=NOT_COMPUTED`) ÔÇö Altyap─▒; nakit $12M (Runway 0.01y), ND/EBITDA 9.49x, Faiz kar┼ş─▒lama 2.63x."
+      ],
+      "bear_case": "AEE (Utilities) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=1.34%` kuyruk riski ta┼ş─▒r; Altyap─▒; nakit $12M (Runway 0.01y), ND/EBITDA 9.49x, Faiz kar┼ş─▒lama 2.63x.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "CG",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.4352`.",
+        "A2/A3 sembol profili (`C_t=$35.67`): `s_tech_raw=-0.9043`, `W-2026-11-B` (`S_growth=-1.000`, `S_health=N/A`, `S_val=NOT_APPL`) ÔÇö CapMkts; negatif OCF (-$2.08B fon ak─▒┼ş─▒), SBC/Gelir %11.7."
+      ],
+      "bear_case": "CG (Financials) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=3.29%` kuyruk riski ta┼ş─▒r; CapMkts; negatif OCF (-$2.08B fon ak─▒┼ş─▒), SBC/Gelir %11.7.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "TTMI",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "CORR_50PCT_REDUCE_0_8301",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`50PCT_REDUCE_DIAG`, `max_corr_60d=0.8301`.",
+        "A2/A3 sembol profili (`C_t=$59.95`): `s_tech_raw=-0.5591`, `W-2026-11-B` (`S_growth=+1.000`, `S_health=0.000`, `S_val=-1.000`) ÔÇö ROIC %11.3 < WACC %18.7, CapEx nedeniyle FCF ~$0.01B; SKHY ¤ü=0.8301."
+      ],
+      "bear_case": "TTMI (Information Technology) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=7.78%` kuyruk riski ta┼ş─▒r; ROIC %11.3 < WACC %18.7, CapEx nedeniyle FCF ~$0.01B; SKHY ¤ü=0.8301.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "BGC",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.3725`.",
+        "A2/A3 sembol profili (`C_t=$10.89`): `s_tech_raw=-0.2533`, `W-2026-11-B` (`S_growth=+0.425`, `S_health=N/A`, `S_val=NOT_APPL`) ÔÇö Broker-dealer; g├╝├ğl├╝ OCF/NI 2.48x ve FCF +$0.55B."
+      ],
+      "bear_case": "BGC (Financials) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=1.83%` kuyruk riski ta┼ş─▒r; Broker-dealer; g├╝├ğl├╝ OCF/NI 2.48x ve FCF +$0.55B.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "CENX",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "INVALID_STRUCTURAL_STOP_ABOVE_ENTRY",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.6698`.",
+        "A2/A3 sembol profili (`C_t=$26.89`): `s_tech_raw=-0.9062`, `W-2026-11-B` (`S_growth=N/A`, `S_health=+1.000`, `S_val=-1.000`) ÔÇö Zirve ROIC %44.2 vs Mid-Cycle FCFF $0.02B; pivot k─▒r─▒k (stop_struct INVALID)."
+      ],
+      "bear_case": "CENX (Materials) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=7.54%` kuyruk riski ta┼ş─▒r; Zirve ROIC %44.2 vs Mid-Cycle FCFF $0.02B; pivot k─▒r─▒k (stop_struct INVALID).",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED",
+        "INVALID_STRUCTURAL_STOP_ABOVE_ENTRY"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "SONO",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.3959`.",
+        "A2/A3 sembol profili (`C_t=$18.37`): `s_tech_raw=0.4136`, `W-2026-11-B` (`S_growth=+0.171`, `S_health=+1.000`, `S_val=-0.915`) ÔÇö ROIC %30.2, bor├ğsuz net nakit $0.18B, teknik pozitif (+0.4136) ama Cold Start."
+      ],
+      "bear_case": "SONO (Consumer Discretionary) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=2.93%` kuyruk riski ta┼ş─▒r; ROIC %30.2, bor├ğsuz net nakit $0.18B, teknik pozitif (+0.4136) ama Cold Start.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "RUN",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.1513`.",
+        "A2/A3 sembol profili (`C_t=$7.09`): `s_tech_raw=-0.4351`, `W-2026-11-B` (`S_growth=+1.000`, `S_health=-1.000`, `S_val=-1.000`) ÔÇö $15.39B bor├ğ, ND/EBITDA 50.9x, +%19.0 seyrelme, ROIC %1.1 < WACC %6.0."
+      ],
+      "bear_case": "RUN (Industrials) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=4.78%` kuyruk riski ta┼ş─▒r; $15.39B bor├ğ, ND/EBITDA 50.9x, +%19.0 seyrelme, ROIC %1.1 < WACC %6.0.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "VRNS",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "MERGER_PRICE_PIN_REDUCTION",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.0235`.",
+        "A2/A3 sembol profili (`C_t=$49.70`): `s_tech_raw=0.4382`, `W-2026-11-B` (`S_growth=N/A`, `S_health=-1.000`, `S_val=NOT_COMPUTED`) ÔÇö Proofpoint (Thoma Bravo) aktif M&A s├Âzle┼şmesi; GAAP EBIT negatif, SBC %19.8."
+      ],
+      "bear_case": "VRNS (Information Technology) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=4.14%` kuyruk riski ta┼ş─▒r; Proofpoint (Thoma Bravo) aktif M&A s├Âzle┼şmesi; GAAP EBIT negatif, SBC %19.8.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "SYNA",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "MERGER_PRICE_PIN_REDUCTION",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.2386`.",
+        "A2/A3 sembol profili (`C_t=$116.00`): `s_tech_raw=-0.1072`, `W-2026-11-B` (`S_growth=-1.000`, `S_health=-1.000`, `S_val=NOT_COMPUTED`) ÔÇö onsemi aktif M&A s├Âzle┼şmesi; ROIC -%3.6, EBITDA marj -%3.0."
+      ],
+      "bear_case": "SYNA (Information Technology) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=4.63%` kuyruk riski ta┼ş─▒r; onsemi aktif M&A s├Âzle┼şmesi; ROIC -%3.6, EBITDA marj -%3.0.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "PAYO",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "MERGER_PRICE_PIN_REDUCTION",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.1311`.",
+        "A2/A3 sembol profili (`C_t=$7.19`): `s_tech_raw=0.1045`, `W-2026-11-B` (`S_growth=-0.868`, `S_health=+1.000`, `S_val=+0.406`) ÔÇö Nuvei aktif M&A s├Âzle┼şmesi; ROIC %21.4, OCF/NI 4.74x, net nakit."
+      ],
+      "bear_case": "PAYO (Financials) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=3.48%` kuyruk riski ta┼ş─▒r; Nuvei aktif M&A s├Âzle┼şmesi; ROIC %21.4, OCF/NI 4.74x, net nakit.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "CRWV",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "CORR_50PCT_REDUCE_0_7909",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`50PCT_REDUCE_DIAG`, `max_corr_60d=0.7909`.",
+        "A2/A3 sembol profili (`C_t=$39.55`): `s_tech_raw=-0.879`, `W-2026-11-B` (`S_growth=+0.993`, `S_health=-1.000`, `S_val=NOT_COMPUTED`) ÔÇö +%168 gelir b├╝y├╝mesi ama -$2.08B 9M zarar, $46.87B bor├ğ ($10.57B <12ay vade duvar─▒ + yeni DDTL); SKHY ¤ü=0.7909."
+      ],
+      "bear_case": "CRWV (Information Technology) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=9.51%` kuyruk riski ta┼ş─▒r; +%168 gelir b├╝y├╝mesi ama -$2.08B 9M zarar, $46.87B bor├ğ ($10.57B <12ay vade duvar─▒ + yeni DDTL); SKHY ¤ü=0.7909.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "GLXY",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "INVALID_STRUCTURAL_STOP_ABOVE_ENTRY",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.7234`.",
+        "A2/A3 sembol profili (`C_t=$8.92`): `s_tech_raw=-0.916`, `W-2026-11-B` (`S_growth=-1.000`, `S_health=N/A`, `S_val=NOT_APPL`) ÔÇö 15.12 $445M tahvil nakden ├Âdendi; ancak broker gelir ┼şi┼şkinli─şi, FCF -$2.14B, k─▒r─▒k pivot."
+      ],
+      "bear_case": "GLXY (Financials) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=7.65%` kuyruk riski ta┼ş─▒r; 15.12 $445M tahvil nakden ├Âdendi; ancak broker gelir ┼şi┼şkinli─şi, FCF -$2.14B, k─▒r─▒k pivot.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED",
+        "INVALID_STRUCTURAL_STOP_ABOVE_ENTRY"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "TPG",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.3993`.",
+        "A2/A3 sembol profili (`C_t=$43.16`): `s_tech_raw=-0.2849`, `W-2026-11-B` (`S_growth=+0.506`, `S_health=N/A`, `S_val=NOT_APPL`) ÔÇö OCF/NI 2.71x, %34.2 SBC/Gelir, $2.28B bor├ğ + $2.62B NCI."
+      ],
+      "bear_case": "TPG (Financials) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=3.23%` kuyruk riski ta┼ş─▒r; OCF/NI 2.71x, %34.2 SBC/Gelir, $2.28B bor├ğ + $2.62B NCI.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "ABCL",
+      "scope": "CANDIDATE_AL",
+      "action": "WAIT",
+      "operational_label": "BEKLE",
+      "decision_basis": "TEMPORARY_GATE_OR_DATA_LOCK",
+      "reason_codes": [
+        "COLD_START_LOCK",
+        "DATA_QUALITY",
+        "RECONCILIATION_REQUIRED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "Sistem kilidi (`┬ğ75` & `┬ğ77` Ad─▒m 5/13): `CALIBRATION_MODE=COLD_START` (`WAIT('COLD_START_LOCK')`), `S_news=NOT_COMPUTED_BY_AGENT`, `Forecast P10/P50/P90=NOT_AVAILABLE` (`RUNTIME_UNVERIFIED`) ve `A0` A┼şama-6 `hard_blocks_for_a5` AL kap─▒s─▒n─▒ bloke eder.",
+        "A4 risk & boyutland─▒rma (`Q_final=null`): `Stop_ATR=null` (`STOP_MULTIPLIER_REGIME_UNDEFINED`), `comm=MISSING` ve `RECONCILIATION_REQUIRED` y├╝z├╝nden `Q_planned`/`Q_final` hesaplanamaz; tan─▒sal 60G korelasyon band─▒=`NO_CORR_CAP`, `max_corr_60d=0.52`.",
+        "A2/A3 sembol profili (`C_t=$10.82`): `s_tech_raw=-0.2332`, `W-2026-11-B` (`S_growth=N/A`, `S_health=-1.000`, `S_val=NOT_COMPUTED`) ÔÇö Nakit pisti 4.99 y─▒l ($164M nakit), ama ROIC -%15.5, SBC %72.0, derin negatif marj."
+      ],
+      "bear_case": "ABCL (Health Care) y├╝ksek volatilite (`VIX=24.61`, `SPY < SMA50/200`) ortam─▒nda `Gap_99=4.50%` kuyruk riski ta┼ş─▒r; Nakit pisti 4.99 y─▒l ($164M nakit), ama ROIC -%15.5, SBC %72.0, derin negatif marj.",
+      "conflicting_factors": [
+        "STOP_MULTIPLIER_REGIME_UNDEFINED",
+        "SPREAD_AVG_0.10_VS_1.0",
+        "EDGE_0.002_CONFLICT",
+        "PIT_MEMBERSHIP_UNVERIFIED",
+        "ABCL_STOP_STRUCT_A3_9.5259_VS_A4_10.2233"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "COLD_START'─▒n OOS>=200 ile `CALIBRATED` olmas─▒, python/SQL motorunun ├ğal─▒┼şt─▒r─▒l─▒p `S_news`/`S_macro`/`S_cross_asset`/`S_sector`/`Stop_ATR`/`Q_final` ├╝retmesi ve portf├Ây mutabakat─▒n─▒n tamamlanmas─▒.",
+      "next_evaluation_trigger": "Portf├Ây mutabakat onay─▒ + ├ğal─▒┼şma zaman─▒ motor do─şrulamas─▒ + sonraki EOD kesiti"
+    },
+    {
+      "symbol": "ASELS",
+      "scope": "POSITION_BIST_OUT_OF_SCOPE",
+      "action": "WAIT",
+      "operational_label": "KAPSAM_DISI_FAZ2",
+      "decision_basis": "OUT_OF_PHASE_1_SCOPE",
+      "reason_codes": [
+        "UNIVERSE_OUT_OF_SCOPE",
+        "FAZ_2_PASIF"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_COMPUTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "BIST/TRY pozisyonu (`39` lot @ Ôé║354.50) B├Âl├╝m 74.2 & 76.7 gere─şi Faz-1 ABD kapsam─▒ d─▒┼ş─▒ndad─▒r.",
+        "Otomatik emir/sat─▒┼ş ├╝retilmez; portf├Ây toplam mutabakat─▒nda kur/kapsam ayr─▒m─▒yla izlenir.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "BIST kur/likidite riski (USDTRY=51.20) Faz-1 ABD risk motoru d─▒┼ş─▒ndad─▒r.",
+      "conflicting_factors": [
+        "USER_TOTAL_PORTFOLIO_INCLUDES_ASELS_VS_PHASE1_US_ONLY"
+      ],
+      "user_override": null,
+      "invalidation_conditions": "Faz-2 BIST aktivasyonu veya kullan─▒c─▒n─▒n ASELS hari├ğ mutabakat─▒.",
+      "next_evaluation_trigger": "Faz-2 kapsam aktivasyonu"
+    },
+    {
+      "symbol": "ACHR",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "PRICE_LT_5_USD"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'PRICE_LT_5_USD'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "TE",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "PRICE_LT_5_USD"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'PRICE_LT_5_USD'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "EMXC",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "ETF_EXCLUDED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'ETF_EXCLUDED'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "ACCV",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "SHORT_HISTORY_LT_252D",
+        "ADV_LT_20M"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'SHORT_HISTORY_LT_252D', 'ADV_LT_20M'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "SUNB",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "SHORT_HISTORY_LT_252D",
+        "NYSE_NON_SP500"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'SHORT_HISTORY_LT_252D', 'NYSE_NON_SP500'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "DPC",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "SHORT_HISTORY_LT_252D",
+        "NYSE_NON_SP500"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'SHORT_HISTORY_LT_252D', 'NYSE_NON_SP500'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "YARW",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "ADV_LT_20M"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'ADV_LT_20M'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "BCBP",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "ADV_LT_20M"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'ADV_LT_20M'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "CCJ",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "NYSE_NON_SP500"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'NYSE_NON_SP500'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "ITT",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "NYSE_NON_SP500"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'NYSE_NON_SP500'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "BWA",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "NYSE_NON_SP500"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'NYSE_NON_SP500'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "ALH",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "NYSE_NON_SP500"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'NYSE_NON_SP500'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "NATL",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "NYSE_NON_SP500"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'NYSE_NON_SP500'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "CLS",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "NYSE_NON_SP500"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'NYSE_NON_SP500'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "CRBG",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "NYSE_NON_SP500"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'NYSE_NON_SP500'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "OGE",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "NYSE_NON_SP500"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'NYSE_NON_SP500'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "AA",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "NYSE_NON_SP500"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'NYSE_NON_SP500'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    },
+    {
+      "symbol": "BXMT",
+      "scope": "CANDIDATE_REJECTED",
+      "action": "REJECT",
+      "operational_label": "RED",
+      "decision_basis": "PERMANENT_UNIVERSE_EXCLUSION",
+      "reason_codes": [
+        "UNIVERSE_INELIGIBLE",
+        "NYSE_NON_SP500",
+        "REIT_EXCLUDED"
+      ],
+      "arfez_score": null,
+      "exit_risk_score": null,
+      "q_final": null,
+      "q_final_status": "NOT_APPLICABLE_REJECTED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+      "reasons_top3": [
+        "B├Âl├╝m 76.7 evren kap─▒s─▒ ihlali: ['UNIVERSE_INELIGIBLE', 'NYSE_NON_SP500', 'REIT_EXCLUDED'].",
+        "Yap─▒sal evren uygunsuzlu─şu nedeniyle W-2026-11-B veya Q_final de─şerlendirmesine al─▒nmaz.",
+        "A0/A2/A3/A4 aras─▒nda tam mutabakatla kapsam d─▒┼ş─▒ / ret stat├╝s├╝ teyit edilmi┼ştir."
+      ],
+      "bear_case": "Fiyat<$5, <$20M ADV, <252G tarih├ğe veya NYSE non-S&P500 / REIT d─▒┼şlama kriteri kal─▒c─▒ likidite/yap─▒sal risk olu┼şturur.",
+      "conflicting_factors": [],
+      "user_override": null,
+      "invalidation_conditions": "Sembol├╝n S&P 500 endeksine al─▒nmas─▒ + >=$5 + >=$20M ADV + >=252G i┼şlem tarih├ğesi ┼şartlar─▒n─▒n tamam─▒n─▒ sa─şlamas─▒.",
+      "next_evaluation_trigger": "├çeyreklik S&P 500 / NASDAQ evren taramas─▒"
+    }
+  ],
+  "evidence_records": [
+    {
+      "metric_or_claim_id": "CBOE_VIX_2026_12_14",
+      "symbol_or_scope": "GLOBAL_MACRO",
+      "value": {
+        "vix_2026_12_14": 24.61,
+        "vix_2026_12_11": 23.25,
+        "vix_2026_12_10": 26.23,
+        "vix_252d_median": 17.485
+      },
+      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "source_type": "OFFICIAL_MACRO_FRED_BLS_CBOE",
+      "published_at": "2026-12-14T21:15:00Z",
+      "available_at": "2026-12-15T00:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "calculation_method": "PYTHON_SQL_ENGINE",
+      "calculation_status": "COMPUTED",
+      "independent_verification_status": "VERIFIED_PRIMARY_MATCH"
+    },
+    {
+      "metric_or_claim_id": "US_TREASURY_YIELD_AND_TBILL_4W_2026_12_14",
+      "symbol_or_scope": "GLOBAL_MACRO",
+      "value": {
+        "us_10y_pct": 4.86,
+        "us_2y_pct": 4.72,
+        "spread_10y_2y_bps": 14.0,
+        "tbill_4w_bd_pct": 4.11,
+        "tbill_4w_ce_pct": 4.18
+      },
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+      "source_type": "OFFICIAL_MACRO_FRED_BLS_CBOE",
+      "published_at": "2026-12-14T22:00:00Z",
+      "available_at": "2026-12-15T00:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "calculation_method": "FORMULA_SPEC_78_6",
+      "calculation_status": "COMPUTED",
+      "independent_verification_status": "VERIFIED_PRIMARY_MATCH"
+    },
+    {
+      "metric_or_claim_id": "FRED_HY_OAS_252D_SERIES",
+      "symbol_or_scope": "GLOBAL_MACRO",
+      "value": null,
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+      "source_type": "OFFICIAL_MACRO_FRED_BLS_CBOE",
+      "published_at": "2026-12-14T23:00:00Z",
+      "available_at": "2026-12-15T00:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": null,
+      "quality_status": "MISSING",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "NOT_COMPUTED",
+      "independent_verification_status": "UNVERIFIED"
+    },
+    {
+      "metric_or_claim_id": "CROSS_ASSET_SPY_RSP_DXY_2026_12_14",
+      "symbol_or_scope": "GLOBAL_CROSS_ASSET",
+      "value": {
+        "spy_close": 697.43,
+        "spy_r20d_pct": -7.55,
+        "rsp_r20d_pct": -4.94,
+        "s_eqw_diag": 0.6535,
+        "dxy_close": 105.92,
+        "dxy_z20_sample": 2.0242,
+        "s_dxy_diag": -0.8097,
+        "breadth_pct": null
+      },
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "MISSING",
+      "calculation_method": "FORMULA_SPEC_78_6",
+      "calculation_status": "PARTIAL",
+      "independent_verification_status": "VERIFIED_PRIMARY_MATCH"
+    },
+    {
+      "metric_or_claim_id": "GICS_SECTOR_ETF_60D_RS_2026_12_14",
+      "symbol_or_scope": "SECTOR_ETFS",
+      "value": {
+        "SPY": -8.44,
+        "XLC": -1.77,
+        "XLK": -19.2,
+        "XLF": -3.94,
+        "XLU": 2.55,
+        "XLB": -1.78,
+        "XLY": 3.96,
+        "XLI": -4.48,
+        "XLV": 5.94
+      },
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK",
+      "source_type": "TERTIARY_FALLBACK",
+      "published_at": "2026-12-14T21:00:00Z",
+      "available_at": "2026-12-14T21:00:00Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "calculation_method": "PYTHON_SQL_ENGINE",
+      "calculation_status": "PARTIAL",
+      "independent_verification_status": "VERIFIED_PRIMARY_MATCH"
+    },
+    {
+      "metric_or_claim_id": "BLS_NOV2026_CPI_AND_NFP_FOMC_DEC2026",
+      "symbol_or_scope": "MACRO_CONTEXT",
+      "value": {
+        "cpi_nov_mom_pct": -0.1,
+        "cpi_nov_yoy_pct": 3.7,
+        "core_cpi_yoy_pct": 2.9,
+        "nfp_nov_k": -6,
+        "unemp_nov_pct": 4.0,
+        "fed_funds_dec9_pct": "4.00-4.25",
+        "indpro_oct_mom_pct": -0.4
+      },
+      "source_url": "https://www.bls.gov/cpi/",
+      "source_type": "OFFICIAL_MACRO_FRED_BLS_CBOE",
+      "published_at": "2026-12-10T13:30:00Z",
+      "available_at": "2026-12-10T13:30:00Z",
+      "asof_date": "2026-11-30",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "DELAYED",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "PARTIAL",
+      "independent_verification_status": "VERIFIED_PRIMARY_MATCH"
+    },
+    {
+      "metric_or_claim_id": "A2_SEC_EDGAR_FUNDAMENTALS_AND_MU_BLACKOUT",
+      "symbol_or_scope": "CORE_25_FUNDAMENTALS",
+      "value": {
+        "sec_xbrl_valid_count": 24,
+        "skhy_xbrl": "MISSING",
+        "mu_earnings_date": "2026-12-17 AMC",
+        "s_news": "NOT_COMPUTED_BY_AGENT"
+      },
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/",
+      "source_type": "SEC_EDGAR",
+      "published_at": "2026-12-15T22:14:44Z",
+      "available_at": "2026-12-15T22:14:44Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "VALID",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "PARTIAL",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "metric_or_claim_id": "A3_TECH_AND_A4_PORTFOLIO_RISK_RECONCILIATION",
+      "symbol_or_scope": "PORTFOLIO_AND_CORE_25",
+      "value": {
+        "us_equity_1214_usd": 1849.59,
+        "cash_usd": 1176.75,
+        "var_252d": null,
+        "kill_switch_reliability": "BLOCKED_BY_RECONCILIATION",
+        "q_final_all": null
+      },
+      "source_url": "https://github.com/ArfezAI/ARFEZ_AI_v6.2.1_FINAL/blob/main/16122026_GOOGLE_AI_5.md",
+      "source_type": "AGENT_REPORT",
+      "published_at": "2026-12-16T07:55:19Z",
+      "available_at": "2026-12-16T07:55:19Z",
+      "asof_date": "2026-12-14",
+      "retrieved_at": "2026-12-16T07:55:19Z",
+      "revision_no": 1,
+      "quality_status": "CONFLICT",
+      "calculation_method": "NOT_EXECUTED",
+      "calculation_status": "BLOCKED",
+      "independent_verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    }
+  ],
+  "spec_conflicts": [
+    "WEEKLY_LOSS_STRUCTURAL_-0.10_VS_B80_TABLE",
+    "SPREAD_AVG_OHLCV_PROXY_0.10_VS_1.0",
+    "EDGE_0.002_B77_ADIM10_VS_B79B2",
+    "QUALITY_ENUM_7_VS_6",
+    "NEGATIVE_DATA_76_9_VS_78_3",
+    "CASH_RUNWAY_YEAR_VS_MONTH_78_3",
+    "S_NEWS_AGE_DAYS_78_8",
+    "E5_14_SAT_SUBSCORE_CONFLICTS",
+    "STOP_MULTIPLIER_REGIME_UNDEFINED_79_1",
+    "FRACTIONAL_QTY_VS_79A4_FLOOR"
+  ],
+  "unverified_or_incomplete": [
+    "0_PY_RUNTIME_ENGINE_NOT_DEPLOYED (RUNTIME_UNVERIFIED)",
+    "PORTFOLIO_COST_UNIT_AMBIGUITY ($297/$198/$198) & MISSING_HWM_STOP_PEAK_EQUITY",
+    "SKHY_SEC_XBRL_MISSING & SHORT_HISTORY_110D_LT_252D",
+    "S_NEWS_NOT_COMPUTED_BY_AGENT & S_ANALYST_S_OPTIONS_NOT_AVAILABLE",
+    "FORECAST_ENGINE_1D_5D_20D_NOT_AVAILABLE (COLD_START)",
+    "VAR_ES_252D_NOT_COMPUTED (6_REPRODUCIBILITY_GAPS)",
+    "MACRO_BREADTH_NH_NL_SMA_PCT_MISSING & FRED_252D_HY_OAS_UNREACHABLE",
+    "COMMISSION_USD_MISSING & L2_L3_NBBO_MISSING",
+    "PIT_INDEX_CONSTITUENT_HISTORY_UNVERIFIED",
+    "GITHUB_WRITE_UNAVAILABLE (LOCAL_WORKSPACE_ONLY)"
+  ]
+}
+```
+
+---
+
+## ├ûz-Denetim Protokol├╝ (`PORMPT_GEMINI ┬ğ8` ÔÇö `10` Zorunlu Kontrol Noktas─▒)
+
+| # | Zorunlu Denetim Maddesi | Sonu├ğ Etiketi | Do─şrulama ├ûzeti |
+|---|---|---|---|
+| 1 | **G├╝ncel `A0ÔÇôA5` E┼şle┼şmesi** | **`GE├çT─░`** | `A0 = GOOGLE_AI_3`, `A3 = GOOGLE_AI_4`, `A4 = GOOGLE_AI_5` ve 8 a┼şamal─▒ g├╝ncel s─▒ra eksiksiz kullan─▒ld─▒. |
+| 2 | **`A4 (GOOGLE AI_5)` Risk Denetimi** | **`GE├çT─░`** | 6 VaR/ES kriteri, 60G tam matris, 11 alanl─▒ State Store, 9 kan─▒tl─▒ Kill Switch, mutabakat blokaj─▒ ve `Q_final = null` do─şruland─▒; A4 vetosu a┼ş─▒lmad─▒. |
+| 3 | **`A0` A┼şama-6 ve Kritik Hatalar** | **`GE├çT─░`** | `A0` A┼şama-6 `READY_WITH_LIMITATIONS` ve 4 `hard_blocks_for_a5` kural─▒ birebir uyguland─▒. |
+| 4 | **`3M` Motor vs Senaryo Ayr─▒m─▒** | **`GE├çT─░`** | Katman A varsay─▒m/mant─▒─ş─▒ 25 hisse i├ğin haz─▒rland─▒; Katman B say─▒sal hedefler `null / NOT_AVAILABLE` b─▒rak─▒ld─▒. |
+| 5 | **S─▒f─▒r (`0`) ve Sahte `false` Yasa─ş─▒** | **`GE├çT─░`** | Hesaplanamayan t├╝m skor, VaR, stres, hedef ve `q_final` alanlar─▒nda `null + NOT_COMPUTED/NOT_AVAILABLE` kullan─▒ld─▒. |
+| 6 | **Kan─▒t JSON ─░zlenebilirli─şi** | **`GE├çT─░`** | `evidence_records[]` ve `three_month_scenarios[]` i├ğindeki t├╝m kay─▒tlarda 11 izlenebilirlik alan─▒ eksiksiz dolduruldu. |
+| 7 | **├çeli┼şki ├ç├Âz├╝m Hiyerar┼şisi** | **`GE├çT─░`** | 5 kademeli hiyerar┼şi ve `3` ├ğekirdek + ek `SPEC_CONFLICT` kay─▒tlar─▒ tek merkezde (`┬ğ9`) korundu. |
+| 8 | **Karar Dayanaklar─▒n─▒n Ayr─▒m─▒** | **`GE├çT─░`** | `HOLD` / `WAIT` / `REJECT` / `UNIVERSE_OUT_OF_SCOPE` net ayr─▒ld─▒; `T-BILL_4W` (`actual_bond_purchase: false`) korundu. |
+| 9 | **Sa─şlay─▒c─▒ Ailesi D├╝r├╝stl├╝─ş├╝** | **`NOT_INDEPENDENTLY_VERIFIED`** | Ayn─▒ Google sa─şlay─▒c─▒ ailesi nedeniyle `ODR-12` gere─şi `NOT_INDEPENDENTLY_VERIFIED` i┼şaretlendi. |
+| 10 | **22 B├Âl├╝m & `AK-10` S─▒n─▒r─▒** | **`GE├çT─░`** | 22 numaral─▒ b├Âl├╝m, 8 de─şi┼şmez kilit ve `AK-10` s─▒n─▒r─▒ tam korundu (`LOCAL_WORKSPACE_ONLY`). |
 
 C:\Users\OMER\OpenUltron>
